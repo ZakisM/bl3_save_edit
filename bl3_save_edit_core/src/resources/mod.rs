@@ -127,7 +127,9 @@ pub fn localized_part(part_name: &str) -> Option<&'static LocalizedPart> {
         return None;
     }
 
-    let key = part_name.trim().to_lowercase();
+    let trimmed = part_name.trim();
+    let short = trimmed.rsplit('/').next().unwrap_or(trimmed);
+    let key = short.to_lowercase();
 
     PART_LOCALIZATION_ZH_INDEX
         .get(&key)
@@ -439,7 +441,7 @@ mod tests {
 
     #[test]
     fn test_zh_localization_covers_all_lootlemon_items() {
-        assert_eq!(ITEM_LOCALIZATION_ZH.len(), 535);
+        assert_eq!(ITEM_LOCALIZATION_ZH.len(), 535 + 43);
 
         let mut named = 0;
 
@@ -493,7 +495,45 @@ mod tests {
         let artifact_part = localized_part("Artifact_Part_Ability_AtomBalm").unwrap();
         assert!(artifact_part.zh_info.contains("原子香膏"));
 
-        assert_eq!(PART_LOCALIZATION_ZH.len(), 2679);
+        // Parts only present in the picker (no info row) are translated as well.
+        assert_eq!(
+            localized_part("Part_AR_COV_Barrel_01").unwrap().zh_name,
+            "秘藏之子突击步枪枪管 01"
+        );
+        assert_eq!(
+            localized_part("CM_Part_Skill_GUN_DLCSkill_1").unwrap().zh_name,
+            "枪手DLC 技能 1"
+        );
+        assert_eq!(
+            localized_part("/Game/PatchDLC/Ixora/Gear/Artifacts/_Design/_Unique/MysteriousAmulet/Artifact_Part_Ability_MysteriousAmulet")
+                .unwrap()
+                .zh_name,
+            "神秘护符"
+        );
+
+        assert_eq!(PART_LOCALIZATION_ZH.len(), 3376);
+    }
+
+    #[test]
+    fn test_extra_item_localization() {
+        assert_eq!(ITEM_LOCALIZATION_ZH.len(), 535 + 43);
+
+        assert_eq!(
+            localized_balance_name("balance_ps_tor_tinytinagun_fixedparts").as_deref(),
+            Some("缇恩缇娜")
+        );
+        assert_eq!(
+            localized_balance_name("invbald_shield_slidekickfrozenheart").as_deref(),
+            Some("冰冻雪鞋")
+        );
+        assert_eq!(
+            localized_balance_name("invbald_artifact_companyman_atlas").as_deref(),
+            Some("打工人（阿特拉斯）")
+        );
+        assert_eq!(
+            localized_balance_name("invbald_gm_mogwai").as_deref(),
+            Some("元素持续接触手雷")
+        );
     }
 
     #[test]

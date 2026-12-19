@@ -13,9 +13,21 @@ pub fn localized_part_name(part_name: &str) -> Option<&'static str> {
         return None;
     }
 
-    localized_part(part_name)
-        .map(|p| p.zh_name.trim())
-        .filter(|name| !name.is_empty())
+    localized_part(part_name).and_then(|p| {
+        let name = p.zh_name.trim();
+
+        if !name.is_empty() {
+            Some(name)
+        } else {
+            let info = p.zh_info.trim();
+
+            if !info.is_empty() {
+                Some(info)
+            } else {
+                None
+            }
+        }
+    })
 }
 
 pub fn add_extra_part_info<'a>(
@@ -44,18 +56,32 @@ pub fn add_extra_part_info<'a>(
                             .size(12)
                             .color(Color::from_rgb8(130, 130, 130)),
                     );
-            }
 
-            if !zh_info.is_empty() {
-                part_contents_col = part_contents_col.push(
-                    Text::new(zh_info)
-                        .font(CJK_FONT)
-                        .size(15)
-                        .color(Color::from_rgb8(190, 190, 190)),
-                );
-            }
+                if !zh_info.is_empty() {
+                    part_contents_col = part_contents_col.push(
+                        Text::new(zh_info)
+                            .font(CJK_FONT)
+                            .size(15)
+                            .color(Color::from_rgb8(190, 190, 190)),
+                    );
+                }
 
-            if !zh_name.is_empty() || !zh_info.is_empty() {
+                return part_contents_col.spacing(6);
+            } else if !zh_info.is_empty() {
+                part_contents_col = part_contents_col
+                    .push(
+                        Text::new(part_name)
+                            .font(JETBRAINS_MONO)
+                            .size(12)
+                            .color(Color::from_rgb8(130, 130, 130)),
+                    )
+                    .push(
+                        Text::new(zh_info)
+                            .font(CJK_FONT)
+                            .size(16)
+                            .color(Color::from_rgb8(230, 230, 230)),
+                    );
+
                 return part_contents_col.spacing(6);
             }
         }

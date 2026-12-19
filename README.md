@@ -79,10 +79,12 @@ v0.1.6:
   (`"zh-CN"` by default, or `"en"`) and applies immediately. All main pages (general/character/inventory/
   currency/vehicle, profile/keys/bank, item editor, save selection, settings, navigation tabs and the top bar)
   switch between Chinese and the original English texts.
-- The item editor also shows Chinese names/effects for parts (from `PART_LOCALIZATION_ZH.csv`), translates part
-  categories, generic (non-unique) item names such as "Legendary Artifact"/"Operative Legendary COM" and common
-  inventory-data/manufacturer entries. Named item names, descriptions and red text come from
-  `ITEM_LOCALIZATION_ZH.csv`.
+- The item editor also shows Chinese names/effects for all 3376 known parts (from `PART_LOCALIZATION_ZH.csv`,
+  built from the Chinese parts spreadsheet plus community references such as the 1.21 red-text guide), translates
+  part categories, generic (non-unique) item names such as "Legendary Artifact"/"Operative Legendary COM" and
+  common inventory-data/manufacturer entries. Named item names, descriptions and red text come from
+  `ITEM_LOCALIZATION_ZH.csv`; `ITEM_LOCALIZATION_ZH_EXTRA.csv` adds 43 named items/variants missing from the
+  Lootlemon table (e.g. Company Man, Shlooter, Seventh Sense variants, Vault Hunter's Relic).
 - Bundled a subset of [LXGW WenKai Mono](https://github.com/lxgw/LxgwWenKai) (SIL OFL 1.1) as the CJK font. The
   subset was renamed to `BL3SaveEditorCJK` to respect the original Reserved Font Names; the license text is in
   `bl3_save_edit_ui/resources/font/OFL-BL3SaveEditorCJK.txt`.

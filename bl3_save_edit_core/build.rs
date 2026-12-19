@@ -55,6 +55,7 @@ fn main() {
 
     let lootlemon_items = "resources/LOOTLEMON_BL3_ITEMS.csv";
     let localization_items = "resources/ITEM_LOCALIZATION_ZH.csv";
+    let localization_extra_items = "resources/ITEM_LOCALIZATION_ZH_EXTRA.csv";
     let part_localization_items = "resources/PART_LOCALIZATION_ZH.csv";
 
     for input in proto_inputs {
@@ -71,6 +72,7 @@ fn main() {
 
     println!("cargo:rerun-if-changed={}", lootlemon_items);
     println!("cargo:rerun-if-changed={}", localization_items);
+    println!("cargo:rerun-if-changed={}", localization_extra_items);
     println!("cargo:rerun-if-changed={}", part_localization_items);
 
     let mut all_game_data_inputs = Vec::new();
@@ -173,7 +175,8 @@ fn main() {
     let all_lootlemon_items_ron = ron::to_string(&all_lootlemon_items).unwrap();
 
     // Localization (Chinese item names/descriptions)
-    let all_localization_items = gen_localization_items(localization_items);
+    let mut all_localization_items = gen_localization_items(localization_items);
+    all_localization_items.extend(gen_localization_items(localization_extra_items));
 
     let all_localization_items_ron = ron::to_string(&all_localization_items).unwrap();
 
