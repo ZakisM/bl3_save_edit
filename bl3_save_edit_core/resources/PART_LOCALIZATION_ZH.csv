@@ -212,12 +212,12 @@ ClassMod_Part_Beastmaster_Rarity_02_Uncommon,兽王职业模组稀有度：罕�
 ClassMod_Part_Beastmaster_Rarity_03_Rare,兽王职业模组稀有度：稀有,定义职业模组稀有度（不改变属性）
 ClassMod_Part_Beastmaster_Rarity_04_VeryRare,兽王职业模组稀有度：史诗,定义职业模组稀有度（不改变属性）
 ClassMod_Part_Beastmaster_Rarity_05_Legendary,兽王职业模组稀有度：传奇,定义职业模组稀有度（不改变属性）
-ClassMod_Part_Beastmaster_Unique_01_Friendbot,模组类型,别担心 狗没死 友方机器人 击杀怪物后，宠物会卷土重来。宠物伤害+20%
-ClassMod_Part_Beastmaster_Unique_02_CosmicStalker,模组类型,就像捕鸟人陷阱里的鸟 宇宙潜行怪龙 FL4K的狩猎技能增强25%
-ClassMod_Part_Beastmaster_Unique_03_BountyHunter,模组类型,世界上只有两种阶层 就是猎人与猎物 赏金猎人 在造成枪械伤害时FL4K有3%几率激活已购买的任意杀戮技能，头目现在被FL4k的狩猎技能视为人类、野兽与机器人。
-ClassMod_Part_Beastmaster_Unique_04_DE4DEYE,模组类型,把他们切成一块一块的 神枪手 FL4K与其宠物对生命值高于75%的敌人造成35%额外伤害。
-ClassMod_Part_Beastmaster_Unique_05_RakkCommander,模组类型,准备好拉克了 飞龙指挥官 飞龙出击！获得一次额外冲锋。
-ClassMod_Part_Beastmaster_Unique_06_RedFang,模组类型,表意与绿色 赤红之牙 伽马爆发激活时FL4K的宠物嘲讽所有敌人。
+ClassMod_Part_Beastmaster_Unique_01_Friendbot,兽王职业模组：友方机器人,别担心 狗没死 友方机器人 击杀怪物后，宠物会卷土重来。宠物伤害+20%
+ClassMod_Part_Beastmaster_Unique_02_CosmicStalker,兽王职业模组：宇宙潜行怪龙,就像捕鸟人陷阱里的鸟 宇宙潜行怪龙 FL4K的狩猎技能增强25%
+ClassMod_Part_Beastmaster_Unique_03_BountyHunter,兽王职业模组：赏金猎人,世界上只有两种阶层 就是猎人与猎物 赏金猎人 在造成枪械伤害时FL4K有3%几率激活已购买的任意杀戮技能，头目现在被FL4k的狩猎技能视为人类、野兽与机器人。
+ClassMod_Part_Beastmaster_Unique_04_DE4DEYE,兽王职业模组：神枪手,把他们切成一块一块的 神枪手 FL4K与其宠物对生命值高于75%的敌人造成35%额外伤害。
+ClassMod_Part_Beastmaster_Unique_05_RakkCommander,兽王职业模组：飞龙指挥官,准备好拉克了 飞龙指挥官 飞龙出击！获得一次额外冲锋。
+ClassMod_Part_Beastmaster_Unique_06_RedFang,兽王职业模组：赤红之牙,表意与绿色 赤红之牙 伽马爆发激活时FL4K的宠物嘲讽所有敌人。
 ClassMod_Part_Beastmaster_Unique_07_BlueFang,,.   苍蓝之牙  隐踪状态下击杀敌人后有33%的几率补充一次隐踪暴击，并延长隐踪的持续时间 3秒。
 ClassMod_Part_Character_Beastmaster,配件,兽王模组
 ClassMod_Part_Character_Gunner,配件,枪手模组
@@ -228,75 +228,75 @@ ClassMod_Part_Gunner_Rarity_02_Uncommon,枪手职业模组稀有度：罕见,定
 ClassMod_Part_Gunner_Rarity_03_Rare,枪手职业模组稀有度：稀有,定义职业模组稀有度（不改变属性）
 ClassMod_Part_Gunner_Rarity_04_VeryRare,枪手职业模组稀有度：史诗,定义职业模组稀有度（不改变属性）
 ClassMod_Part_Gunner_Rarity_05_Legendary,枪手职业模组稀有度：传奇,定义职业模组稀有度（不改变属性）
-ClassMod_Part_Gunner_Unique_01_Rocketeer,模组类型,生嚼了他们！火箭兵 如果莫泽提前出仓，自动熊会持续运作至铁甲巨熊的剩余时间结束。移除所有提前出仓赋予的冷却时间减免。
-ClassMod_Part_Gunner_Unique_02_ColdBlooded,你的想法是刀枪不入的。血书,你的想法是刀枪不入的。血书  如果莫泽获得治疗则改为获得护盾。如果她获得生命恢复，那么她同时还会获得护盾恢复。
-ClassMod_Part_Gunner_Unique_03,模组类型,脑袋大开花 思想清洁工 达成暴击时有25%几率掉落会在短时间内爆炸的微型手雷。
-ClassMod_Part_Gunner_Unique_04,模组类型,发射火箭，直到上面的轮子掉下来 熊熊游骑兵 降低铁甲巨熊50%燃料损耗，并提升铁甲巨熊50%持续时间。
-ClassMod_Part_Gunner_Unique_05,稳扎稳打才能赢得这场军备竞赛,稳扎稳打才能赢得这场军备竞赛  爆破专家  莫泽不重新装弹时间越长溅射伤害越高 上限为100%。
-ClassMod_Part_Mod_Beastmaster_01_QuickCharge,模组技能组合,猎人之眼 / 一枪两弹 / 转身就跑
-ClassMod_Part_Mod_Beastmaster_02_Divergent,模组技能组合,大显身手 / 集体意识 / 谁救了谁
-ClassMod_Part_Mod_Beastmaster_03_Bushmaster,模组技能组合,伏击猎物 / 不留痕迹 / 转身就跑
-ClassMod_Part_Mod_Beastmaster_04_Whistleblower,模组技能组合,干死他们 / 大显身手 / 疯魔
-ClassMod_Part_Mod_Beastmaster_05_DARPAW,模组技能组合,残暴 / 谁救了谁 / 自我修复系统
-ClassMod_Part_Mod_Beastmaster_06_Overdriven,模组技能组合,热血与回血 / 速度与激凸 / 谁救了谁
-ClassMod_Part_Mod_Beastmaster_07_Thrillbotting,模组技能组合,好戏登台 / 危险游戏 / 隐藏机器
-ClassMod_Part_Mod_Beastmaster_08_TurboCharged,模组技能组合,第二本能 / 暴怒攻击 / 超频
-ClassMod_Part_Mod_Beastmaster_09_Headcase,模组技能组合,伏击猎物 / 不留痕迹 / 速度与激凸
-ClassMod_Part_Mod_Beastmaster_10_Botmaster,模组技能组合,残暴 / 他会咬人！ / 朝眼睛打！
+ClassMod_Part_Gunner_Unique_01_Rocketeer,枪手职业模组：火箭兵,生嚼了他们！火箭兵 如果莫泽提前出仓，自动熊会持续运作至铁甲巨熊的剩余时间结束。移除所有提前出仓赋予的冷却时间减免。
+ClassMod_Part_Gunner_Unique_02_ColdBlooded,枪手职业模组：血书,你的想法是刀枪不入的。血书  如果莫泽获得治疗则改为获得护盾。如果她获得生命恢复，那么她同时还会获得护盾恢复。
+ClassMod_Part_Gunner_Unique_03,枪手职业模组：思想清洁工,脑袋大开花 思想清洁工 达成暴击时有25%几率掉落会在短时间内爆炸的微型手雷。
+ClassMod_Part_Gunner_Unique_04,枪手职业模组：熊熊游骑兵,发射火箭，直到上面的轮子掉下来 熊熊游骑兵 降低铁甲巨熊50%燃料损耗，并提升铁甲巨熊50%持续时间。
+ClassMod_Part_Gunner_Unique_05,枪手职业模组：爆破专家,稳扎稳打才能赢得这场军备竞赛  爆破专家  莫泽不重新装弹时间越长溅射伤害越高 上限为100%。
+ClassMod_Part_Mod_Beastmaster_01_QuickCharge,兽王职业模组：增压器,猎人之眼 / 一枪两弹 / 转身就跑
+ClassMod_Part_Mod_Beastmaster_02_Divergent,兽王职业模组：分散,大显身手 / 集体意识 / 谁救了谁
+ClassMod_Part_Mod_Beastmaster_03_Bushmaster,兽王职业模组：巨蝮,伏击猎物 / 不留痕迹 / 转身就跑
+ClassMod_Part_Mod_Beastmaster_04_Whistleblower,兽王职业模组：训练员,干死他们 / 大显身手 / 疯魔
+ClassMod_Part_Mod_Beastmaster_05_DARPAW,兽王职业模组：D.A.R.P.A.W,残暴 / 谁救了谁 / 自我修复系统
+ClassMod_Part_Mod_Beastmaster_06_Overdriven,兽王职业模组：狂野飙车,热血与回血 / 速度与激凸 / 谁救了谁
+ClassMod_Part_Mod_Beastmaster_07_Thrillbotting,兽王职业模组：震颤机器人,好戏登台 / 危险游戏 / 隐藏机器
+ClassMod_Part_Mod_Beastmaster_08_TurboCharged,兽王职业模组：全自动,第二本能 / 暴怒攻击 / 超频
+ClassMod_Part_Mod_Beastmaster_09_Headcase,兽王职业模组：疯子,伏击猎物 / 不留痕迹 / 速度与激凸
+ClassMod_Part_Mod_Beastmaster_10_Botmaster,兽王职业模组：T4mer,残暴 / 他会咬人！ / 朝眼睛打！
 ClassMod_Part_Mod_BSM_Ixora_01,兽王职业模组 01,
 ClassMod_Part_Mod_GUN_Ixora_01,枪手职业模组 01,
 ClassMod_Part_Mod_Gunner_01_Grenadier,枪手职业模组：掷弹兵,
-ClassMod_Part_Mod_Gunner_02,枪手职业模组 02,
+ClassMod_Part_Mod_Gunner_02,枪手职业模组：指挥官,
 ClassMod_Part_Mod_Gunner_03_Firewalker,枪手职业模组：火行者,
 ClassMod_Part_Mod_Gunner_04_LowLife,枪手职业模组：恶棍,
-ClassMod_Part_Mod_Gunner_05_Enforcer,枪手职业模组：执行者,
-ClassMod_Part_Mod_Gunner_06_Ace,枪手职业模组：王牌,
-ClassMod_Part_Mod_Gunner_07_Scav,枪手职业模组：拾荒者,
-ClassMod_Part_Mod_Gunner_08_Infinity,枪手职业模组：无穷,
-ClassMod_Part_Mod_Gunner_09_ShockTrooper,枪手职业模组：电击兵,
+ClassMod_Part_Mod_Gunner_05_Enforcer,枪手职业模组：护盾少女,
+ClassMod_Part_Mod_Gunner_06_Ace,枪手职业模组：坦克加仑,
+ClassMod_Part_Mod_Gunner_07_Scav,枪手职业模组：神射手,
+ClassMod_Part_Mod_Gunner_08_Infinity,枪手职业模组：双纽线,
+ClassMod_Part_Mod_Gunner_09_ShockTrooper,枪手职业模组：谋士,
 ClassMod_Part_Mod_Gunner_10_BabyBoomer,枪手职业模组：小轰爆,
 ClassMod_Part_Mod_Operative_01_Deceiver,特工职业模组：骗子,
 ClassMod_Part_Mod_Operative_02_Ringleader,特工职业模组：罪魁祸首,
 ClassMod_Part_Mod_Operative_03_Disruptor,特工职业模组：破坏者,
-ClassMod_Part_Mod_Operative_04_Anarchist,特工职业模组：无政府主义者,
+ClassMod_Part_Mod_Operative_04_Anarchist,特工职业模组：自由斗士,
 ClassMod_Part_Mod_Operative_05_RabbleRouser,特工职业模组：煽动者,
 ClassMod_Part_Mod_Operative_06_Gadgeteer,特工职业模组：机械师,
 ClassMod_Part_Mod_Operative_07_Ruffian,特工职业模组：暴徒,
 ClassMod_Part_Mod_Operative_08_Troublemaker,特工职业模组：捣乱者,
 ClassMod_Part_Mod_Operative_09_Radical,特工职业模组：激进份子,
 ClassMod_Part_Mod_Operative_10_Agent,特工职业模组：探员,
-ClassMod_Part_Mod_Operative_Ixora_01,特工职业模组 01,
+ClassMod_Part_Mod_Operative_Ixora_01,特工职业模组：斗牛犬,
 ClassMod_Part_Mod_SIR_Ixora_01,魔女职业模组 01,
 ClassMod_Part_Mod_Siren_01_Tiger,魔女职业模组：老虎,
-ClassMod_Part_Mod_Siren_02_Elementalist,魔女职业模组：元素师,
+ClassMod_Part_Mod_Siren_02_Elementalist,魔女职业模组：兴风者,
 ClassMod_Part_Mod_Siren_03_Brawler,魔女职业模组：打手,
-ClassMod_Part_Mod_Siren_04_Monkey,魔女职业模组：猴子,
+ClassMod_Part_Mod_Siren_04_Monkey,魔女职业模组：螳螂,
 ClassMod_Part_Mod_Siren_05_Rabbit,魔女职业模组：兔子,
 ClassMod_Part_Mod_Siren_06_Artisan,魔女职业模组：工匠,
 ClassMod_Part_Mod_Siren_07_Master,魔女职业模组：大师,
 ClassMod_Part_Mod_Siren_08_Avenger,魔女职业模组：复仇者,
-ClassMod_Part_Mod_Siren_09_Dilenttante,魔女职业模组：业余爱好者,
+ClassMod_Part_Mod_Siren_09_Dilenttante,魔女职业模组：战士,
 ClassMod_Part_Mod_Siren_10_Pilgrim,魔女职业模组：朝圣者,
 ClassMod_Part_Operative_Rarity_01_Common,特工职业模组稀有度：普通,定义职业模组稀有度（不改变属性）
 ClassMod_Part_Operative_Rarity_02_Uncommon,特工职业模组稀有度：罕见,定义职业模组稀有度（不改变属性）
 ClassMod_Part_Operative_Rarity_03_Rare,特工职业模组稀有度：稀有,定义职业模组稀有度（不改变属性）
 ClassMod_Part_Operative_Rarity_04_VeryRare,特工职业模组稀有度：史诗,定义职业模组稀有度（不改变属性）
 ClassMod_Part_Operative_Rarity_05_Legendary,特工职业模组稀有度：传奇,定义职业模组稀有度（不改变属性）
-ClassMod_Part_Operative_Unique_01_Infiltrator,模组类型,树叶挂在树枝上颤抖的时候 就说有风刮过 潜入者 赞恩的武器伤害和移动速度提升，护盾值越低加成越多。赞恩开启主动技能时将会破除自身护盾。
-ClassMod_Part_Operative_Unique_02_Executor,模组类型,精心谋划 杀掉你遇到的每一个人 刽子手 杀戮技能。每当击杀一名敌人时，赞恩的精准度、操控性、暴击伤害、元素效果伤害和元素效果几率将会提升。
-ClassMod_Part_Operative_Unique_03_Expert,模组类型,要是你喜欢什么 那就给它自由 技术专家 杀戮技能。在击杀时有+5%几率减少SNTNL冷却时间或延长SNTNL持续时间。
-ClassMod_Part_Operative_Unique_04_Firebrand,模组类型,我们之间有火花 你能感受到吗？震惊者 为赞恩的数码克隆体赋予二进制强化。每当赞恩的数码克隆体受到近战伤害时都将在其周围创造一道电击新星。
-ClassMod_Part_Operative_Unique_05_Operative,模组类型,一首冰与辐射与酸与闪电与火花交织之歌 冷战分子 每当赞恩冰冻一名敌人时，此名敌人都将立即承受一种随机元素效果。
+ClassMod_Part_Operative_Unique_01_Infiltrator,特工职业模组：潜入者,树叶挂在树枝上颤抖的时候 就说有风刮过 潜入者 赞恩的武器伤害和移动速度提升，护盾值越低加成越多。赞恩开启主动技能时将会破除自身护盾。
+ClassMod_Part_Operative_Unique_02_Executor,特工职业模组：刽子手,精心谋划 杀掉你遇到的每一个人 刽子手 杀戮技能。每当击杀一名敌人时，赞恩的精准度、操控性、暴击伤害、元素效果伤害和元素效果几率将会提升。
+ClassMod_Part_Operative_Unique_03_Expert,特工职业模组：技术专家,要是你喜欢什么 那就给它自由 技术专家 杀戮技能。在击杀时有+5%几率减少SNTNL冷却时间或延长SNTNL持续时间。
+ClassMod_Part_Operative_Unique_04_Firebrand,特工职业模组：震惊者,我们之间有火花 你能感受到吗？震惊者 为赞恩的数码克隆体赋予二进制强化。每当赞恩的数码克隆体受到近战伤害时都将在其周围创造一道电击新星。
+ClassMod_Part_Operative_Unique_05_Operative,特工职业模组：冷战分子,一首冰与辐射与酸与闪电与火花交织之歌 冷战分子 每当赞恩冰冻一名敌人时，此名敌人都将立即承受一种随机元素效果。
 ClassMod_Part_Siren_Rarity_01_Common,魔女职业模组稀有度：普通,定义职业模组稀有度（不改变属性）
 ClassMod_Part_Siren_Rarity_02_Uncommon,魔女职业模组稀有度：罕见,定义职业模组稀有度（不改变属性）
 ClassMod_Part_Siren_Rarity_03_Rare,魔女职业模组稀有度：稀有,定义职业模组稀有度（不改变属性）
 ClassMod_Part_Siren_Rarity_04_VeryRare,魔女职业模组稀有度：史诗,定义职业模组稀有度（不改变属性）
 ClassMod_Part_Siren_Rarity_05_Legendary,魔女职业模组稀有度：传奇,定义职业模组稀有度（不改变属性）
-ClassMod_Part_Siren_Unique_01_Storm,模组类型,今天下雨了，真是糟糕的一天 灵气 阿玛拉首次受用主动技能对敌人造成伤害后，她都会在该位置制造出一团附带主动技能元素属性的伤害烟雾。烟雾伤害:+25/秒。
-ClassMod_Part_Siren_Unique_02_Dragon,模组类型,把脊椎骨撕裂 魔龙 阿玛拉用近战攻击击杀一名敌人时，就能触发其主动技能效果。
-ClassMod_Part_Siren_Unique_03_Bruiser,模组类型,我们离危险越近，离伤害就越远 断路器 阿玛拉获得伤害减免 该减免值取决于与敌人的距离 距离越近 伤害减免越高
-ClassMod_Part_Siren_Unique_04_Phasezerker,模组类型,我总是怒火中烧 相位狂战士 使用主动技能时，阿玛拉可获得最大狂涌叠加层数，但叠加层数会随时间减少。可获得3%武器伤害与10%技能冷却速率。最大狂涌层数: +5
-ClassMod_Part_Siren_Unique_05_Siren,模组类型,牢牢抓住它 元素师 阿玛拉相位擒拿一名敌人时，她的主动技能元素同时会施加给附近所有敌人。
+ClassMod_Part_Siren_Unique_01_Storm,魔女职业模组：元素师,今天下雨了，真是糟糕的一天 灵气 阿玛拉首次受用主动技能对敌人造成伤害后，她都会在该位置制造出一团附带主动技能元素属性的伤害烟雾。烟雾伤害:+25/秒。
+ClassMod_Part_Siren_Unique_02_Dragon,魔女职业模组：魔龙,把脊椎骨撕裂 魔龙 阿玛拉用近战攻击击杀一名敌人时，就能触发其主动技能效果。
+ClassMod_Part_Siren_Unique_03_Bruiser,魔女职业模组：断路器,我们离危险越近，离伤害就越远 断路器 阿玛拉获得伤害减免 该减免值取决于与敌人的距离 距离越近 伤害减免越高
+ClassMod_Part_Siren_Unique_04_Phasezerker,魔女职业模组：相位狂战士,我总是怒火中烧 相位狂战士 使用主动技能时，阿玛拉可获得最大狂涌叠加层数，但叠加层数会随时间减少。可获得3%武器伤害与10%技能冷却速率。最大狂涌层数: +5
+ClassMod_Part_Siren_Unique_05_Siren,魔女职业模组：灵气,牢牢抓住它 元素师 阿玛拉相位擒拿一名敌人时，她的主动技能元素同时会施加给附近所有敌人。
 ClassMod_Part_Skill_BeastMaster_AmbushPredator_Alisma,伏击猎物,职业模组技能
 ClassMod_Part_Skill_BeastMaster_Bond11,他会咬人,他会咬人 ！  当FL4K的宠物遭受伤害时，宠物会将部分伤害返还至攻击者身上。
 ClassMod_Part_Skill_BeastMaster_Bond2,大显身手,大显身手      杀戮技能。FL4K每杀死一名敌人，都将减少他的主动技能冷却时间。FL4K的宠物每杀死一名敌人，都将进一步减少主动技能冷却时间，而且会立刻重置攻击指令 。

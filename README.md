@@ -88,4 +88,7 @@ v0.1.6:
 - Bundled a subset of [LXGW WenKai Mono](https://github.com/lxgw/LxgwWenKai) (SIL OFL 1.1) as the CJK font. The
   subset was renamed to `BL3SaveEditorCJK` to respect the original Reserved Font Names; the license text is in
   `bl3_save_edit_ui/resources/font/OFL-BL3SaveEditorCJK.txt`.
+- Added official Chinese cosmetic names from the installed game's localization (`Game.locres` +
+  DLC plugin locres): character heads, character skins, ECHO themes, emotes, room decorations, weapon skins and
+  weapon trinkets (535 unique names, stored in `COSMETIC_NAMES_ZH.csv`).
 - Updated a few locked dependencies (`tokio`, `ntapi`, ...) so the project builds with a current Rust toolchain.

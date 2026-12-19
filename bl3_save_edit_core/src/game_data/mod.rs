@@ -4401,7 +4401,10 @@ pub struct GameDataKv {
 
 impl std::fmt::Display for GameDataKv {
     fn fmt(&self, f: &mut Formatter<'_>) -> std::fmt::Result {
-        write!(f, "{}", self.name)
+        match crate::resources::localized_cosmetic_name(self.name) {
+            Some(zh_name) => write!(f, "{}", zh_name),
+            None => write!(f, "{}", self.name),
+        }
     }
 }
 

@@ -57,6 +57,7 @@ fn main() {
     let localization_items = "resources/ITEM_LOCALIZATION_ZH.csv";
     let localization_extra_items = "resources/ITEM_LOCALIZATION_ZH_EXTRA.csv";
     let part_localization_items = "resources/PART_LOCALIZATION_ZH.csv";
+    let cosmetic_names = "resources/COSMETIC_NAMES_ZH.csv";
 
     for input in proto_inputs {
         println!("cargo:rerun-if-changed={}", input);
@@ -74,6 +75,7 @@ fn main() {
     println!("cargo:rerun-if-changed={}", localization_items);
     println!("cargo:rerun-if-changed={}", localization_extra_items);
     println!("cargo:rerun-if-changed={}", part_localization_items);
+    println!("cargo:rerun-if-changed={}", cosmetic_names);
 
     let mut all_game_data_inputs = Vec::new();
 
@@ -185,6 +187,11 @@ fn main() {
 
     let all_localization_parts_ron = ron::to_string(&all_localization_parts).unwrap();
 
+    // Localization (Chinese cosmetic names: heads, skins, ECHO themes, emotes, ...)
+    let all_cosmetic_names = gen_cosmetic_names(cosmetic_names);
+
+    let all_cosmetic_names_ron = ron::to_string(&all_cosmetic_names).unwrap();
+
     // Compress everything we need
     for (filename, output_data) in [
         (
@@ -215,6 +222,10 @@ fn main() {
         (
             "resources/PART_LOCALIZATION_ZH",
             all_localization_parts_ron,
+        ),
+        (
+            "resources/COSMETIC_NAMES_ZH",
+            all_cosmetic_names_ron,
         ),
     ] {
         let output_file = std::fs::OpenOptions::new()
@@ -341,7 +352,10 @@ pub struct GameDataKv {{
 
 impl std::fmt::Display for GameDataKv {{
     fn fmt(&self, f: &mut Formatter<'_>) -> std::fmt::Result {{
-        write!(f, "{{}}", self.name)
+        match crate::resources::localized_cosmetic_name(self.name) {{
+            Some(zh_name) => write!(f, "{{}}", zh_name),
+            None => write!(f, "{{}}", self.name),
+        }}
     }}
 }}
 
@@ -911,5 +925,38 @@ pub fn gen_localization_parts(input_name: &str) -> Vec<LocalizedPart> {
 
     rdr.records()
         .map(|r| LocalizedPart::from_record(r.unwrap()))
+        .collect()
+}
+
+#[derive(Debug, Serialize)]
+pub struct LocalizedCosmetic {
+    pub name: String,
+    pub zh_name: String,
+}
+
+impl LocalizedCosmetic {
+    pub fn from_record(record: StringRecord) -> Self {
+        let get = |idx: usize| {
+            record
+                .get(idx)
+                .map(|s| s.to_owned())
+                .unwrap_or_default()
+        };
+
+        Self {
+            name: get(0),
+            zh_name: get(1),
+        }
+    }
+}
+
+pub fn gen_cosmetic_names(input_name: &str) -> Vec<LocalizedCosmetic> {
+    let mut rdr = csv::ReaderBuilder::new()
+        .has_headers(true)
+        .from_path(input_name)
+        .unwrap();
+
+    rdr.records()
+        .map(|r| LocalizedCosmetic::from_record(r.unwrap()))
         .collect()
 }

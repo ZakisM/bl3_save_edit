@@ -40,6 +40,9 @@ const ITEM_LOCALIZATION_ZH_COMPRESSED: &[u8] =
 const PART_LOCALIZATION_ZH_COMPRESSED: &[u8] =
     include_bytes!("../../resources/PART_LOCALIZATION_ZH.ron.sz");
 
+const COSMETIC_NAMES_ZH_COMPRESSED: &[u8] =
+    include_bytes!("../../resources/COSMETIC_NAMES_ZH.ron.sz");
+
 pub static INVENTORY_SERIAL_DB: Lazy<InventorySerialDb> =
     Lazy::new(|| InventorySerialDb::load().expect("failed to load inventory serial db"));
 
@@ -110,6 +113,19 @@ static PART_LOCALIZATION_ZH_INDEX: Lazy<HashMap<String, usize>> = Lazy::new(|| {
     index
 });
 
+pub static COSMETIC_NAMES_ZH: Lazy<Vec<LocalizedCosmetic>> =
+    Lazy::new(|| load_compressed_data(COSMETIC_NAMES_ZH_COMPRESSED));
+
+static COSMETIC_NAMES_ZH_INDEX: Lazy<HashMap<String, usize>> = Lazy::new(|| {
+    let mut index: HashMap<String, usize> = HashMap::new();
+
+    for (idx, cosmetic) in COSMETIC_NAMES_ZH.iter().enumerate() {
+        index.entry(cosmetic.name.clone()).or_insert(idx);
+    }
+
+    index
+});
+
 static ZH_LOCALIZATION_ENABLED: AtomicBool = AtomicBool::new(true);
 
 /// Enables or disables Chinese item localization. Controlled by the UI language setting.
@@ -138,6 +154,18 @@ pub fn localized_part(part_name: &str) -> Option<&'static LocalizedPart> {
                 .and_then(|(_, last)| PART_LOCALIZATION_ZH_INDEX.get(last))
         })
         .map(|idx| &PART_LOCALIZATION_ZH[*idx])
+}
+
+/// Returns the official Chinese name for a cosmetic (character head/skin, ECHO theme, emote,
+/// room decoration, weapon skin/trinket, ...) matched by its English in-game name.
+pub fn localized_cosmetic_name(name: &str) -> Option<&'static str> {
+    if !zh_localization_enabled() {
+        return None;
+    }
+
+    COSMETIC_NAMES_ZH_INDEX
+        .get(name)
+        .map(|idx| COSMETIC_NAMES_ZH[*idx].zh_name.as_str())
 }
 
 fn zh_rarity_word(rarity: &str) -> Option<&'static str> {
@@ -435,6 +463,12 @@ pub struct LocalizedPart {
     pub zh_info: String,
 }
 
+#[derive(Debug, Default, Clone, Deserialize)]
+pub struct LocalizedCosmetic {
+    pub name: String,
+    pub zh_name: String,
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
@@ -563,5 +597,25 @@ mod tests {
             Some("史诗外星科技马里旺霰弹枪")
         );
         assert_eq!(translate_generic_balance_name("Pearl of Ineffable Knowledge"), None);
+    }
+
+    #[test]
+    fn test_cosmetic_name_localization() {
+        assert_eq!(COSMETIC_NAMES_ZH.len(), 535);
+
+        assert_eq!(localized_cosmetic_name("4NU Bust"), Some("4NU半身"));
+        assert_eq!(localized_cosmetic_name("Abyss4l"), Some("深渊之眼"));
+        assert_eq!(localized_cosmetic_name("Amp Stamp"), Some("放大标记"));
+        assert_eq!(localized_cosmetic_name("ECHO-3 Classic"), Some("ECHO-3经典"));
+        assert_eq!(
+            localized_cosmetic_name("Beastmaster Skin Default"),
+            Some("兽王默认皮肤")
+        );
+        assert_eq!(localized_cosmetic_name("Moze"), Some("莫泽"));
+        assert_eq!(localized_cosmetic_name("Bull Mozer"), Some("公牛莫泽尔"));
+        assert_eq!(
+            localized_cosmetic_name("FL4Kenstein's Monster"),
+            Some("FL4K科学怪人")
+        );
     }
 }
