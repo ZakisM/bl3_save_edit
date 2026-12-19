@@ -11,7 +11,8 @@ use bl3_save_edit_core::bl3_profile::sdu::ProfileSduSlot;
 
 use crate::bl3_ui::{Bl3Message, InteractionMessage};
 use crate::bl3_ui_style::{Bl3UiStyle, Bl3UiTooltipStyle};
-use crate::resources::fonts::{JETBRAINS_MONO, JETBRAINS_MONO_BOLD};
+use crate::i18n::{is_chinese, tr, tr_label};
+use crate::resources::fonts::{font_for_text, JETBRAINS_MONO, JETBRAINS_MONO_BOLD};
 use crate::views::manage_profile::profile::{ProfileInteractionMessage, SduMessage};
 use crate::views::manage_profile::ManageProfileInteractionMessage;
 use crate::views::InteractionExt;
@@ -48,12 +49,14 @@ impl SduUnlockField {
         let on_changed = self.on_changed.clone();
         let minimum = 0;
         let maximum = self.sdu_slot.maximum();
+        let name = tr_label(&self.name);
+        let name_font = font_for_text(&name, JETBRAINS_MONO);
 
         Row::new()
             .push(
-                TextMargin::new(&self.name, self.text_margin)
+                TextMargin::new(&name, self.text_margin)
                     .0
-                    .font(JETBRAINS_MONO)
+                    .font(name_font)
                     .size(17)
                     .color(Color::from_rgb8(220, 220, 220))
                     .width(Length::FillPortion(8)),
@@ -80,12 +83,16 @@ impl SduUnlockField {
                     .size(17)
                     .style(Bl3UiStyle)
                     .into_element(),
-                    format!("Level must be between {} and {}", minimum, maximum),
+                    if is_chinese() {
+                        format!("等级必须在 {} 到 {} 之间", minimum, maximum)
+                    } else {
+                        format!("Level must be between {} and {}", minimum, maximum)
+                    },
                     tooltip::Position::Top,
                 )
                 .gap(10)
                 .padding(10)
-                .font(JETBRAINS_MONO)
+                .font(if is_chinese() { crate::resources::fonts::CJK_FONT } else { JETBRAINS_MONO })
                 .size(17)
                 .style(Bl3UiTooltipStyle),
             )
@@ -117,8 +124,8 @@ impl SduUnlocker {
             Column::new()
                 .push(
                     Container::new(
-                        Text::new("SDU Management")
-                            .font(JETBRAINS_MONO_BOLD)
+                        Text::new(tr("SDU Management", "SDU 管理"))
+                            .font(font_for_text(tr("SDU Management", "SDU 管理"), JETBRAINS_MONO_BOLD))
                             .size(17)
                             .color(Color::from_rgb8(242, 203, 5)),
                     )
@@ -136,8 +143,11 @@ impl SduUnlocker {
                                 Container::new(
                                     Button::new(
                                         &mut self.unlock_all_button_state,
-                                        Text::new("Max All SDU Levels")
-                                            .font(JETBRAINS_MONO_BOLD)
+                                        Text::new(tr("Max All SDU Levels", "SDU 全部拉满"))
+                                            .font(font_for_text(
+                                                tr("Max All SDU Levels", "SDU 全部拉满"),
+                                                JETBRAINS_MONO_BOLD,
+                                            ))
                                             .size(17),
                                     )
                                     .on_press(InteractionMessage::ManageProfileInteraction(

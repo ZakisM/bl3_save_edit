@@ -4,6 +4,7 @@ use bl3_save_edit_core::bl3_profile::science_levels::BorderlandsScienceLevel;
 
 use crate::bl3_ui::{Bl3Message, InteractionMessage};
 use crate::bl3_ui_style::Bl3UiStyle;
+use crate::i18n::{is_chinese, tr};
 use crate::resources::fonts::JETBRAINS_MONO;
 use crate::views::manage_profile::profile::guardian_rewards::GuardianRewardUnlocker;
 use crate::views::manage_profile::profile::sdu::SduUnlocker;
@@ -83,8 +84,8 @@ pub enum GuardianRewardMessage {
 
 pub fn view(profile_state: &mut ProfileState) -> Container<Bl3Message> {
     let guardian_rank_tokens = Container::new(
-        LabelledElement::create(
-            "Guardian Rank Tokens",
+                LabelledElement::create(
+                    tr("Guardian Rank Tokens", "护卫者等级代币"),
             Length::Units(215),
             NumberInput::new(
                 &mut profile_state.guardian_rank_tokens_input_state,
@@ -114,8 +115,8 @@ pub fn view(profile_state: &mut ProfileState) -> Container<Bl3Message> {
     .style(Bl3UiStyle);
 
     let borderlands_science_level = Container::new(
-        LabelledElement::create(
-            "Borderlands Science Level",
+                LabelledElement::create(
+                    tr("Borderlands Science Level", "无主之地科学等级"),
             Length::Units(215),
             PickList::new(
                 &mut profile_state.science_level_selector,
@@ -129,7 +130,11 @@ pub fn view(profile_state: &mut ProfileState) -> Container<Bl3Message> {
                     )
                 },
             )
-            .font(JETBRAINS_MONO)
+            .font(if is_chinese() {
+                crate::resources::fonts::CJK_FONT
+            } else {
+                JETBRAINS_MONO
+            })
             .text_size(17)
             .width(Length::Fill)
             .padding(10)
@@ -144,8 +149,8 @@ pub fn view(profile_state: &mut ProfileState) -> Container<Bl3Message> {
     .style(Bl3UiStyle);
 
     let borderlands_science_tokens = Container::new(
-        LabelledElement::create(
-            "Borderlands Science Tokens",
+                LabelledElement::create(
+                    tr("Borderlands Science Tokens", "无主之地科学代币"),
             Length::Units(225),
             NumberInput::new(
                 &mut profile_state.science_tokens_input_state,

@@ -16,6 +16,7 @@ mod bl3_ui;
 mod bl3_ui_style;
 mod commands;
 mod config;
+mod i18n;
 mod resources;
 mod state_mappers;
 mod update;
@@ -33,6 +34,8 @@ fn main() -> Result<()> {
     env::set_var("RUST_LOG", "INFO");
 
     let config = Bl3Config::load();
+
+    i18n::set_language(config.language());
 
     let logs_dir = config.config_dir().join("logs");
     let backups_dir = config.config_dir().join("backups");

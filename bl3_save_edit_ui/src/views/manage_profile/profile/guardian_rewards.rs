@@ -11,7 +11,8 @@ use bl3_save_edit_core::bl3_profile::guardian_reward::GuardianReward;
 
 use crate::bl3_ui::{Bl3Message, InteractionMessage};
 use crate::bl3_ui_style::{Bl3UiStyle, Bl3UiTooltipStyle};
-use crate::resources::fonts::{JETBRAINS_MONO, JETBRAINS_MONO_BOLD};
+use crate::i18n::{is_chinese, tr, tr_label};
+use crate::resources::fonts::{font_for_text, JETBRAINS_MONO, JETBRAINS_MONO_BOLD};
 use crate::views::manage_profile::profile::{GuardianRewardMessage, ProfileInteractionMessage};
 use crate::views::manage_profile::ManageProfileInteractionMessage;
 use crate::views::InteractionExt;
@@ -51,12 +52,14 @@ impl GuardianRewardField {
         let on_changed = self.on_changed.clone();
         let minimum = 0;
         let maximum = i32::MAX;
+        let name = tr_label(&self.name);
+        let name_font = font_for_text(&name, JETBRAINS_MONO);
 
         Row::new()
             .push(
-                TextMargin::new(&self.name, self.text_margin)
+                TextMargin::new(&name, self.text_margin)
                     .0
-                    .font(JETBRAINS_MONO)
+                    .font(name_font)
                     .size(17)
                     .color(Color::from_rgb8(220, 220, 220))
                     .width(Length::FillPortion(6)),
@@ -83,12 +86,16 @@ impl GuardianRewardField {
                     .size(17)
                     .style(Bl3UiStyle)
                     .into_element(),
-                    format!("Reward must be between {} and {}", minimum, maximum),
+                    if is_chinese() {
+                        format!("奖励值必须在 {} 到 {} 之间", minimum, maximum)
+                    } else {
+                        format!("Reward must be between {} and {}", minimum, maximum)
+                    },
                     tooltip::Position::Top,
                 )
                 .gap(10)
                 .padding(10)
-                .font(JETBRAINS_MONO)
+                .font(if is_chinese() { crate::resources::fonts::CJK_FONT } else { JETBRAINS_MONO })
                 .size(17)
                 .style(Bl3UiTooltipStyle),
             )
@@ -224,8 +231,11 @@ impl GuardianRewardUnlocker {
             Column::new()
                 .push(
                     Container::new(
-                        Text::new("Guardian Rewards")
-                            .font(JETBRAINS_MONO_BOLD)
+                        Text::new(tr("Guardian Rewards", "护卫者奖励"))
+                            .font(font_for_text(
+                                tr("Guardian Rewards", "护卫者奖励"),
+                                JETBRAINS_MONO_BOLD,
+                            ))
                             .size(17)
                             .color(Color::from_rgb8(242, 203, 5)),
                     )
@@ -277,8 +287,14 @@ impl GuardianRewardUnlocker {
                                 Container::new(
                                     Button::new(
                                         &mut self.unlock_all_button_state,
-                                        Text::new("Max All Guardian Rewards")
-                                            .font(JETBRAINS_MONO_BOLD)
+                                        Text::new(tr(
+                                            "Max All Guardian Rewards",
+                                            "全部护卫者奖励拉满",
+                                        ))
+                                        .font(font_for_text(
+                                            tr("Max All Guardian Rewards", "全部护卫者奖励拉满"),
+                                            JETBRAINS_MONO_BOLD,
+                                        ))
                                             .size(17),
                                     )
                                     .on_press(InteractionMessage::ManageProfileInteraction(

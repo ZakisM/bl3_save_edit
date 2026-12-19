@@ -2,7 +2,8 @@ use iced::{button, text_input, Alignment, Button, Column, Container, Length, Row
 
 use crate::bl3_ui::{Bl3Message, InteractionMessage};
 use crate::bl3_ui_style::Bl3UiStyle;
-use crate::resources::fonts::{JETBRAINS_MONO, JETBRAINS_MONO_BOLD};
+use crate::i18n::tr;
+use crate::resources::fonts::{font_for_text, JETBRAINS_MONO, JETBRAINS_MONO_BOLD};
 use crate::views::manage_save::ManageSaveInteractionMessage;
 use crate::views::InteractionExt;
 use crate::widgets::labelled_element::LabelledElement;
@@ -31,7 +32,7 @@ pub fn view(currency_state: &mut CurrencyState) -> Container<Bl3Message> {
         Row::new()
             .push(
                 LabelledElement::create(
-                    "Money",
+                    tr("Money", "金钱"),
                     Length::Units(75),
                     NumberInput::new(
                         &mut currency_state.money_input_state,
@@ -60,7 +61,9 @@ pub fn view(currency_state: &mut CurrencyState) -> Container<Bl3Message> {
             .push(
                 Button::new(
                     &mut currency_state.max_money_button_state,
-                    Text::new("Max").font(JETBRAINS_MONO_BOLD).size(17),
+                    Text::new(tr("Max", "最大"))
+                        .font(font_for_text(tr("Max", "最大"), JETBRAINS_MONO_BOLD))
+                        .size(17),
                 )
                 .on_press(InteractionMessage::ManageSaveInteraction(
                     ManageSaveInteractionMessage::Currency(
@@ -81,7 +84,7 @@ pub fn view(currency_state: &mut CurrencyState) -> Container<Bl3Message> {
         Row::new()
             .push(
                 LabelledElement::create(
-                    "Eridium",
+                    tr("Eridium", "镒矿"),
                     Length::Units(75),
                     NumberInput::new(
                         &mut currency_state.eridium_input_state,
@@ -110,7 +113,9 @@ pub fn view(currency_state: &mut CurrencyState) -> Container<Bl3Message> {
             .push(
                 Button::new(
                     &mut currency_state.max_eridium_button_state,
-                    Text::new("Max").font(JETBRAINS_MONO_BOLD).size(17),
+                    Text::new(tr("Max", "最大"))
+                        .font(font_for_text(tr("Max", "最大"), JETBRAINS_MONO_BOLD))
+                        .size(17),
                 )
                 .on_press(InteractionMessage::ManageSaveInteraction(
                     ManageSaveInteractionMessage::Currency(

@@ -8,7 +8,8 @@ use bl3_save_edit_core::bl3_save::inventory_slot::InventorySlot;
 
 use crate::bl3_ui::{Bl3Message, InteractionMessage};
 use crate::bl3_ui_style::Bl3UiStyle;
-use crate::resources::fonts::{JETBRAINS_MONO, JETBRAINS_MONO_BOLD};
+use crate::i18n::{tr, tr_label};
+use crate::resources::fonts::{font_for_text, JETBRAINS_MONO, JETBRAINS_MONO_BOLD};
 use crate::views::manage_save::character::{
     CharacterGearUnlockedMessage, SaveCharacterInteractionMessage,
 };
@@ -44,14 +45,16 @@ impl GearUnlockCheckbox {
 
     pub fn view(&mut self) -> Element<Bl3Message> {
         let on_checked = self.on_checked.clone();
+        let name = tr_label(&self.name);
+        let name_font = font_for_text(&name, JETBRAINS_MONO);
 
-        Checkbox::new(self.is_unlocked, &self.name, move |c| {
+        Checkbox::new(self.is_unlocked, name, move |c| {
             InteractionMessage::ManageSaveInteraction(ManageSaveInteractionMessage::Character(
                 SaveCharacterInteractionMessage::GearMessage(on_checked(c)),
             ))
         })
         .size(20)
-        .font(JETBRAINS_MONO)
+        .font(name_font)
         .text_color(Color::from_rgb8(220, 220, 220))
         .text_size(17)
         .style(Bl3UiStyle)
@@ -104,8 +107,11 @@ impl GearUnlocker {
             Column::new()
                 .push(
                     Container::new(
-                        Text::new("Gear Management")
-                            .font(JETBRAINS_MONO_BOLD)
+                        Text::new(tr("Gear Management", "装备管理"))
+                            .font(font_for_text(
+                                tr("Gear Management", "装备管理"),
+                                JETBRAINS_MONO_BOLD,
+                            ))
                             .size(17)
                             .color(Color::from_rgb8(242, 203, 5)),
                     )

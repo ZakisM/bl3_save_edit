@@ -11,7 +11,6 @@ use iced::{
 };
 use rayon::iter::{IndexedParallelIterator, IntoParallelRefIterator, ParallelIterator};
 use rayon::slice::ParallelSliceMut;
-use strum::Display;
 use tracing::error;
 
 use bl3_save_edit_core::bl3_item::{
@@ -21,15 +20,21 @@ use bl3_save_edit_core::bl3_item::{
 use bl3_save_edit_core::bl3_profile::Bl3Profile;
 use bl3_save_edit_core::bl3_save::character_data::MAX_CHARACTER_LEVEL;
 use bl3_save_edit_core::bl3_save::Bl3Save;
-use bl3_save_edit_core::resources::{INVENTORY_SERIAL_DB, LOOTLEMON_ITEMS};
+use bl3_save_edit_core::resources::{
+    localized_generic_balance_name, localized_item_for, INVENTORY_SERIAL_DB, LOOTLEMON_ITEMS,
+};
 use parts::available_parts;
 use parts::available_parts::AvailablePartTypeIndex;
 use parts::current_parts::CurrentPartTypeIndex;
+use list_item_contents::item_type_label;
 
 use crate::bl3_ui::{Bl3Message, InteractionMessage, MessageResult};
 use crate::bl3_ui_style::{Bl3UiStyle, Bl3UiStyleNoBorder, Bl3UiTooltipStyle};
 use crate::commands::interaction;
-use crate::resources::fonts::{JETBRAINS_MONO, JETBRAINS_MONO_BOLD};
+use crate::i18n::{is_chinese, tr};
+use crate::resources::fonts::{
+    font_for_text, JETBRAINS_MONO, JETBRAINS_MONO_BOLD,
+};
 use crate::util;
 use crate::util::ErrorExt;
 use crate::views::item_editor::item_editor_list_item::ItemEditorListItem;
@@ -239,12 +244,23 @@ impl ItemEditorStateExt for ItemEditorState {
     }
 }
 
-#[derive(Debug, Display, Clone, Eq, PartialEq)]
+#[derive(Debug, Clone, Eq, PartialEq)]
 pub enum ItemListTabType {
-    #[strum(to_string = "Items")]
     Items,
-    #[strum(to_string = "Lootlemon Items")]
     Lootlemon,
+}
+
+impl std::fmt::Display for ItemListTabType {
+    fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
+        write!(
+            f,
+            "{}",
+            match self {
+                ItemListTabType::Items => tr("Items", "物品"),
+                ItemListTabType::Lootlemon => tr("Lootlemon Items", "Lootlemon 物品"),
+            }
+        )
+    }
 }
 
 impl std::default::Default for ItemListTabType {
@@ -974,15 +990,24 @@ where
     let item_list_tab_type = &item_editor_state.item_list_tab_type;
 
     let serial_importer_tooltip_msg = if cfg!(target_os = "macos") {
-        "Paste an Item Serial here using CMD+V"
+        tr("Paste an Item Serial here using CMD+V", "在此粘贴物品序列码（CMD+V）")
     } else {
-        "Paste an Item Serial here using CTRL+V"
+        tr("Paste an Item Serial here using CTRL+V", "在此粘贴物品序列码（CTRL+V）")
+    };
+
+    let import_label = tr("Import", "导入");
+    let create_item_label = tr("Create Item", "创建物品");
+    let set_label = tr("Set", "设置");
+    let all_levels_tooltip = if is_chinese() {
+        format!("等级必须在 1 到 {} 之间", MAX_CHARACTER_LEVEL)
+    } else {
+        format!("Level must be between 1 and {}", MAX_CHARACTER_LEVEL)
     };
 
     let serial_importer = Row::new()
         .push(
             LabelledElement::create(
-                "Import Serial",
+                tr("Import Serial", "导入序列码"),
                 Length::Units(120),
                 Tooltip::new(
                     TextInputLimited::new(
@@ -1007,7 +1032,7 @@ where
                 )
                 .gap(10)
                 .padding(10)
-                .font(JETBRAINS_MONO)
+                .font(font_for_text(serial_importer_tooltip_msg, JETBRAINS_MONO))
                 .size(17)
                 .style(Bl3UiTooltipStyle),
             )
@@ -1018,7 +1043,9 @@ where
         .push(
             Button::new(
                 &mut item_editor_state.import_serial_button_state,
-                Text::new("Import").font(JETBRAINS_MONO_BOLD).size(17),
+                Text::new(import_label)
+                    .font(font_for_text(import_label, JETBRAINS_MONO_BOLD))
+                    .size(17),
             )
             .on_press(interaction_message(
                 ItemEditorInteractionMessage::ImportItemFromSerialPressed,
@@ -1032,7 +1059,9 @@ where
     let create_item_button = Container::new(
         Button::new(
             &mut item_editor_state.create_item_button_state,
-            Text::new("Create Item").font(JETBRAINS_MONO_BOLD).size(17),
+            Text::new(create_item_label)
+                .font(font_for_text(create_item_label, JETBRAINS_MONO_BOLD))
+                .size(17),
         )
         .on_press(interaction_message(
             ItemEditorInteractionMessage::CreateItemPressed,
@@ -1046,7 +1075,7 @@ where
         Row::new()
             .push(
                 LabelledElement::create(
-                    "All Levels",
+                    tr("All Levels", "全部等级"),
                     Length::Units(95),
                     Tooltip::new(
                         NumberInput::new(
@@ -1064,12 +1093,12 @@ where
                         .size(17)
                         .style(Bl3UiStyle)
                         .into_element(),
-                        format!("Level must be between 1 and {}", MAX_CHARACTER_LEVEL),
+                        all_levels_tooltip.clone(),
                         tooltip::Position::Top,
                     )
                     .gap(10)
                     .padding(10)
-                    .font(JETBRAINS_MONO)
+                    .font(font_for_text(&all_levels_tooltip, JETBRAINS_MONO))
                     .size(17)
                     .style(Bl3UiTooltipStyle),
                 )
@@ -1080,7 +1109,9 @@ where
             .push(
                 Button::new(
                     &mut item_editor_state.all_item_levels_button_state,
-                    Text::new("Set").font(JETBRAINS_MONO_BOLD).size(17),
+                    Text::new(set_label)
+                        .font(font_for_text(set_label, JETBRAINS_MONO_BOLD))
+                        .size(17),
                 )
                 .on_press(interaction_message(
                     ItemEditorInteractionMessage::SetAllItemLevelsPressed,
@@ -1152,9 +1183,30 @@ where
         .width(Length::Fill);
 
     let item_list_search_input_placeholder = match item_editor_state.item_list_tab_type {
-        ItemListTabType::Items => format!("Search {} items...", number_of_items),
-        ItemListTabType::Lootlemon => format!("Search {} items...", number_of_lootlemon_items),
+        ItemListTabType::Items => {
+            if is_chinese() {
+                format!(
+                    "搜索 {} 件物品（中文名/红字/效果）...",
+                    number_of_items
+                )
+            } else {
+                format!("Search {} items...", number_of_items)
+            }
+        }
+        ItemListTabType::Lootlemon => {
+            if is_chinese() {
+                format!(
+                    "搜索 {} 件物品（中文名/红字/效果）...",
+                    number_of_lootlemon_items
+                )
+            } else {
+                format!("Search {} items...", number_of_lootlemon_items)
+            }
+        }
     };
+
+    let item_list_search_input_font =
+        font_for_text(&item_list_search_input_placeholder, JETBRAINS_MONO);
 
     let item_list_search_input = match item_list_tab_type {
         ItemListTabType::Items => TextInputLimited::new(
@@ -1181,7 +1233,7 @@ where
         .push(
             item_list_search_input
                 .0
-                .font(JETBRAINS_MONO)
+                .font(item_list_search_input_font)
                 .padding(10)
                 .size(18)
                 .style(Bl3UiStyle)
@@ -1208,8 +1260,8 @@ where
             {
                 curr = curr.push(
                     Container::new(
-                        Text::new(format!("{}s", item_type.to_string()))
-                            .font(JETBRAINS_MONO_BOLD)
+                        Text::new(item_type_label(item_type))
+                            .font(font_for_text(item_type_label(item_type), JETBRAINS_MONO_BOLD))
                             .size(18)
                             .color(Color::from_rgb8(242, 203, 5)),
                     )
@@ -1260,8 +1312,11 @@ where
                 } else {
                     item_list_contents = item_list_contents.push(
                         Container::new(
-                            Text::new(NO_SEARCH_RESULTS_FOUND_MESSAGE)
-                                .font(JETBRAINS_MONO_BOLD)
+                            Text::new(tr(NO_SEARCH_RESULTS_FOUND_MESSAGE, "未找到匹配的物品。"))
+                                .font(font_for_text(
+                                    tr(NO_SEARCH_RESULTS_FOUND_MESSAGE, "未找到匹配的物品。"),
+                                    JETBRAINS_MONO_BOLD,
+                                ))
                                 .size(17)
                                 .color(Color::from_rgb8(220, 220, 220)),
                         )
@@ -1274,8 +1329,17 @@ where
             } else {
                 item_list_contents = item_list_contents.push(
                     Container::new(
-                        Text::new("Please Import/Create an item to get started.")
-                            .font(JETBRAINS_MONO_BOLD)
+                        Text::new(tr(
+                            "Please Import/Create an item to get started.",
+                            "请先导入或创建一个物品。",
+                        ))
+                        .font(font_for_text(
+                            tr(
+                                "Please Import/Create an item to get started.",
+                                "请先导入或创建一个物品。",
+                            ),
+                            JETBRAINS_MONO_BOLD,
+                        ))
                             .size(17)
                             .color(Color::from_rgb8(220, 220, 220)),
                     )
@@ -1308,8 +1372,11 @@ where
                         {
                             curr = curr.push(
                                 Container::new(
-                                    Text::new(format!("{}s", item_type.to_string()))
-                                        .font(JETBRAINS_MONO_BOLD)
+                                    Text::new(item_type_label(item_type))
+                                        .font(font_for_text(
+                                            item_type_label(item_type),
+                                            JETBRAINS_MONO_BOLD,
+                                        ))
                                         .size(18)
                                         .color(Color::from_rgb8(242, 203, 5)),
                                 )
@@ -1350,8 +1417,11 @@ where
             } else {
                 item_list_contents = item_list_contents.push(
                     Container::new(
-                        Text::new(NO_SEARCH_RESULTS_FOUND_MESSAGE)
-                            .font(JETBRAINS_MONO_BOLD)
+                                Text::new(tr(NO_SEARCH_RESULTS_FOUND_MESSAGE, "未找到匹配的物品。"))
+                                    .font(font_for_text(
+                                        tr(NO_SEARCH_RESULTS_FOUND_MESSAGE, "未找到匹配的物品。"),
+                                        JETBRAINS_MONO_BOLD,
+                                    ))
                             .size(17)
                             .color(Color::from_rgb8(220, 220, 220)),
                     )
@@ -1413,6 +1483,23 @@ pub fn get_filtered_items(
         balance_part_to_search
             .map(|n| n.contains(&search_items_query))
             .unwrap_or(false)
+            || localized_generic_balance_name(
+                item.balance_part().name.as_deref().unwrap_or_default(),
+            )
+            .map(|n| n.to_lowercase().contains(&search_items_query))
+            .unwrap_or(false)
+            || localized_item_for(item)
+                .map(|localized| {
+                    let query = search_items_query;
+
+                    localized.zh_name.to_lowercase().contains(query)
+                        || localized.en_name.to_lowercase().contains(query)
+                        || localized.red_text.to_lowercase().contains(query)
+                        || localized.effect.to_lowercase().contains(query)
+                        || localized.drops.to_lowercase().contains(query)
+                        || localized.skills.to_lowercase().contains(query)
+                })
+                .unwrap_or(false)
             || item
                 .manufacturer_part()
                 .short_ident

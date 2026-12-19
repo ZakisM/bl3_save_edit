@@ -7,7 +7,8 @@ use bl3_save_edit_core::file_helper::Bl3FileType;
 
 use crate::bl3_ui::{Bl3Message, InteractionMessage, MessageResult};
 use crate::bl3_ui_style::Bl3UiStyle;
-use crate::resources::fonts::JETBRAINS_MONO;
+use crate::i18n::tr;
+use crate::resources::fonts::{font_for_text, JETBRAINS_MONO};
 use crate::views::InteractionExt;
 
 #[derive(Debug, Default)]
@@ -28,16 +29,25 @@ pub enum ChooseSaveInteractionMessage {
 }
 
 pub fn view(choose_save_directory_state: &mut ChooseSaveDirectoryState) -> Container<Bl3Message> {
-    let dir_button_text = Text::new("Select Borderlands 3 Save/Profile folder")
-        .font(JETBRAINS_MONO)
+    let dir_button_text = Text::new(tr(
+        "Select Borderlands 3 Save/Profile folder",
+        "选择《无主之地3》存档/档案文件夹",
+    ))
+        .font(font_for_text(
+            tr(
+                "Select Borderlands 3 Save/Profile folder",
+                "选择《无主之地3》存档/档案文件夹",
+            ),
+            JETBRAINS_MONO,
+        ))
         .size(20)
         .color(Color::from_rgb8(220, 220, 220));
 
     let mut dir_button = Button::new(
         &mut choose_save_directory_state.choose_dir_button_state,
-        Text::new("Select...")
+        Text::new(tr("Select...", "选择..."))
             .horizontal_alignment(Horizontal::Center)
-            .font(JETBRAINS_MONO)
+            .font(font_for_text(tr("Select...", "选择..."), JETBRAINS_MONO))
             .size(18),
     )
     .padding(10)

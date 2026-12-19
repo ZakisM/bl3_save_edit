@@ -61,3 +61,34 @@ Thanks to the [iced](https://github.com/iced-rs/iced) project for allowing me to
 
 Thanks to the [Ajour](https://github.com/ajour/ajour) project for their methods of bundling Rust Apps as well as
 updating them.
+
+# Fork changes
+
+This is a personal fork of `ZakisM/bl3_save_edit` (GPL-3.0). The following changes were made on top of upstream
+v0.1.6:
+
+- Updated `bl3_save_edit_core/resources/LOOTLEMON_BL3_ITEMS.csv` to the current Lootlemon item list (535 items,
+  adding the 44 epic class mods that were missing from the 2021 list).
+- Added Chinese item localization (`bl3_save_edit_core/resources/ITEM_LOCALIZATION_ZH.csv`): Chinese item names,
+  red text, effects, drop locations, class mod skills and notes. Data comes from the community
+  "红字与装备公式详解 1.21" spreadsheet and Lootlemon.
+- The item editor now shows Chinese names (with the English name below), localizes rarity/type/manufacturer tags,
+  supports searching by Chinese name/red text/effects, shows a Chinese info panel for the selected item, and
+  localizes the main item editor controls.
+- Added a language switch (简体中文 / English) in Settings. The choice is stored in `config.toml` as `language`
+  (`"zh-CN"` by default, or `"en"`) and applies immediately. All main pages (general/character/inventory/
+  currency/vehicle, profile/keys/bank, item editor, save selection, settings, navigation tabs and the top bar)
+  switch between Chinese and the original English texts.
+- The item editor also shows Chinese names/effects for all 3376 known parts (from `PART_LOCALIZATION_ZH.csv`,
+  built from the Chinese parts spreadsheet plus community references such as the 1.21 red-text guide), translates
+  part categories, generic (non-unique) item names such as "Legendary Artifact"/"Operative Legendary COM" and
+  common inventory-data/manufacturer entries. Named item names, descriptions and red text come from
+  `ITEM_LOCALIZATION_ZH.csv`; `ITEM_LOCALIZATION_ZH_EXTRA.csv` adds 43 named items/variants missing from the
+  Lootlemon table (e.g. Company Man, Shlooter, Seventh Sense variants, Vault Hunter's Relic).
+- Bundled a subset of [LXGW WenKai Mono](https://github.com/lxgw/LxgwWenKai) (SIL OFL 1.1) as the CJK font. The
+  subset was renamed to `BL3SaveEditorCJK` to respect the original Reserved Font Names; the license text is in
+  `bl3_save_edit_ui/resources/font/OFL-BL3SaveEditorCJK.txt`.
+- Added official Chinese cosmetic names from the installed game's localization (`Game.locres` +
+  DLC plugin locres): character heads, character skins, ECHO themes, emotes, room decorations, weapon skins and
+  weapon trinkets (535 unique names, stored in `COSMETIC_NAMES_ZH.csv`).
+- Updated a few locked dependencies (`tokio`, `ntapi`, ...) so the project builds with a current Rust toolchain.

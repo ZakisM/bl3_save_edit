@@ -9,7 +9,8 @@ use bl3_save_edit_core::game_data::GameDataKv;
 
 use crate::bl3_ui::{Bl3Message, InteractionMessage};
 use crate::bl3_ui_style::{Bl3UiStyle, Bl3UiTooltipStyle};
-use crate::resources::fonts::JETBRAINS_MONO;
+use crate::i18n::{is_chinese, tr};
+use crate::resources::fonts::{font_for_text, JETBRAINS_MONO};
 use crate::views::manage_save::character::ammo::AmmoSetter;
 use crate::views::manage_save::character::gear::GearUnlocker;
 use crate::views::manage_save::character::sdu::SduUnlocker;
@@ -117,7 +118,7 @@ pub fn view(character_state: &mut CharacterState) -> Container<Bl3Message> {
 
     let character_name = Container::new(
         LabelledElement::create(
-            "Name",
+            tr("Name", "姓名"),
             Length::Units(75),
             TextInputLimited::new(
                 &mut character_state.name_input_state,
@@ -147,7 +148,7 @@ pub fn view(character_state: &mut CharacterState) -> Container<Bl3Message> {
 
     let player_class = Container::new(
         LabelledElement::create(
-            "Class",
+            tr("Class", "职业"),
             Length::Units(65),
             PickList::new(
                 &mut character_state.player_class_selector,
@@ -161,7 +162,11 @@ pub fn view(character_state: &mut CharacterState) -> Container<Bl3Message> {
                     )
                 },
             )
-            .font(JETBRAINS_MONO)
+            .font(if is_chinese() {
+                crate::resources::fonts::CJK_FONT
+            } else {
+                JETBRAINS_MONO
+            })
             .text_size(17)
             .width(Length::Fill)
             .padding(10)
@@ -181,7 +186,7 @@ pub fn view(character_state: &mut CharacterState) -> Container<Bl3Message> {
 
     let level = Container::new(
         LabelledElement::create(
-            "Level",
+            tr("Level", "等级"),
             Length::Units(60),
             Tooltip::new(
                 NumberInput::new(
@@ -203,12 +208,19 @@ pub fn view(character_state: &mut CharacterState) -> Container<Bl3Message> {
                 .size(17)
                 .style(Bl3UiStyle)
                 .into_element(),
-                format!("Level must be between 1 and {}", MAX_CHARACTER_LEVEL),
+                if crate::i18n::is_chinese() {
+                    format!("等级必须在 1 到 {} 之间", MAX_CHARACTER_LEVEL)
+                } else {
+                    format!("Level must be between 1 and {}", MAX_CHARACTER_LEVEL)
+                },
                 tooltip::Position::Top,
             )
             .gap(10)
             .padding(10)
-            .font(JETBRAINS_MONO)
+            .font(font_for_text(
+                tr("Level must be between 1 and {}", "等级必须在 1 到 {} 之间"),
+                JETBRAINS_MONO,
+            ))
             .size(17)
             .style(Bl3UiTooltipStyle),
         )
@@ -221,7 +233,7 @@ pub fn view(character_state: &mut CharacterState) -> Container<Bl3Message> {
 
     let experience_points = Container::new(
         LabelledElement::create(
-            "Experience",
+            tr("Experience", "经验值"),
             Length::Units(95),
             Tooltip::new(
                 NumberInput::new(
@@ -243,12 +255,21 @@ pub fn view(character_state: &mut CharacterState) -> Container<Bl3Message> {
                 .size(17)
                 .style(Bl3UiStyle)
                 .into_element(),
-                "Experience must be between 0 and 9,520,932",
+                tr(
+                    "Experience must be between 0 and 9,520,932",
+                    "经验值必须在 0 到 9,520,932 之间",
+                ),
                 tooltip::Position::Top,
             )
             .gap(10)
             .padding(10)
-            .font(JETBRAINS_MONO)
+            .font(font_for_text(
+                tr(
+                    "Experience must be between 0 and 9,520,932",
+                    "经验值必须在 0 到 9,520,932 之间",
+                ),
+                JETBRAINS_MONO,
+            ))
             .size(17)
             .style(Bl3UiTooltipStyle),
         )
@@ -261,7 +282,7 @@ pub fn view(character_state: &mut CharacterState) -> Container<Bl3Message> {
 
     let ability_points = Container::new(
         LabelledElement::create(
-            "Skill Points",
+            tr("Skill Points", "技能点"),
             Length::Units(130),
             NumberInput::new(
                 &mut character_state.ability_points_input_state,

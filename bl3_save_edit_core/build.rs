@@ -54,6 +54,10 @@ fn main() {
     ];
 
     let lootlemon_items = "resources/LOOTLEMON_BL3_ITEMS.csv";
+    let localization_items = "resources/ITEM_LOCALIZATION_ZH.csv";
+    let localization_extra_items = "resources/ITEM_LOCALIZATION_ZH_EXTRA.csv";
+    let part_localization_items = "resources/PART_LOCALIZATION_ZH.csv";
+    let cosmetic_names = "resources/COSMETIC_NAMES_ZH.csv";
 
     for input in proto_inputs {
         println!("cargo:rerun-if-changed={}", input);
@@ -68,6 +72,10 @@ fn main() {
     }
 
     println!("cargo:rerun-if-changed={}", lootlemon_items);
+    println!("cargo:rerun-if-changed={}", localization_items);
+    println!("cargo:rerun-if-changed={}", localization_extra_items);
+    println!("cargo:rerun-if-changed={}", part_localization_items);
+    println!("cargo:rerun-if-changed={}", cosmetic_names);
 
     let mut all_game_data_inputs = Vec::new();
 
@@ -168,6 +176,22 @@ fn main() {
 
     let all_lootlemon_items_ron = ron::to_string(&all_lootlemon_items).unwrap();
 
+    // Localization (Chinese item names/descriptions)
+    let mut all_localization_items = gen_localization_items(localization_items);
+    all_localization_items.extend(gen_localization_items(localization_extra_items));
+
+    let all_localization_items_ron = ron::to_string(&all_localization_items).unwrap();
+
+    // Localization (Chinese part names/descriptions)
+    let all_localization_parts = gen_localization_parts(part_localization_items);
+
+    let all_localization_parts_ron = ron::to_string(&all_localization_parts).unwrap();
+
+    // Localization (Chinese cosmetic names: heads, skins, ECHO themes, emotes, ...)
+    let all_cosmetic_names = gen_cosmetic_names(cosmetic_names);
+
+    let all_cosmetic_names_ron = ron::to_string(&all_cosmetic_names).unwrap();
+
     // Compress everything we need
     for (filename, output_data) in [
         (
@@ -191,6 +215,18 @@ fn main() {
             inventory_manufacturer_parts_ron,
         ),
         ("resources/LOOTLEMON_ITEMS", all_lootlemon_items_ron),
+        (
+            "resources/ITEM_LOCALIZATION_ZH",
+            all_localization_items_ron,
+        ),
+        (
+            "resources/PART_LOCALIZATION_ZH",
+            all_localization_parts_ron,
+        ),
+        (
+            "resources/COSMETIC_NAMES_ZH",
+            all_cosmetic_names_ron,
+        ),
     ] {
         let output_file = std::fs::OpenOptions::new()
             .create(true)
@@ -316,7 +352,10 @@ pub struct GameDataKv {{
 
 impl std::fmt::Display for GameDataKv {{
     fn fmt(&self, f: &mut Formatter<'_>) -> std::fmt::Result {{
-        write!(f, "{{}}", self.name)
+        match crate::resources::localized_cosmetic_name(self.name) {{
+            Some(zh_name) => write!(f, "{{}}", zh_name),
+            None => write!(f, "{{}}", self.name),
+        }}
     }}
 }}
 
@@ -786,5 +825,138 @@ pub fn gen_lootlemon_items(input_name: &str) -> Vec<LootlemonItem> {
     rdr.records()
         .into_iter()
         .map(|r| LootlemonItem::from_record(r.unwrap()))
+        .collect()
+}
+
+#[derive(Debug, Serialize)]
+pub struct LocalizedItem {
+    pub balance: String,
+    pub signature: Vec<String>,
+    pub zh_name: String,
+    pub en_name: String,
+    pub rarity: String,
+    pub category: String,
+    pub item_type: String,
+    pub manufacturer: String,
+    pub content: String,
+    pub elements: String,
+    pub red_text: String,
+    pub effect: String,
+    pub drops: String,
+    pub skills: String,
+    pub notes: String,
+    pub link: String,
+}
+
+impl LocalizedItem {
+    pub fn from_record(record: StringRecord) -> Self {
+        let get = |idx: usize| {
+            record
+                .get(idx)
+                .map(|s| s.trim().to_owned())
+                .unwrap_or_default()
+        };
+
+        Self {
+            balance: get(0).to_lowercase(),
+            signature: get(1)
+                .split(';')
+                .filter(|s| !s.trim().is_empty())
+                .map(|s| s.trim().to_owned())
+                .collect(),
+            zh_name: get(2),
+            en_name: get(3),
+            rarity: get(4),
+            category: get(5),
+            item_type: get(6),
+            manufacturer: get(7),
+            content: get(8),
+            elements: get(9),
+            red_text: get(10),
+            effect: get(11),
+            drops: get(12),
+            skills: get(13),
+            notes: get(14),
+            link: get(15),
+        }
+    }
+}
+
+pub fn gen_localization_items(input_name: &str) -> Vec<LocalizedItem> {
+    let mut rdr = csv::ReaderBuilder::new()
+        .has_headers(true)
+        .from_path(input_name)
+        .unwrap();
+
+    rdr.records()
+        .map(|r| LocalizedItem::from_record(r.unwrap()))
+        .collect()
+}
+
+#[derive(Debug, Serialize)]
+pub struct LocalizedPart {
+    pub part: String,
+    pub zh_name: String,
+    pub zh_info: String,
+}
+
+impl LocalizedPart {
+    pub fn from_record(record: StringRecord) -> Self {
+        let get = |idx: usize| {
+            record
+                .get(idx)
+                .map(|s| s.trim().to_owned())
+                .unwrap_or_default()
+        };
+
+        Self {
+            part: get(0),
+            zh_name: get(1),
+            zh_info: get(2),
+        }
+    }
+}
+
+pub fn gen_localization_parts(input_name: &str) -> Vec<LocalizedPart> {
+    let mut rdr = csv::ReaderBuilder::new()
+        .has_headers(true)
+        .from_path(input_name)
+        .unwrap();
+
+    rdr.records()
+        .map(|r| LocalizedPart::from_record(r.unwrap()))
+        .collect()
+}
+
+#[derive(Debug, Serialize)]
+pub struct LocalizedCosmetic {
+    pub name: String,
+    pub zh_name: String,
+}
+
+impl LocalizedCosmetic {
+    pub fn from_record(record: StringRecord) -> Self {
+        let get = |idx: usize| {
+            record
+                .get(idx)
+                .map(|s| s.to_owned())
+                .unwrap_or_default()
+        };
+
+        Self {
+            name: get(0),
+            zh_name: get(1),
+        }
+    }
+}
+
+pub fn gen_cosmetic_names(input_name: &str) -> Vec<LocalizedCosmetic> {
+    let mut rdr = csv::ReaderBuilder::new()
+        .has_headers(true)
+        .from_path(input_name)
+        .unwrap();
+
+    rdr.records()
+        .map(|r| LocalizedCosmetic::from_record(r.unwrap()))
         .collect()
 }

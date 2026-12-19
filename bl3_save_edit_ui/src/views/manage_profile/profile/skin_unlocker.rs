@@ -10,7 +10,8 @@ use bl3_save_edit_core::bl3_profile::skins::{
 
 use crate::bl3_ui::{Bl3Message, InteractionMessage};
 use crate::bl3_ui_style::Bl3UiStyle;
-use crate::resources::fonts::{JETBRAINS_MONO, JETBRAINS_MONO_BOLD};
+use crate::i18n::{tr, tr_label};
+use crate::resources::fonts::{font_for_text, JETBRAINS_MONO, JETBRAINS_MONO_BOLD};
 use crate::views::manage_profile::profile::{ProfileInteractionMessage, SkinUnlockedMessage};
 use crate::views::manage_profile::ManageProfileInteractionMessage;
 use crate::views::InteractionExt;
@@ -44,15 +45,18 @@ impl SkinUnlockCheckbox {
 
     pub fn view(&mut self) -> Element<Bl3Message> {
         let on_checked = self.on_checked.clone();
+        let name = tr_label(&self.name);
+        let label = format!(
+            "{} [{}/{}]",
+            name,
+            self.skin_data.current,
+            self.skin_data.skin_type.maximum()
+        );
+        let label_font = font_for_text(&label, JETBRAINS_MONO);
 
         Checkbox::new(
             self.is_unlocked,
-            format!(
-                "{} [{}/{}]",
-                &self.name,
-                self.skin_data.current,
-                self.skin_data.skin_type.maximum()
-            ),
+            label,
             move |c| {
                 InteractionMessage::ManageProfileInteraction(
                     ManageProfileInteractionMessage::Profile(
@@ -62,7 +66,7 @@ impl SkinUnlockCheckbox {
             },
         )
         .size(20)
-        .font(JETBRAINS_MONO)
+        .font(label_font)
         .text_color(Color::from_rgb8(220, 220, 220))
         .text_size(17)
         .style(Bl3UiStyle)
@@ -129,8 +133,11 @@ impl SkinUnlocker {
             Column::new()
                 .push(
                     Container::new(
-                        Text::new("Skin Unlocker")
-                            .font(JETBRAINS_MONO_BOLD)
+                        Text::new(tr("Skin Unlocker", "外观解锁"))
+                            .font(font_for_text(
+                                tr("Skin Unlocker", "外观解锁"),
+                                JETBRAINS_MONO_BOLD,
+                            ))
                             .size(17)
                             .color(Color::from_rgb8(242, 203, 5)),
                     )

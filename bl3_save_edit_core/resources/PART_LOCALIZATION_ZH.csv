@@ -1,0 +1,3377 @@
+﻿Part,ZhName,ZhInfo
+Artifact_Part_Ability_AtomBalm,原子香膏,原子香膏      扩大辐射状态效果的光环：光环伤害+50%，爆炸辐射伤害+18%，爆炸伤害+18%。
+Artifact_Part_Ability_BloodFrenzy,狂战士,狂战士        和敌人近战肉搏以触发狂暴：冲刺速度+13%，射速+9%，持续10秒。
+Artifact_Part_Ability_CausticCoast,腐蚀海岸,腐蚀海岸      滑铲时发射腐蚀碎片，撞击后立刻爆炸：额外腐蚀伤害50%，碎片射速10/秒
+Artifact_Part_Ability_Cauterizer,灼烧,灼烧          滑铲时命中敌人后生成一处岩浆坑洼：额外燃烧伤害+73%，坑洼冷却时间10秒。
+Artifact_Part_Ability_CommanderPlanetoid,小行星司令,小行星司令    近战攻击时可造成75%额外元素伤害。元素类型每过5秒改变一次。
+Artifact_Part_Ability_CorrosiveStone,腐蚀之石,腐蚀之石      所有近战攻击都增加了腐蚀伤害：额外腐蚀伤害80%
+Artifact_Part_Ability_CosmicCrater,宇宙巨坑,宇宙巨坑      落地猛击时随机造成一片元素坑洼，持续5秒。
+Artifact_Part_Ability_CryoStone,冰冻之石,冰冻之石      所有近战攻击都增加了冰冻伤害：额外冰冻伤害80%
+Artifact_Part_Ability_Deathless,不死,不死          只保留1点生命值，护盾容量+100%，+25%护盾充能速度，-20%护盾充能延迟。
+Artifact_Part_Ability_Deathrattle,亡语,亡语          撤销死亡效果，自动获得一个卷土重来。装备了亡语时，技能会在死亡时重置。每个卷土重来释放之后都可以获得伤害和射速提升，效果持续60秒。伤害提升30%，射速提升30%
+Artifact_Part_Ability_ElDragonJr,巨龙之力,巨龙之力  近战燃烧几率100%，滑铲燃烧几率100%，落地猛击燃烧几率100%
+Artifact_Part_Ability_ElectricBanjo,电子班卓,"电子班卓    星辰之力, 子弹触发几率 +20%（子弹几率触发效果 将附近敌人连锁触电）"
+Artifact_Part_Ability_ElectricSlide,带电滑铲,带电滑铲      滑铲时生成一道弧形闪电，电击附近的敌人：电击伤害73%，电击目标4个。
+Artifact_Part_Ability_ElementalOrigin,元素投影仪,元素投影仪    受到一种元素伤害时，会为自身的攻击附加同样的元素伤害：伤害加成183%。
+Artifact_Part_Ability_FastHands,扒手,扒手          造成近战伤害可补充弹药：弹药重填8%，返还给队友的弹药8%。
+Artifact_Part_Ability_FireStone,火焰之石,火焰之石      所有近战攻击都增加了燃烧伤害：额外电击伤害80%
+Artifact_Part_Ability_FleshMelter,烤肉器,烤肉器        凭借腐蚀伤害杀死敌人后，腐蚀伤害会在短时间内提升：腐蚀伤害加成+25%，最大层数5，持续时间8.8秒。
+Artifact_Part_Ability_Grave,坟墓,坟墓 近战伤害+100% 武器伤害+20% 溅射伤害+15% 低于50%hp增加近战伤害 低于20%hp增加武器伤害 低于5%hp增加溅射伤害
+Artifact_Part_Ability_HolyGrail1,圣杯,圣杯          复活一名盟友之后，你和盟友将提升武器伤害、移动速度和生命值恢复，效果持续60秒。被动加成：+10%最大生命值，每秒恢复1%生命
+Artifact_Part_Ability_HolyGrail2,珀西瓦尔的圣杯,珀西瓦尔的圣杯    复活一名盟友之后，你和盟友将提升武器伤害、移动速度和生命值恢复，效果持续60秒。被动加成：+20%最大生命值，每秒恢复2%生命
+Artifact_Part_Ability_HolyGrail3,亚瑟国王的圣杯,亚瑟国王的圣杯    复活一名盟友之后，你和盟友将提升武器伤害、移动速度和生命值恢复，效果持续60秒。被动加成：+30%最大生命值，每秒恢复3%生命
+Artifact_Part_Ability_HotDrop,灼热飞弹,灼热飞弹      落地猛击后生成3枚燃烧溅射物，造成岩浆坑洼：猛击额外燃烧伤害88%，重击范围+28%。
+Artifact_Part_Ability_IceSpiker,寒冰钉刺,寒冰钉刺      落地猛击后向前方发射3枚穿透敌人的冰冻射弹：猛击额外冰冻伤害88%，重击范围+28%。
+Artifact_Part_Ability_KnifeDrain,刀子消耗,刀子消耗      一部分近战伤害会以生命值的形式返还给你：近战生命吸取+75%。
+Artifact_Part_Ability_LastStand,能力,最后一战      当生命值低于50%时获得暂时性的无敌效果：持续时间5秒，冷却40秒。
+Artifact_Part_Ability_LoadedDice,灌铅骰子,灌铅骰子      最大生命值-75%，大大提升你的运气。
+Artifact_Part_Ability_LootExpander,掠夺扩张,掠夺扩张      增加拾取物中现金、生命值和弹药的数量：现金+119%，弹药+25%，生命值+43%。
+Artifact_Part_Ability_Lunacy,癫狂,癫狂          护盾容量加倍，但会大幅增加护盾的充能延迟。
+Artifact_Part_Ability_MindMelt,心灵熔化,心灵熔化      落地猛击后生成一个跟随你移动的辐射光环：猛击额外辐射伤害88%，重击范围+28%，持续8秒。
+Artifact_Part_Ability_MoxxisEndowment,莫西的天赋,莫西的天赋    +8%战斗经验值
+Artifact_Part_Ability_MysteriousAmulet,神秘护符,神秘护符      熵？格雷。多留意下你收藏的那些玩意儿。  加成未知
+Artifact_Part_Ability_OttoIdol,奥托神像,奥托神像      击杀一个敌人后你的生命值回复其总量的+18%
+Artifact_Part_Ability_PhoenixTears,凤凰泪,凤凰泪      卷土重来恢复100%生命值.
+Artifact_Part_Ability_PUK,禁讳知识宝珠,禁讳知识宝珠  连续成功命中可使每次命中增加1%伤害，最多叠加15次，叠加到最大层数时，获得额外+90%的伤害。
+Artifact_Part_Ability_PullOutMethod,拔出法,拔出法        落地猛击时会产出奇点效果，将前方的敌人拉进奇点。
+Artifact_Part_Ability_RadiationStone,辐射之石,辐射之石      所有近战攻击都增加了辐射伤害：额外辐射伤害80%
+Artifact_Part_Ability_Radiodead,死亡电台,死亡电台      滑铲时命中敌人后生成一处辐射坑洼：额外辐射伤害73%，持续时间5秒。
+Artifact_Part_Ability_RearEnder,追撞,追撞         强化落地猛击：落地猛击伤害+59%，落地猛击半径+28%，重击击退+53%。
+Artifact_Part_Ability_Relic,寻到更好的战利品,寻到更好的战利品   运气+45.00“提升发现稀有战利品的几率”
+Artifact_Part_Ability_RoadWarrior,公路战士,公路战士    滑铲时释放3个圆锯攻击敌人。
+Artifact_Part_Ability_RocketBoots,火箭靴,火箭靴        滑铲时可发射一连串的自导火箭，造成燃烧伤害。
+Artifact_Part_Ability_Safegaurd,守护,守护          落地猛击时回出发一个能够减少57%来袭攻击伤害的护盾，持续5秒。
+Artifact_Part_Ability_Salvo,发射台,发射台        落地猛击时可发射一连串的自导火箭。
+Artifact_Part_Ability_ShatterRig,破冰器,破冰器        对冰封的目标造成更高的冰冻伤害：额外冰冻伤害+35%，冰冻效率+50%。
+Artifact_Part_Ability_Shlooter,宝藏射手,
+Artifact_Part_Ability_ShockStone,电击之石,电击之石      所有近战攻击都增加了电击伤害：额外电击伤害80%
+Artifact_Part_Ability_Snowdrift,吹雪,吹雪          滑铲结束时放出一颗雪球对敌人造成冰冻伤害：额外冰冻伤害73%，滑铲速度+102%，冷却时间5秒。
+Artifact_Part_Ability_SparkPlug,火花塞,火花塞        落地猛击后生成一个电击线圈：猛击额外电击伤害88%，重击范围+28%，持续8秒。
+Artifact_Part_Ability_SplatterGun,溅射枪,溅射枪        滑铲时霰弹枪伤害变为+50%。
+Artifact_Part_Ability_StaticTouch,静电充能,静电充能      滑铲时能够造出一个静电荷，让你下次近战攻击时获得额外50%电击伤害秉对附近敌人造成连锁伤害。
+Artifact_Part_Ability_Toboggan,平底雪橇,
+Artifact_Part_Ability_ToxicRevenger,剧毒复仇者,剧毒复仇者    落地猛击后生成一个大范围的腐蚀坑洼：猛击额外腐蚀伤害88%，重击范围+28%，持续5秒。
+Artifact_Part_Ability_Vengeance,世仇,世仇 （紫）   猛击时增加额外75%伤害，可发射火箭，并将25%的伤害转化为生命值恢复。
+Artifact_Part_Ability_VictoryRush,胜利突击,胜利突击      击杀一名恶棍可触发胜利狂涌：移动速度和伤害+18%，持续60秒。
+Artifact_Part_Ability_WhiteElephant,白象,白象          近战攻击时有30%几率为目标附上一颗粘性炸弹。
+Artifact_Part_CompanyMan_Base,打工人,
+Artifact_Part_Rarity_Common,神器稀有度：普通,定义神器稀有度（不改变属性）
+Artifact_Part_Rarity_Legendary,神器稀有度：传奇,定义神器稀有度（不改变属性）
+Artifact_Part_Rarity_Rare,神器稀有度：稀有,定义神器稀有度（不改变属性）
+Artifact_Part_Rarity_Uncommon,神器稀有度：罕见,定义神器稀有度（不改变属性）
+Artifact_Part_Rarity_VeryRare,神器稀有度：史诗,定义神器稀有度（不改变属性）
+Artifact_Part_Stat_ElDragonJr,主词条,N/A
+Artifact_Part_Stat_ElectricBanjo,主词条,N/A
+Artifact_Part_Stat_Grave,主词条,N/A
+Artifact_Part_Stat_Lunacy,癫狂,神器词条（癫狂）
+Artifact_Part_Stat_PhoenixTears,主词条,N/A
+Artifact_Part_Stat_PUK,PUK 词条,神器特殊词条
+Artifact_Part_Stat_Relic,主词条,N/A
+Artifact_Part_Stat_RoadWarrior,主词条,N/A
+Artifact_Part_Stat_Vengeance,主词条,N/A
+Artifact_Part_Stats_Accuracy,神器词条：精准度,武器准确率+26%
+Artifact_Part_Stats_ActionSkillCooldown,神器词条：主动技能冷却速率,神器随机词条
+Artifact_Part_Stats_AreaDamage,神器词条：范围伤害,范围性伤害+33%
+Artifact_Part_Stats_Asbestos,主词条,火焰抗性+29%
+Artifact_Part_Stats_ATLAS,,阿特拉斯武器弹夹容量+83%，阿特拉斯武器射速+20%
+Artifact_Part_Stats_BleedoutDuration,副词条,殊死一搏持续时间+40%
+Artifact_Part_Stats_BleedoutMoveSpeed,副词条,殊死一搏时的移动速度+37%
+Artifact_Part_Stats_Brawler,主词条,近战伤害+25%
+Artifact_Part_Stats_Breaching,主词条,散弹伤害+17%
+Artifact_Part_Stats_CompanyMan_Atlas_Accuracy,打工人·阿特拉斯：精准度,打工人神器的厂商增益词条
+Artifact_Part_Stats_CompanyMan_Atlas_CritDamage1,打工人·阿特拉斯：暴击伤害 I,打工人神器的厂商增益词条
+Artifact_Part_Stats_CompanyMan_Atlas_CritDamage2,打工人·阿特拉斯：暴击伤害 II,打工人神器的厂商增益词条
+Artifact_Part_Stats_CompanyMan_Atlas_Damage1,打工人·阿特拉斯：枪械伤害 I,打工人神器的厂商增益词条
+Artifact_Part_Stats_CompanyMan_Atlas_Damage2,打工人·阿特拉斯：枪械伤害 II,打工人神器的厂商增益词条
+Artifact_Part_Stats_CompanyMan_Atlas_FireRate,打工人·阿特拉斯：射速,打工人神器的厂商增益词条
+Artifact_Part_Stats_CompanyMan_Atlas_MagSize,打工人·阿特拉斯：弹匣容量,打工人神器的厂商增益词条
+Artifact_Part_Stats_CompanyMan_Atlas_ReloadSpeed,打工人·阿特拉斯：装填速度,打工人神器的厂商增益词条
+Artifact_Part_Stats_CompanyMan_CoV_Accuracy,打工人·秘藏之子：精准度,打工人神器的厂商增益词条
+Artifact_Part_Stats_CompanyMan_CoV_CritDamage1,打工人·秘藏之子：暴击伤害 I,打工人神器的厂商增益词条
+Artifact_Part_Stats_CompanyMan_CoV_CritDamage2,打工人·秘藏之子：暴击伤害 II,打工人神器的厂商增益词条
+Artifact_Part_Stats_CompanyMan_CoV_Damage1,打工人·秘藏之子：枪械伤害 I,打工人神器的厂商增益词条
+Artifact_Part_Stats_CompanyMan_CoV_Damage2,打工人·秘藏之子：枪械伤害 II,打工人神器的厂商增益词条
+Artifact_Part_Stats_CompanyMan_CoV_FireRate,打工人·秘藏之子：射速,打工人神器的厂商增益词条
+Artifact_Part_Stats_CompanyMan_CoV_MagSize,打工人·秘藏之子：弹匣容量,打工人神器的厂商增益词条
+Artifact_Part_Stats_CompanyMan_CoV_ReloadSpeed,打工人·秘藏之子：装填速度,打工人神器的厂商增益词条
+Artifact_Part_Stats_CompanyMan_Dahl_Accuracy,打工人·达尔：精准度,打工人神器的厂商增益词条
+Artifact_Part_Stats_CompanyMan_Dahl_CritDamage1,打工人·达尔：暴击伤害 I,打工人神器的厂商增益词条
+Artifact_Part_Stats_CompanyMan_Dahl_CritDamage2,打工人·达尔：暴击伤害 II,打工人神器的厂商增益词条
+Artifact_Part_Stats_CompanyMan_Dahl_Damage1,打工人·达尔：枪械伤害 I,打工人神器的厂商增益词条
+Artifact_Part_Stats_CompanyMan_Dahl_Damage2,打工人·达尔：枪械伤害 II,打工人神器的厂商增益词条
+Artifact_Part_Stats_CompanyMan_Dahl_FireRate,打工人·达尔：射速,打工人神器的厂商增益词条
+Artifact_Part_Stats_CompanyMan_Dahl_MagSize,打工人·达尔：弹匣容量,打工人神器的厂商增益词条
+Artifact_Part_Stats_CompanyMan_Dahl_ReloadSpeed,打工人·达尔：装填速度,打工人神器的厂商增益词条
+Artifact_Part_Stats_CompanyMan_Hyperion_Accuracy,打工人·亥伯龙：精准度,打工人神器的厂商增益词条
+Artifact_Part_Stats_CompanyMan_Hyperion_CritDamage1,打工人·亥伯龙：暴击伤害 I,打工人神器的厂商增益词条
+Artifact_Part_Stats_CompanyMan_Hyperion_CritDamage2,打工人·亥伯龙：暴击伤害 II,打工人神器的厂商增益词条
+Artifact_Part_Stats_CompanyMan_Hyperion_Damage1,打工人·亥伯龙：枪械伤害 I,打工人神器的厂商增益词条
+Artifact_Part_Stats_CompanyMan_Hyperion_Damage2,打工人·亥伯龙：枪械伤害 II,打工人神器的厂商增益词条
+Artifact_Part_Stats_CompanyMan_Hyperion_FireRate,打工人·亥伯龙：射速,打工人神器的厂商增益词条
+Artifact_Part_Stats_CompanyMan_Hyperion_MagSize,打工人·亥伯龙：弹匣容量,打工人神器的厂商增益词条
+Artifact_Part_Stats_CompanyMan_Hyperion_ReloadSpeed,打工人·亥伯龙：装填速度,打工人神器的厂商增益词条
+Artifact_Part_Stats_CompanyMan_Jakobs_Accuracy,打工人·雅各布斯：精准度,打工人神器的厂商增益词条
+Artifact_Part_Stats_CompanyMan_Jakobs_CritDamage1,打工人·雅各布斯：暴击伤害 I,打工人神器的厂商增益词条
+Artifact_Part_Stats_CompanyMan_Jakobs_CritDamage2,打工人·雅各布斯：暴击伤害 II,打工人神器的厂商增益词条
+Artifact_Part_Stats_CompanyMan_Jakobs_Damage1,打工人·雅各布斯：枪械伤害 I,打工人神器的厂商增益词条
+Artifact_Part_Stats_CompanyMan_Jakobs_Damage2,打工人·雅各布斯：枪械伤害 II,打工人神器的厂商增益词条
+Artifact_Part_Stats_CompanyMan_Jakobs_FireRate,打工人·雅各布斯：射速,打工人神器的厂商增益词条
+Artifact_Part_Stats_CompanyMan_Jakobs_MagSize,打工人·雅各布斯：弹匣容量,打工人神器的厂商增益词条
+Artifact_Part_Stats_CompanyMan_Jakobs_ReloadSpeed,打工人·雅各布斯：装填速度,打工人神器的厂商增益词条
+Artifact_Part_Stats_CompanyMan_Maliwan_Accuracy,打工人·马里旺：精准度,打工人神器的厂商增益词条
+Artifact_Part_Stats_CompanyMan_Maliwan_CritDamage1,打工人·马里旺：暴击伤害 I,打工人神器的厂商增益词条
+Artifact_Part_Stats_CompanyMan_Maliwan_CritDamage2,打工人·马里旺：暴击伤害 II,打工人神器的厂商增益词条
+Artifact_Part_Stats_CompanyMan_Maliwan_Damage1,打工人·马里旺：枪械伤害 I,打工人神器的厂商增益词条
+Artifact_Part_Stats_CompanyMan_Maliwan_Damage2,打工人·马里旺：枪械伤害 II,打工人神器的厂商增益词条
+Artifact_Part_Stats_CompanyMan_Maliwan_FireRate,打工人·马里旺：射速,打工人神器的厂商增益词条
+Artifact_Part_Stats_CompanyMan_Maliwan_MagSize,打工人·马里旺：弹匣容量,打工人神器的厂商增益词条
+Artifact_Part_Stats_CompanyMan_Maliwan_ReloadSpeed,打工人·马里旺：装填速度,打工人神器的厂商增益词条
+Artifact_Part_Stats_CompanyMan_Tediore_Accuracy,打工人·泰迪尔：精准度,打工人神器的厂商增益词条
+Artifact_Part_Stats_CompanyMan_Tediore_CritDamage1,打工人·泰迪尔：暴击伤害 I,打工人神器的厂商增益词条
+Artifact_Part_Stats_CompanyMan_Tediore_CritDamage2,打工人·泰迪尔：暴击伤害 II,打工人神器的厂商增益词条
+Artifact_Part_Stats_CompanyMan_Tediore_Damage1,打工人·泰迪尔：枪械伤害 I,打工人神器的厂商增益词条
+Artifact_Part_Stats_CompanyMan_Tediore_Damage2,打工人·泰迪尔：枪械伤害 II,打工人神器的厂商增益词条
+Artifact_Part_Stats_CompanyMan_Tediore_FireRate,打工人·泰迪尔：射速,打工人神器的厂商增益词条
+Artifact_Part_Stats_CompanyMan_Tediore_MagSize,打工人·泰迪尔：弹匣容量,打工人神器的厂商增益词条
+Artifact_Part_Stats_CompanyMan_Tediore_ReloadSpeed,打工人·泰迪尔：装填速度,打工人神器的厂商增益词条
+Artifact_Part_Stats_CompanyMan_Torgue_Accuracy,打工人·托格：精准度,打工人神器的厂商增益词条
+Artifact_Part_Stats_CompanyMan_Torgue_CritDamage1,打工人·托格：暴击伤害 I,打工人神器的厂商增益词条
+Artifact_Part_Stats_CompanyMan_Torgue_CritDamage2,打工人·托格：暴击伤害 II,打工人神器的厂商增益词条
+Artifact_Part_Stats_CompanyMan_Torgue_Damage1,打工人·托格：枪械伤害 I,打工人神器的厂商增益词条
+Artifact_Part_Stats_CompanyMan_Torgue_Damage2,打工人·托格：枪械伤害 II,打工人神器的厂商增益词条
+Artifact_Part_Stats_CompanyMan_Torgue_FireRate,打工人·托格：射速,打工人神器的厂商增益词条
+Artifact_Part_Stats_CompanyMan_Torgue_MagSize,打工人·托格：弹匣容量,打工人神器的厂商增益词条
+Artifact_Part_Stats_CompanyMan_Torgue_ReloadSpeed,打工人·托格：装填速度,打工人神器的厂商增益词条
+Artifact_Part_Stats_CompanyMan_Vladof_Accuracy,打工人·弗拉多夫：精准度,打工人神器的厂商增益词条
+Artifact_Part_Stats_CompanyMan_Vladof_CritDamage1,打工人·弗拉多夫：暴击伤害 I,打工人神器的厂商增益词条
+Artifact_Part_Stats_CompanyMan_Vladof_CritDamage2,打工人·弗拉多夫：暴击伤害 II,打工人神器的厂商增益词条
+Artifact_Part_Stats_CompanyMan_Vladof_Damage1,打工人·弗拉多夫：枪械伤害 I,打工人神器的厂商增益词条
+Artifact_Part_Stats_CompanyMan_Vladof_Damage2,打工人·弗拉多夫：枪械伤害 II,打工人神器的厂商增益词条
+Artifact_Part_Stats_CompanyMan_Vladof_FireRate,打工人·弗拉多夫：射速,打工人神器的厂商增益词条
+Artifact_Part_Stats_CompanyMan_Vladof_MagSize,打工人·弗拉多夫：弹匣容量,打工人神器的厂商增益词条
+Artifact_Part_Stats_CompanyMan_Vladof_ReloadSpeed,打工人·弗拉多夫：装填速度,打工人神器的厂商增益词条
+Artifact_Part_Stats_Contaminated,主词条,辐射伤害+16%
+Artifact_Part_Stats_CorrosiveDamage,神器词条：腐蚀伤害,腐蚀伤害+16%
+Artifact_Part_Stats_CorrosiveDoTChance,副词条,腐蚀机率+27%
+Artifact_Part_Stats_CorrosiveResist,副词条,腐蚀抗性+29%
+Artifact_Part_Stats_CryoDamage_2,神器词条：冰冻伤害（2级）,神器随机词条
+Artifact_Part_Stats_CryoDamage_3,神器词条：冰冻伤害（3级）,冰冻伤害+16%
+Artifact_Part_Stats_CryoEfficiency,副词条,冰冻效率+27%
+Artifact_Part_Stats_CryoResist,副词条,冰冻抗性+29%
+Artifact_Part_Stats_DeadEye,主词条,手枪伤害+17%
+Artifact_Part_Stats_Durable,主词条,腐蚀抗性+29%
+Artifact_Part_Stats_FireDamage_2,神器词条：火焰伤害（2级）,神器随机词条
+Artifact_Part_Stats_FireDamage_3,神器词条：火焰伤害（3级）,燃烧伤害+16%
+Artifact_Part_Stats_FireDoTChance,副词条,燃烧机率+27%
+Artifact_Part_Stats_FireRate,神器词条：射速,神器随机词条
+Artifact_Part_Stats_FireResist,副词条,燃烧抗性+29%
+Artifact_Part_Stats_Frozen,主词条,冰冻伤害+16%
+Artifact_Part_Stats_Greasy,主词条,冲锋枪伤害+17%
+Artifact_Part_Stats_Grenadier,主词条,手榴弹伤害+30%
+Artifact_Part_Stats_Grounded,主词条,电击抗性+29%
+Artifact_Part_Stats_Hasty,主词条,移动速度+8%
+Artifact_Part_Stats_HealthRegen,神器词条：生命恢复,每秒回复149生命值
+Artifact_Part_Stats_HollowPoint,主词条,突击步枪伤害+17%
+Artifact_Part_Stats_Hulking,主词条,重武器伤害+17%
+Artifact_Part_Stats_Insulated,主词条,冰冻抗性+29%
+Artifact_Part_Stats_Jakobs1,,雅各布斯武器弹夹容量+43%，雅各布斯武器装填速度+17%
+Artifact_Part_Stats_LeadCoated,主词条,辐射抗性+29%
+Artifact_Part_Stats_Loaded,主词条,弹夹容量+40%
+Artifact_Part_Stats_LongLasting,主词条,主动技能冷却速率+21%
+Artifact_Part_Stats_LongRange,主词条,狙击枪伤害+17%
+Artifact_Part_Stats_Lucky,主词条,幸运+12.67
+Artifact_Part_Stats_Lustrous,主词条,元素抗性+23%
+Artifact_Part_Stats_MagazineSize,神器词条：弹匣容量,弹夹容量+40%
+Artifact_Part_Stats_MaxHealth,副词条,最大生命值+1487
+Artifact_Part_Stats_MaxShieldCapacity,副词条,最大护盾值+1666
+Artifact_Part_Stats_MeleeDamage,神器词条：近战伤害,近战伤害+25%
+Artifact_Part_Stats_Melty,主词条,腐蚀伤害+16%
+Artifact_Part_Stats_Movespeed,副词条,移动速度+8%
+Artifact_Part_Stats_Precision,主词条,武器精准度+26%
+Artifact_Part_Stats_Quickdraw,主词条,武器装弹速度+14%
+Artifact_Part_Stats_RadiationDamage,神器词条：辐射伤害,辐射伤害+16%
+Artifact_Part_Stats_RadiationDoTChance,副词条,辐射机率+27%
+Artifact_Part_Stats_RadiationResist,副词条,辐射抗性+29%
+Artifact_Part_Stats_Ravaging,主词条,范围性伤害+33%
+Artifact_Part_Stats_ReloadSpeed,神器词条：装填速度,武器装弹速度+14%
+Artifact_Part_Stats_ShieldRechargeDelay,副词条,护盾充能延迟-30%
+Artifact_Part_Stats_ShieldRechargeRate,副词条,护盾充能速率+30%
+Artifact_Part_Stats_ShockDamage,神器词条：电击伤害,电击伤害+16%
+Artifact_Part_Stats_ShockDoTChance,副词条,电击机率+27%
+Artifact_Part_Stats_ShockResist,副词条,电击抗性+29%
+Artifact_Part_Stats_Spicy,主词条,燃烧伤害+16%
+Artifact_Part_Stats_Stalwart,主词条,最大护盾值+1666
+Artifact_Part_Stats_Tediore,神器词条：泰迪尔,泰迪尔武器准确度+35%，泰迪尔武器弹夹容量+138%
+Artifact_Part_Stats_Unyielding,主词条,殊死一搏倒地时间+40%
+Artifact_Part_Stats_Vigorous,主词条,最大生命值+1487
+Artifact_Part_Stats_Vladof,神器词条：弗拉多夫,弗拉多夫武器射速+10%，弗拉多夫武器弹夹容量+67%
+Artifact_Part_Stats_XPMultiplier,副词条,从战斗获得的经验值+7%
+Artifact_Part_Stats_Zappy,主词条,电击伤害+16%
+ClassMod_Part_Beastmaster_Rarity_01_Common,兽王职业模组稀有度：普通,定义职业模组稀有度（不改变属性）
+ClassMod_Part_Beastmaster_Rarity_02_Uncommon,兽王职业模组稀有度：罕见,定义职业模组稀有度（不改变属性）
+ClassMod_Part_Beastmaster_Rarity_03_Rare,兽王职业模组稀有度：稀有,定义职业模组稀有度（不改变属性）
+ClassMod_Part_Beastmaster_Rarity_04_VeryRare,兽王职业模组稀有度：史诗,定义职业模组稀有度（不改变属性）
+ClassMod_Part_Beastmaster_Rarity_05_Legendary,兽王职业模组稀有度：传奇,定义职业模组稀有度（不改变属性）
+ClassMod_Part_Beastmaster_Unique_01_Friendbot,兽王职业模组：友方机器人,别担心 狗没死 友方机器人 击杀怪物后，宠物会卷土重来。宠物伤害+20%
+ClassMod_Part_Beastmaster_Unique_02_CosmicStalker,兽王职业模组：宇宙潜行怪龙,就像捕鸟人陷阱里的鸟 宇宙潜行怪龙 FL4K的狩猎技能增强25%
+ClassMod_Part_Beastmaster_Unique_03_BountyHunter,兽王职业模组：赏金猎人,世界上只有两种阶层 就是猎人与猎物 赏金猎人 在造成枪械伤害时FL4K有3%几率激活已购买的任意杀戮技能，头目现在被FL4k的狩猎技能视为人类、野兽与机器人。
+ClassMod_Part_Beastmaster_Unique_04_DE4DEYE,兽王职业模组：神枪手,把他们切成一块一块的 神枪手 FL4K与其宠物对生命值高于75%的敌人造成35%额外伤害。
+ClassMod_Part_Beastmaster_Unique_05_RakkCommander,兽王职业模组：飞龙指挥官,准备好拉克了 飞龙指挥官 飞龙出击！获得一次额外冲锋。
+ClassMod_Part_Beastmaster_Unique_06_RedFang,兽王职业模组：赤红之牙,表意与绿色 赤红之牙 伽马爆发激活时FL4K的宠物嘲讽所有敌人。
+ClassMod_Part_Beastmaster_Unique_07_BlueFang,,.   苍蓝之牙  隐踪状态下击杀敌人后有33%的几率补充一次隐踪暴击，并延长隐踪的持续时间 3秒。
+ClassMod_Part_Character_Beastmaster,配件,兽王模组
+ClassMod_Part_Character_Gunner,配件,枪手模组
+ClassMod_Part_Character_Operative,配件,特工模组
+ClassMod_Part_Character_Siren,配件,魔女模组
+ClassMod_Part_Gunner_Rarity_01_Common,枪手职业模组稀有度：普通,定义职业模组稀有度（不改变属性）
+ClassMod_Part_Gunner_Rarity_02_Uncommon,枪手职业模组稀有度：罕见,定义职业模组稀有度（不改变属性）
+ClassMod_Part_Gunner_Rarity_03_Rare,枪手职业模组稀有度：稀有,定义职业模组稀有度（不改变属性）
+ClassMod_Part_Gunner_Rarity_04_VeryRare,枪手职业模组稀有度：史诗,定义职业模组稀有度（不改变属性）
+ClassMod_Part_Gunner_Rarity_05_Legendary,枪手职业模组稀有度：传奇,定义职业模组稀有度（不改变属性）
+ClassMod_Part_Gunner_Unique_01_Rocketeer,枪手职业模组：火箭兵,生嚼了他们！火箭兵 如果莫泽提前出仓，自动熊会持续运作至铁甲巨熊的剩余时间结束。移除所有提前出仓赋予的冷却时间减免。
+ClassMod_Part_Gunner_Unique_02_ColdBlooded,枪手职业模组：血书,你的想法是刀枪不入的。血书  如果莫泽获得治疗则改为获得护盾。如果她获得生命恢复，那么她同时还会获得护盾恢复。
+ClassMod_Part_Gunner_Unique_03,枪手职业模组：思想清洁工,脑袋大开花 思想清洁工 达成暴击时有25%几率掉落会在短时间内爆炸的微型手雷。
+ClassMod_Part_Gunner_Unique_04,枪手职业模组：熊熊游骑兵,发射火箭，直到上面的轮子掉下来 熊熊游骑兵 降低铁甲巨熊50%燃料损耗，并提升铁甲巨熊50%持续时间。
+ClassMod_Part_Gunner_Unique_05,枪手职业模组：爆破专家,稳扎稳打才能赢得这场军备竞赛  爆破专家  莫泽不重新装弹时间越长溅射伤害越高 上限为100%。
+ClassMod_Part_Mod_Beastmaster_01_QuickCharge,兽王职业模组：增压器,猎人之眼 / 一枪两弹 / 转身就跑
+ClassMod_Part_Mod_Beastmaster_02_Divergent,兽王职业模组：分散,大显身手 / 集体意识 / 谁救了谁
+ClassMod_Part_Mod_Beastmaster_03_Bushmaster,兽王职业模组：巨蝮,伏击猎物 / 不留痕迹 / 转身就跑
+ClassMod_Part_Mod_Beastmaster_04_Whistleblower,兽王职业模组：训练员,干死他们 / 大显身手 / 疯魔
+ClassMod_Part_Mod_Beastmaster_05_DARPAW,兽王职业模组：D.A.R.P.A.W,残暴 / 谁救了谁 / 自我修复系统
+ClassMod_Part_Mod_Beastmaster_06_Overdriven,兽王职业模组：狂野飙车,热血与回血 / 速度与激凸 / 谁救了谁
+ClassMod_Part_Mod_Beastmaster_07_Thrillbotting,兽王职业模组：震颤机器人,好戏登台 / 危险游戏 / 隐藏机器
+ClassMod_Part_Mod_Beastmaster_08_TurboCharged,兽王职业模组：全自动,第二本能 / 暴怒攻击 / 超频
+ClassMod_Part_Mod_Beastmaster_09_Headcase,兽王职业模组：疯子,伏击猎物 / 不留痕迹 / 速度与激凸
+ClassMod_Part_Mod_Beastmaster_10_Botmaster,兽王职业模组：T4mer,残暴 / 他会咬人！ / 朝眼睛打！
+ClassMod_Part_Mod_BSM_Ixora_01,兽王职业模组 01,
+ClassMod_Part_Mod_GUN_Ixora_01,枪手职业模组 01,
+ClassMod_Part_Mod_Gunner_01_Grenadier,枪手职业模组：掷弹兵,
+ClassMod_Part_Mod_Gunner_02,枪手职业模组：指挥官,
+ClassMod_Part_Mod_Gunner_03_Firewalker,枪手职业模组：火行者,
+ClassMod_Part_Mod_Gunner_04_LowLife,枪手职业模组：恶棍,
+ClassMod_Part_Mod_Gunner_05_Enforcer,枪手职业模组：护盾少女,
+ClassMod_Part_Mod_Gunner_06_Ace,枪手职业模组：坦克加仑,
+ClassMod_Part_Mod_Gunner_07_Scav,枪手职业模组：神射手,
+ClassMod_Part_Mod_Gunner_08_Infinity,枪手职业模组：双纽线,
+ClassMod_Part_Mod_Gunner_09_ShockTrooper,枪手职业模组：谋士,
+ClassMod_Part_Mod_Gunner_10_BabyBoomer,枪手职业模组：小轰爆,
+ClassMod_Part_Mod_Operative_01_Deceiver,特工职业模组：骗子,
+ClassMod_Part_Mod_Operative_02_Ringleader,特工职业模组：罪魁祸首,
+ClassMod_Part_Mod_Operative_03_Disruptor,特工职业模组：破坏者,
+ClassMod_Part_Mod_Operative_04_Anarchist,特工职业模组：自由斗士,
+ClassMod_Part_Mod_Operative_05_RabbleRouser,特工职业模组：煽动者,
+ClassMod_Part_Mod_Operative_06_Gadgeteer,特工职业模组：机械师,
+ClassMod_Part_Mod_Operative_07_Ruffian,特工职业模组：暴徒,
+ClassMod_Part_Mod_Operative_08_Troublemaker,特工职业模组：捣乱者,
+ClassMod_Part_Mod_Operative_09_Radical,特工职业模组：激进份子,
+ClassMod_Part_Mod_Operative_10_Agent,特工职业模组：探员,
+ClassMod_Part_Mod_Operative_Ixora_01,特工职业模组：斗牛犬,
+ClassMod_Part_Mod_SIR_Ixora_01,魔女职业模组 01,
+ClassMod_Part_Mod_Siren_01_Tiger,魔女职业模组：老虎,
+ClassMod_Part_Mod_Siren_02_Elementalist,魔女职业模组：兴风者,
+ClassMod_Part_Mod_Siren_03_Brawler,魔女职业模组：打手,
+ClassMod_Part_Mod_Siren_04_Monkey,魔女职业模组：螳螂,
+ClassMod_Part_Mod_Siren_05_Rabbit,魔女职业模组：兔子,
+ClassMod_Part_Mod_Siren_06_Artisan,魔女职业模组：工匠,
+ClassMod_Part_Mod_Siren_07_Master,魔女职业模组：大师,
+ClassMod_Part_Mod_Siren_08_Avenger,魔女职业模组：复仇者,
+ClassMod_Part_Mod_Siren_09_Dilenttante,魔女职业模组：战士,
+ClassMod_Part_Mod_Siren_10_Pilgrim,魔女职业模组：朝圣者,
+ClassMod_Part_Operative_Rarity_01_Common,特工职业模组稀有度：普通,定义职业模组稀有度（不改变属性）
+ClassMod_Part_Operative_Rarity_02_Uncommon,特工职业模组稀有度：罕见,定义职业模组稀有度（不改变属性）
+ClassMod_Part_Operative_Rarity_03_Rare,特工职业模组稀有度：稀有,定义职业模组稀有度（不改变属性）
+ClassMod_Part_Operative_Rarity_04_VeryRare,特工职业模组稀有度：史诗,定义职业模组稀有度（不改变属性）
+ClassMod_Part_Operative_Rarity_05_Legendary,特工职业模组稀有度：传奇,定义职业模组稀有度（不改变属性）
+ClassMod_Part_Operative_Unique_01_Infiltrator,特工职业模组：潜入者,树叶挂在树枝上颤抖的时候 就说有风刮过 潜入者 赞恩的武器伤害和移动速度提升，护盾值越低加成越多。赞恩开启主动技能时将会破除自身护盾。
+ClassMod_Part_Operative_Unique_02_Executor,特工职业模组：刽子手,精心谋划 杀掉你遇到的每一个人 刽子手 杀戮技能。每当击杀一名敌人时，赞恩的精准度、操控性、暴击伤害、元素效果伤害和元素效果几率将会提升。
+ClassMod_Part_Operative_Unique_03_Expert,特工职业模组：技术专家,要是你喜欢什么 那就给它自由 技术专家 杀戮技能。在击杀时有+5%几率减少SNTNL冷却时间或延长SNTNL持续时间。
+ClassMod_Part_Operative_Unique_04_Firebrand,特工职业模组：震惊者,我们之间有火花 你能感受到吗？震惊者 为赞恩的数码克隆体赋予二进制强化。每当赞恩的数码克隆体受到近战伤害时都将在其周围创造一道电击新星。
+ClassMod_Part_Operative_Unique_05_Operative,特工职业模组：冷战分子,一首冰与辐射与酸与闪电与火花交织之歌 冷战分子 每当赞恩冰冻一名敌人时，此名敌人都将立即承受一种随机元素效果。
+ClassMod_Part_Siren_Rarity_01_Common,魔女职业模组稀有度：普通,定义职业模组稀有度（不改变属性）
+ClassMod_Part_Siren_Rarity_02_Uncommon,魔女职业模组稀有度：罕见,定义职业模组稀有度（不改变属性）
+ClassMod_Part_Siren_Rarity_03_Rare,魔女职业模组稀有度：稀有,定义职业模组稀有度（不改变属性）
+ClassMod_Part_Siren_Rarity_04_VeryRare,魔女职业模组稀有度：史诗,定义职业模组稀有度（不改变属性）
+ClassMod_Part_Siren_Rarity_05_Legendary,魔女职业模组稀有度：传奇,定义职业模组稀有度（不改变属性）
+ClassMod_Part_Siren_Unique_01_Storm,魔女职业模组：元素师,今天下雨了，真是糟糕的一天 灵气 阿玛拉首次受用主动技能对敌人造成伤害后，她都会在该位置制造出一团附带主动技能元素属性的伤害烟雾。烟雾伤害:+25/秒。
+ClassMod_Part_Siren_Unique_02_Dragon,魔女职业模组：魔龙,把脊椎骨撕裂 魔龙 阿玛拉用近战攻击击杀一名敌人时，就能触发其主动技能效果。
+ClassMod_Part_Siren_Unique_03_Bruiser,魔女职业模组：断路器,我们离危险越近，离伤害就越远 断路器 阿玛拉获得伤害减免 该减免值取决于与敌人的距离 距离越近 伤害减免越高
+ClassMod_Part_Siren_Unique_04_Phasezerker,魔女职业模组：相位狂战士,我总是怒火中烧 相位狂战士 使用主动技能时，阿玛拉可获得最大狂涌叠加层数，但叠加层数会随时间减少。可获得3%武器伤害与10%技能冷却速率。最大狂涌层数: +5
+ClassMod_Part_Siren_Unique_05_Siren,魔女职业模组：灵气,牢牢抓住它 元素师 阿玛拉相位擒拿一名敌人时，她的主动技能元素同时会施加给附近所有敌人。
+ClassMod_Part_Skill_BeastMaster_AmbushPredator_Alisma,伏击猎物,职业模组技能
+ClassMod_Part_Skill_BeastMaster_Bond11,他会咬人,他会咬人 ！  当FL4K的宠物遭受伤害时，宠物会将部分伤害返还至攻击者身上。
+ClassMod_Part_Skill_BeastMaster_Bond2,大显身手,大显身手      杀戮技能。FL4K每杀死一名敌人，都将减少他的主动技能冷却时间。FL4K的宠物每杀死一名敌人，都将进一步减少主动技能冷却时间，而且会立刻重置攻击指令 。
+ClassMod_Part_Skill_BeastMaster_Bond3,谁救了谁,谁救了谁       每当FL4K的宠物造成伤害时，FL4K都会获得生命值恢复，持续数秒时间。当FL4K对一名敌人造成伤害时，其宠物的生命值将会根据伤害值进行部分恢复。
+ClassMod_Part_Skill_BeastMaster_Bond4,朝眼睛打,朝眼睛打       当FL4K的宠物攻击一名敌人时，首次近战攻击将是一次带有伤害加成的暴击。
+ClassMod_Part_Skill_BeastMaster_Bond7,残暴,残暴               FL4K的宠物造成的伤害提升。
+ClassMod_Part_Skill_BeastMaster_DangerousGame,危险游戏,危险游戏        猎人杀戮技能 每当FL4K杀死一名恶棍或者更强的敌人 就会提升暴击伤害 枪械伤害和操控性 持续时间较长 另外 FL4K将能从星际赏金猎人局获得现金奖励。
+ClassMod_Part_Skill_BeastMaster_EagerToImpress_Alisma,大显身手,职业模组技能
+ClassMod_Part_Skill_BeastMaster_FastAndFurry,转身就跑,转身就跑        移动过程中，FL4K会持续恢复生命值并且获得伤害减免。静止不动时，FL4K会提升枪械伤害和射速。
+ClassMod_Part_Skill_BeastMaster_Frenzy,狂暴,狂暴   猎人技能。当FL4K的宠物造成伤害时 FL4K和其宠物将获得一层狂暴效果 每一层狂暴都将提升伤害 叠加的狂暴效果将在持续数秒后消失。
+ClassMod_Part_Skill_BeastMaster_FullTank,速度与激凸,速度与激凸    生命值在一半以上时，FL4K提升枪械伤害并增加移动速度。
+ClassMod_Part_Skill_BeastMaster_Furry_dlc1,速度与激凸,职业模组技能
+ClassMod_Part_Skill_BeastMaster_GeneticLink,集体意识,集体意识        当FL4K受到伤害时，其宠物将会为其承受部分伤害。
+ClassMod_Part_Skill_BeastMaster_GotThisForYou,疯魔,疯魔               猎人杀戮技能。每当FL4K杀死一名敌人，其宠物就会提升移动速度和伤害，持续数秒时间。
+ClassMod_Part_Skill_BeastMaster_HeadCount,清点人数,清点人数       每当FL4K造成一次暴击，都有一定几率缩短主动技能冷却时间。
+ClassMod_Part_Skill_BeastMaster_HR1,暴怒攻击,暴怒攻击       猎人技能。击中一名敌人后，FL4K将获得一层暴怒攻击。
+ClassMod_Part_Skill_BeastMaster_HR2,干死他们,干死他们       攻击指令的冷却减少，伤害提升。
+ClassMod_Part_Skill_BeastMaster_HR3,热血与回血,热血与回血  杀戮技能。杀死一名敌人后，FL4K和FL4K的宠物会恢复生命值，持续数秒时间。
+ClassMod_Part_Skill_BeastMaster_HR4,自我修复系统,自我修复系统    FL4K的最大生命值获得提升，并且会不断恢复生命值。
+ClassMod_Part_Skill_BeastMaster_HR7,都是兄弟,都是兄弟       同伴将共享FL4K的部分生命值恢复。FL4K的宠物获得此生命值恢复量的两倍。
+ClassMod_Part_Skill_BeastMaster_HR8,超频,超频              FL4K提升射速。换弹后FL4K将提升更多射速。
+ClassMod_Part_Skill_BeastMaster_HR9,隐藏机器,隐藏机器      当一名敌人没有目标或者在攻击其它目标时，FL4K对他们的伤害将会提升。
+ClassMod_Part_Skill_BeastMaster_Hunt1,不留痕迹,不留痕迹      当FL4K造成一次暴击时，会有一定几率向弹夹里增加一枚弹药.
+ClassMod_Part_Skill_BeastMaster_Hunt2,第二本能,第二本能      猎人杀戮技能。每当FL4K杀死一名敌人，就会提高装填速度。
+ClassMod_Part_Skill_BeastMaster_Hunt5,伏击猎物,伏击猎物      附近没有敌人时，FL4K会提升武器操控性和暴击伤害。
+ClassMod_Part_Skill_BeastMaster_HuntersEye,猎人之眼,猎人之眼      在与不同类型的敌人战斗时，FL4K获得加成。
+ClassMod_Part_Skill_BeastMaster_HuntersEye_dlc1,猎人之眼,职业模组技能
+ClassMod_Part_Skill_BeastMaster_InterplanetaryStalker_Alisma,星际潜行者,职业模组技能
+ClassMod_Part_Skill_BeastMaster_InterStalker,星际潜行者,星际潜行者  猎人杀戮技能 每当FL4K杀死一名敌人 会获得一层星际潜行者 每一层星际潜行者都能提升FL4K造成的伤害 另外 杀死不同类型的敌人将获得不同类型的奖励 每种奖励可以堆叠三次 层数会在短时间内消失
+ClassMod_Part_Skill_BeastMaster_LifeTraining,谁救了谁,谁救了谁      每当FL4K的宠物造成伤害时 FL4K都会获得生命值恢复 持续数秒时间 当FL4K对一名敌人造成伤害时 其宠物的生命值将会根据伤害值进行部分恢复
+ClassMod_Part_Skill_BeastMaster_PackTac,捆绑战略,职业模组技能
+ClassMod_Part_Skill_BeastMaster_Symbiosis,野蛮喊叫,野蛮喊叫     提升FL4K从宠物处获得的宠物加成。
+ClassMod_Part_Skill_BeastMaster_TwoFang,一枪两弹,一枪两弹      FL4K每次射击有一定几率射出一发额外弹药。
+ClassMod_Part_Skill_Gunner_ArmoredInfantry,重装步兵,重装步兵        莫泽的护盾启动时，她将获得伤害减免且提升枪械伤害。
+ClassMod_Part_Skill_Gunner_CarryGrenades,手雷狂热,手雷狂热       增加莫泽携带手雷的数量。
+ClassMod_Part_Skill_Gunner_ClickClickBoom,咔、咔,咔、咔           莫泽的枪械伤害将在弹匣消耗时逐渐提升。弹夹中剩余的弹药越少，伤害提升越大。
+ClassMod_Part_Skill_Gunner_ClickClikc_DLC1,咔哒咔哒轰,职业模组技能
+ClassMod_Part_Skill_Gunner_CloudOfLead,枪林弹雨,枪林弹雨        有时候，莫泽和铁甲巨熊的射击会造成额外燃烧伤害而且不消耗弹药。
+ClassMod_Part_Skill_Gunner_CloudOfLead_Alisma,枪林弹雨,职业模组技能
+ClassMod_Part_Skill_Gunner_Deadlines,最后期限,最后期限        发射铁甲巨熊武器消耗的燃料减少。铁甲巨熊激活时击杀敌人将增加燃料。该技能的收益递减
+ClassMod_Part_Skill_Gunner_DesperateMeasures,孤注一掷,孤注一掷        莫泽的枪械伤害会随其生命值降低而提高。生命值越低，枪械伤害越高。
+ClassMod_Part_Skill_Gunner_DrowningInBrass,弹壳沉溺,弹壳沉溺        杀戮技能。击杀一名敌人赋予莫泽一层弹壳沉溺状态。每一层弹壳沉溺都会降低莫泽的射速，但会提升她与其友军的枪械伤害。
+ClassMod_Part_Skill_Gunner_ExperimentalMunitions,实验军火,实验军火        莫泽每次暴击都将造成额外燃烧伤害 。
+ClassMod_Part_Skill_Gunner_ExplosivePunctuation,爆炸加成,爆炸加成        当莫泽造成溅射伤害时，她的主动技能冷却速度将会短暂提升。
+ClassMod_Part_Skill_Gunner_FireSkagDen,狂轰滥炸,狂轰滥炸        每当莫泽造成溅射伤害时，她都会造成额外 燃烧伤害。
+ClassMod_Part_Skill_Gunner_GrenadeCanCrit,拔掉拉环,拔掉拉环        莫泽的手雷有一定几率造成暴击，伤害效果将大幅提升。暴击伤害不会影响手雷的暴击。
+ClassMod_Part_Skill_Gunner_Grizzled,越杀越勇,越杀越勇        杀戮技能。杀死一个敌人将缩短莫泽剩余的主动技能冷却时间。这项技能有收益递减
+ClassMod_Part_Skill_Gunner_IronBank,钢铁银行,钢铁银行        提升莫泽的弹夹容量。
+ClassMod_Part_Skill_Gunner_IronBank_dlc1,钢铁银行,职业模组技能
+ClassMod_Part_Skill_Gunner_IronBank_HIB,钢铁银行,职业模组技能
+ClassMod_Part_Skill_Gunner_MatchedSEt_HIB,套装,职业模组技能
+ClassMod_Part_Skill_Gunner_MatchingSet,珠联璧合,珠联璧合        每装备一件相同制造商制造的装备，莫泽当前装备的武器都将增加弹夹容量并获得每枪减热的加成。
+ClassMod_Part_Skill_Gunner_MeansOfDesctruction,毁灭方式,毁灭方式        每当莫泽造成溅射伤害时，当前装备的武器弹夹都有一定几率增加弹药，并有较小几率返还一枚手雷。
+ClassMod_Part_Skill_Gunner_MeansOfDestruction_Alisma,毁灭方式,职业模组技能
+ClassMod_Part_Skill_Gunner_MeansOfDestruction_HIB,毁灭方式,职业模组技能
+ClassMod_Part_Skill_Gunner_PhalanxDoctrine,方阵教义,方阵教义        杀戮技能。杀死一名敌人后，莫泽会获得一层方阵教义。每层方阵教义将提高莫泽的最大护盾上限和枪械伤害。每一层持续30秒。
+ClassMod_Part_Skill_Gunner_Redistribution,重新分配,重新分配        莫泽造成一次暴击后，会获得弹药恢复，持续数秒时间。
+ClassMod_Part_Skill_Gunner_ScorchingRPM,火力全开,火力全开        莫泽提升射速和暴击伤害。
+ClassMod_Part_Skill_Gunner_ScorchingRPM_dlc1,炽热转速,职业模组技能
+ClassMod_Part_Skill_Gunner_Scrappy,暴跳如雷,暴跳如雷        移动时提升莫泽的操控性，武器切换以及模式切换速度。
+ClassMod_Part_Skill_Gunner_SelflessVengeance,无私复仇,无私复仇        每当莫泽换弹时，她将牺牲自己少部分生命值并提升自己和同伴子弹的燃烧伤害，效果持续数秒时间。
+ClassMod_Part_Skill_Gunner_SomeForTheRoad,饯别礼,饯别礼           离开铁甲巨熊后，莫泽将获得无限弹药，持续数秒时间。
+ClassMod_Part_Skill_Gunner_SpecialistBear_Alisma,专家熊,职业模组技能
+ClassMod_Part_Skill_Gunner_StainlessSteelBear,不锈钢巨熊,不锈钢巨熊    铁甲巨熊获得额外装甲并提升最大燃料。
+ClassMod_Part_Skill_Gunner_StokeTheEmbers,燃烧余烬,燃烧余烬        提升莫泽和铁甲巨熊的燃烧伤害。
+ClassMod_Part_Skill_Gunner_ThinRedLine,命悬一线,命悬一线        莫泽的一部分生命值将被移除并且无法复原，但她的最大护盾会获得等量提升。
+ClassMod_Part_Skill_Gunner_Torgue,托格扩散,托格扩散        莫泽造成的所有溅射伤害都有一定几率在范围上翻倍。
+ClassMod_Part_Skill_Gunner_Vampyr,吸血鬼,吸血鬼            当莫泽用手雷对一名敌人造成伤害时，每伤害到一名敌人，她都能回复一部分生命值
+ClassMod_Part_Skill_Gunner_VladofIngenuity,弗拉多夫精品,弗拉多夫精品        提升莫泽的最大护盾，并且使其对电击伤害产生抗性。
+ClassMod_Part_Skill_Hib_BeastMaster_Ferocity,残暴,职业模组技能
+ClassMod_Part_Skill_Hib_BeastMaster_GrimHarvest,恐怖收割,职业模组技能
+ClassMod_Part_Skill_Hib_BeastMaster_PackTac,捆绑战略,职业模组技能
+ClassMod_Part_Skill_Operative_Adrenaline,肾上腺素,肾上腺素        赞恩提升主动技能冷却速度。此提升取决于他拥有的护盾容量。并且护盾数值越高，冷却速度越快。
+ClassMod_Part_Skill_Operative_BorrowedTime,争分夺秒,争分夺秒       每激活一项主动技能，都会延长赞恩的主动技能持续时间。
+ClassMod_Part_Skill_Operative_Chancer,挺身而出,挺身而出      赞恩获得生命值恢复。护盾越少，加成越多。
+ClassMod_Part_Skill_Operative_ColdBore,冷枪,冷枪             赞恩提升武器切换速度并且他切换武器后打出的第一枪将造成额外冰冻伤害。
+ClassMod_Part_Skill_Operative_CoolerHeads,冻弹不得,冻弹不得      每当赞恩对一名敌人造成暴击时，都有一定几率使敌人陷入迟缓状态。该效果可以持续叠加，直至目标被冰冻。
+ClassMod_Part_Skill_Operative_CoolHand,眼疾手快,眼疾手快       赞恩提升装填速度。杀戮技能。击杀一名敌人后，赞恩提升装填速度，持续数秒时间。
+ClassMod_Part_Skill_Operative_Donnybrook,大混战,大混战          杀戮技能。每当赞恩杀死一名敌人时，他和他的数码克隆体将会提升枪械伤害，并且获得生命值恢复，持续数秒时间。
+ClassMod_Part_Skill_Operative_Donnybrook_dlc1,唐尼布鲁克,职业模组技能
+ClassMod_Part_Skill_Operative_DroneDelivery,无人机快递,无人机快递  根据赞恩攻击敌人时的手雷模组，SNTNL偶尔会掉落一枚手雷 。
+ClassMod_Part_Skill_Operative_DuctTape,胶带模组,胶带模组     赞恩打出的第一枪有一定几率发射一枚手雷。该技能的冷却时间较短。 冷却时间 8s。
+ClassMod_Part_Skill_Operative_ExtraParts,实用存货,实用存货     赞恩获得最大护盾容量提升。
+ClassMod_Part_Skill_Operative_GoodMisfortune,好运连连,好运连连     杀戮技能。杀死一名敌人后，赞恩的主动技能持续时间将延长。这项技能有收益递减。
+ClassMod_Part_Skill_Operative_LikeAGhost,宛如鬼魂,宛如鬼魂     赞恩和他的数码克隆体会有一定几率无视子弹。在启动一项主动技能后，这个几率会获得提升。此效果可以堆叠。
+ClassMod_Part_Skill_Operative_MultiTasker,一荣俱荣,一荣俱荣       赞恩每使用一个主动技能，都将增加他的枪械伤害。
+ClassMod_Part_Skill_Operative_Ordnance,冷食最佳,冷食最佳    杀戮技能。赞恩每击杀一名敌人，就会创造出一个冰冻星爆，对所有附近的敌人造成伤害。这项技能冷却时间较短。冷却时间 2s。
+ClassMod_Part_Skill_Operative_PlayingDirty,暗箭难防,暗箭难防     杀戮技能。杀死一名敌人后，赞恩接下来的五次射击都有一定几率发射一枚额外弹药。
+ClassMod_Part_Skill_Operative_PlayingDirty_dlc1,脏手段,职业模组技能
+ClassMod_Part_Skill_Operative_PocketFullOfGrenades,满身手雷,满身手雷     杀戮技能。杀死一名敌人后，赞恩将恢复手雷，持续数秒时间。
+ClassMod_Part_Skill_Operative_Praemunitus,有备无患,有备无患     赞恩和他的数码克隆体增加弹夹容量。
+ClassMod_Part_Skill_Operative_ReadyForAction,准备出击,准备出击     赞恩加快护盾充能速度，减少护盾充能延迟。
+ClassMod_Part_Skill_Operative_ReallyExpensiveJacket,衣服很贵,衣服很贵     减少施加在赞恩身上的元素伤害的持续时间。
+ClassMod_Part_Skill_Operative_Refreshment,冰镇饮料,冰镇饮料     每当赞恩用武器对一名被冰冻的敌人造成伤害，伤害的一部分将会转化为他的生命值。
+ClassMod_Part_Skill_Operative_SupersonicMan,超音速人,超音速人     每当赞恩激活一个或多个主动技能，每一个主动技能都将让他的移动速度提升。
+ClassMod_Part_Skill_Operative_Teamwork,威慑领域,威慑领域     碰触屏障的敌人会受到电击伤害，并进入麻痹状态。
+ClassMod_Part_Skill_Operative_TheWantVsNeed,救赎,救赎            杀戮技能。杀死一名敌人后，赞恩的武器将获得生命汲取技能，持续数秒时间。
+ClassMod_Part_Skill_Operative_Violent_Momentum,狂暴动量,狂暴动量     移动时提升赞恩的枪械伤害。移动越快，枪械伤害加成越大。
+ClassMod_Part_Skill_Operative_Violent_Speed,狂暴速度,狂暴速度     杀戮技能。杀死一名敌人后，赞恩会提升移动速度，持续数秒时间。
+ClassMod_Part_Skill_Operative_ViolentViolence,暴力加成,暴力加成     杀戮技能。杀死一名敌人后，赞恩将提升射速，持续数秒时间。
+ClassMod_Part_Skill_Operative_ViolentViolence_dlc1,暴力暴力,职业模组技能
+ClassMod_Part_Skill_Siren_Alacrity,欣然同意,"欣然同意  阿玛拉的每层狂涌都将提升装填速度。消耗狂涌层数之后,此加成将会在数秒内获得额外提升。"
+ClassMod_Part_Skill_Siren_Anima,灵气,灵气 阿玛拉的元素效果造成的伤害和持续时间获得提升。她的主动技能元素效果造成的伤害会进一步提升。
+ClassMod_Part_Skill_Siren_ArmsDeal,武器协议,武器协议 阿玛拉造成的溅射伤害提升，并减少遭受的溅射伤害。
+ClassMod_Part_Skill_Siren_BareKnuckle,防御尽失,防御尽失 受阿玛拉的主动技能伤害后，敌人获得受到伤害提升状态，持续数秒时间。
+ClassMod_Part_Skill_Siren_Clarity,沉着冷静,沉着冷静  阿玛拉会不断回复生命值。生命值越低，回复效果越明显。
+ClassMod_Part_Skill_Siren_Conflux,合流,合流 每当阿玛拉对敌人施加元素效果成功时，都会有一定几率对该敌人随机造成电击、燃烧或者腐蚀伤害。
+ClassMod_Part_Skill_Siren_DeepWell,深井,深井 增加阿玛拉的元素武器的弹夹容量。
+ClassMod_Part_Skill_Siren_DoHarm,施害,施害 杀死一名敌人后，阿玛拉会获得一层狂涌。发动她的主动技能会消耗所有的狂涌层数。每消耗一层狂涌，都会短暂提升阿玛拉的主动技能伤害。
+ClassMod_Part_Skill_Siren_Dread,恐惧效应,恐惧效应 在一名敌人被抓取后，阿玛拉会提升枪械伤害，持续数秒时间。每当一位玩家杀死一名被抓取的敌人时，其当前的武器就会立即换弹完成。
+ClassMod_Part_Skill_Siren_FastHands,手速达人,手速达人  阿玛拉提升装填速度、武器切换速度和模式切换速度。
+ClassMod_Part_Skill_Siren_FearPassThroughMe,恐惧穿透我,职业模组技能
+ClassMod_Part_Skill_Siren_FindYourCenter,寻找中心,寻找中心 阿玛拉提升近战伤害。另外，在使用主动技能之后的数秒钟内，阿玛拉将提升近战范围。
+ClassMod_Part_Skill_Siren_FromRest,休息完毕,休息完毕 阿玛拉提升射速和充能时间。
+ClassMod_Part_Skill_Siren_HelpingHands,援手,职业模组技能
+ClassMod_Part_Skill_Siren_IlluminatedFist,双拳放光,双拳放光 阿玛拉提升近战伤害，并且她的近战伤害会附带她的主动技能元素。
+ClassMod_Part_Skill_Siren_Infusion,元素注入,元素注入 将阿玛拉的武器造成的部分伤害转化为她的主动技能元素伤害。
+ClassMod_Part_Skill_Siren_LaidBare,暴露,职业模组技能
+ClassMod_Part_Skill_Siren_Mindfulness,正念,正念 每当阿玛拉受到伤害时，她都会获得一层正念。每一层正念都会让阿玛拉减少护盾回复延迟和增加移动速度。层数会在几秒种后消失。
+ClassMod_Part_Skill_Siren_Mindfulness_dlc1,正念,职业模组技能
+ClassMod_Part_Skill_Siren_OneWithNature,天人合一,天人合一 阿玛拉获得最大生命值提升，同时主动技能所携带元素的元素抗性也会提升。
+ClassMod_Part_Skill_Siren_PersonalSpace,私人空间,私人空间 视目标距离远近，阿玛拉的武器射击将会造成额外伤害。离目标越近，加成越高。
+ClassMod_Part_Skill_Siren_Remnant,元素追踪,元素追踪 阿玛拉使用枪械或者主动技能杀死一名敌人时 会创造一个自动追踪的元素球寻找敌人并造成主动技能元素伤害 主动技能的溢出伤害都会提升元素球的伤害
+ClassMod_Part_Skill_Siren_Restless,分秒必争,分秒必争 阿玛拉减少主动技能冷却速度。
+ClassMod_Part_Skill_Siren_Samsara,轮回,轮回 每当阿玛拉用主动技能对一名敌人造成伤害时，都会增加一层轮回。每一层轮回都将提升阿玛拉的枪械伤害和生命值恢复，持续数秒时间。层数会在数秒钟后消失。
+ClassMod_Part_Skill_Siren_SteadyHands,稳健之手,稳健之手 阿玛拉获得武器操控性和精准度提升。
+ClassMod_Part_Skill_Siren_Tempest,暴风骤雨,暴风骤雨 阿玛拉提升元素伤害。大幅提升电击伤害。
+ClassMod_Part_Skill_Siren_Transcend,超凡,超凡 激活主动技能后，阿玛拉的精准度和暴击伤害提升，可持续数秒时间。
+ClassMod_Part_Skill_Siren_Vigor,元气满满,元气满满 杀戮技能。阿玛拉使用主动技能杀死一名敌人后 将赋予所有同伴移动速度提升 效果持续数秒时间
+ClassMod_Part_Skill_Siren_ViolentTapestry,华丽织锦,华丽织锦 施加状态效果后，阿玛拉将获得一层狂涌效果。使用主动技能将消耗所有的狂涌层数。每消耗一层狂涌，就会暂时提升阿玛拉的状态效果施加几率 。
+ClassMod_Part_Skill_Siren_WildFire,野火燎原,野火燎原 当阿玛拉对一名敌人施加状态效果时，状态效果将有一定几率传播给一名附近的敌人。
+ClassMod_Part_Skill_Siren_Wrath,狂怒,狂怒 阿玛拉增加枪械伤害。在她使用主动技能后，这项效果会提升，持续数秒时间。
+ClassMod_Part_Stat_Primary_Accuracy,主词条：精准度,+32%武器精准度
+ClassMod_Part_Stat_Primary_ActionSkillCooldownRate,主词条：主动技能冷却速率,+31%主动技能冷却速率
+ClassMod_Part_Stat_Primary_ActionSkillDamage,职业技能 （未收录）,职业模组技能
+ClassMod_Part_Stat_Primary_AreaDamage,主词条：范围伤害,+28%溅射伤害
+ClassMod_Part_Stat_Primary_AreaDamageRadius,主词条：范围伤害半径,+29%溅射伤害半径
+ClassMod_Part_Stat_Primary_AssaultRifleDamage,主词条：突击步枪伤害,+31%突击步枪伤害
+classmod_part_stat_primary_atlas_weaponaccuracy,,+50%阿特拉斯武器精准度
+ClassMod_Part_Stat_Primary_ATLAS_WeaponCriticalDamage,主词条：武器暴击伤害,职业模组主词条
+ClassMod_Part_Stat_Primary_ATLAS_WeaponDamage,主词条：武器伤害,+10%阿特拉斯武器伤害
+ClassMod_Part_Stat_Primary_ATLAS_WeaponFireRate,主词条：武器射速,+32%阿特拉斯武器射速
+ClassMod_Part_Stat_Primary_ATLAS_WeaponReloadSpeed,主词条：武器装填速度,+25%阿特拉斯武器装填速度
+ClassMod_Part_Stat_Primary_ChargeTime,主词条：充能时间,+54%武器充能速率
+ClassMod_Part_Stat_Primary_CoV_WeaponAccuracy,主词条：秘藏之子·武器精准度,+50%秘藏之子武器精准度
+ClassMod_Part_Stat_Primary_CoV_WeaponDamage,主词条：秘藏之子·武器伤害,+10%秘藏之子武器伤害
+ClassMod_Part_Stat_Primary_CoV_WeaponFireRate,主词条：秘藏之子·武器射速,+23%秘藏之子武器射速
+ClassMod_Part_Stat_Primary_CritDamage,主词条：暴击伤害,+18%武器暴击伤害
+ClassMod_Part_Stat_Primary_DAHL_WeaponAccuracy,主词条：武器精准度,+50%达尔武器精准度
+ClassMod_Part_Stat_Primary_DAHL_WeaponCriticalDamage,主词条：武器暴击伤害,职业模组主词条
+ClassMod_Part_Stat_Primary_DAHL_WeaponDamage,主词条：武器伤害,+10%达尔武器伤害
+ClassMod_Part_Stat_Primary_DAHL_WeaponFireRate,主词条：武器射速,+15%达尔武器射速
+ClassMod_Part_Stat_Primary_DAHL_WeaponReloadSpeed,主词条：武器装填速度,+25%达尔武器装填速度
+ClassMod_Part_Stat_Primary_Elemental_Resistance_Corrosive,主词条：腐蚀抗性,+20%腐蚀抗性
+ClassMod_Part_Stat_Primary_Elemental_Resistance_Cryo,主词条：冰冻抗性,+20%冰冻抗性
+ClassMod_Part_Stat_Primary_Elemental_Resistance_Fire,主词条：火焰抗性,+20%燃烧抗性
+ClassMod_Part_Stat_Primary_Elemental_Resistance_Normal,主词条：普通伤害抗性,职业模组主词条
+ClassMod_Part_Stat_Primary_Elemental_Resistance_Radiation,主词条：辐射抗性,+20%辐射抗性
+ClassMod_Part_Stat_Primary_Elemental_Resistance_Shock,主词条：电击抗性,+20%电击抗性
+ClassMod_Part_Stat_Primary_FireRate,主词条：射速,+13%武器射速
+ClassMod_Part_Stat_Primary_GrenadeAmmo,主词条：手雷弹药,+5手雷容量
+ClassMod_Part_Stat_Primary_GrenadeDamage,主词条：手雷伤害,+30%手雷伤害
+ClassMod_Part_Stat_Primary_GrenadeRadius,主词条：手雷半径,+27%手雷杀伤半径手榴弹范围
+ClassMod_Part_Stat_Primary_Handling,主词条：操控性,+33%武器操纵性
+ClassMod_Part_Stat_Primary_HealthMax,主词条：最大生命值,+1478最大生命值
+ClassMod_Part_Stat_Primary_HealthRegen,主词条：生命恢复,+149/s生命恢复
+ClassMod_Part_Stat_Primary_HeavyDamage,主词条：重型武器伤害,+31%重武器伤害
+classmod_part_stat_primary_hyperion_weaponaccuracy,,+50%亥伯龙武器精准度
+ClassMod_Part_Stat_Primary_Hyperion_WeaponCriticalDamage,主词条：亥伯龙·武器暴击伤害,职业模组主词条
+ClassMod_Part_Stat_Primary_Hyperion_WeaponDamage,主词条：亥伯龙·武器伤害,+10%亥伯龙武器伤害
+ClassMod_Part_Stat_Primary_Hyperion_WeaponFireRate,主词条：亥伯龙·武器射速,+15%亥伯龙武器射速
+ClassMod_Part_Stat_Primary_Hyperion_WeaponReloadSpeed,主词条：亥伯龙·武器装填速度,+25%亥伯龙武器装填速度
+ClassMod_Part_Stat_Primary_Jakobs_WeaponAccuracy,主词条：雅各布斯·武器精准度,+50%雅各布斯武器精准度
+ClassMod_Part_Stat_Primary_Jakobs_WeaponCriticalDamage,主词条：雅各布斯·武器暴击伤害,职业模组主词条
+ClassMod_Part_Stat_Primary_Jakobs_WeaponDamage,主词条：雅各布斯·武器伤害,+10%雅各布斯武器伤害
+classmod_part_stat_primary_jakobs_weaponfirerate,,+15%雅各布斯武器射速
+ClassMod_Part_Stat_Primary_Jakobs_WeaponReloadSpeed,主词条：雅各布斯·武器装填速度,+25%雅各布斯武器装填速度
+ClassMod_Part_Stat_Primary_MagazineSize,主词条：弹匣容量,+24%武器弹匣容量
+ClassMod_Part_Stat_Primary_Maliwan_WeaponAccuracy,主词条：马里旺·武器精准度,+50%马里旺武器精准度
+ClassMod_Part_Stat_Primary_Maliwan_WeaponDamage,主词条：马里旺·武器伤害,+10%马里旺武器伤害
+ClassMod_Part_Stat_Primary_Maliwan_WeaponFireRate,主词条：马里旺·武器射速,+15%马里旺武器射速
+ClassMod_Part_Stat_Primary_Maliwan_WeaponReloadSpeed,主词条：马里旺·武器装填速度,+25%马里旺武器装填速度
+ClassMod_Part_Stat_Primary_MeleeDamage,主词条：近战伤害,+50%近战伤害
+ClassMod_Part_Stat_Primary_PistolDamage,主词条：手枪伤害,+31%手枪伤害
+ClassMod_Part_Stat_Primary_ReloadSpeed,主词条：装填速度,+20%武器装填速度
+ClassMod_Part_Stat_Primary_ShieldCapacity,主词条：护盾容量,+1666护盾容量
+ClassMod_Part_Stat_Primary_ShieldRegenDelay,主词条：护盾充能延迟,-19%护盾充能延迟
+ClassMod_Part_Stat_Primary_ShieldRegenRate,主词条：护盾充能速率,+36%护盾充能速率
+ClassMod_Part_Stat_Primary_ShotgunDamage,主词条：霰弹枪伤害,+31%散弹枪伤害
+ClassMod_Part_Stat_Primary_SMGDamage,主词条：冲锋枪伤害,+31%冲锋枪伤害
+ClassMod_Part_Stat_Primary_SniperRifleDamage,主词条：狙击步枪伤害,+31%狙击枪伤害
+ClassMod_Part_Stat_Primary_Tediore_WeaponAccuracy,主词条：泰迪尔·武器精准度,+50%泰迪尔武器精准度
+ClassMod_Part_Stat_Primary_Tediore_WeaponDamage,主词条：泰迪尔·武器伤害,+10%泰迪尔武器伤害
+ClassMod_Part_Stat_Primary_Tediore_WeaponFireRate,主词条：泰迪尔·武器射速,+15%泰迪尔武器射速
+ClassMod_Part_Stat_Primary_Tediore_WeaponReloadSpeed,主词条：泰迪尔·武器装填速度,+25%泰迪尔武器装填速度
+ClassMod_Part_Stat_Primary_Torgue_WeaponAccuracy,主词条：托格·武器精准度,+50%托格武器精准度
+ClassMod_Part_Stat_Primary_Torgue_WeaponDamage,主词条：托格·武器伤害,+10%托格武器伤害
+classmod_part_stat_primary_torgue_weaponfirerate,,+55%托格武器射速
+ClassMod_Part_Stat_Primary_Torgue_WeaponProjectileSpeed,主词条：托格·武器弹速,职业模组主词条
+ClassMod_Part_Stat_Primary_Torgue_WeaponReloadSpeed,主词条：托格·武器装填速度,+25%托格武器装填速度
+ClassMod_Part_Stat_Primary_Vladof_WeaponAccuracy,主词条：弗拉多夫·武器精准度,+50%维拉多夫武器精准度
+ClassMod_Part_Stat_Primary_Vladof_WeaponDamage,主词条：弗拉多夫·武器伤害,+10%维拉多夫武器伤害
+ClassMod_Part_Stat_Primary_Vladof_WeaponFireRate,主词条：弗拉多夫·武器射速,+15%维拉多夫武器射速
+ClassMod_Part_Stat_Primary_Vladof_WeaponReloadSpeed,主词条：弗拉多夫·武器装填速度,+25%维拉多夫武器装填速度
+ClassMod_Part_Stat_Primary_WeaponDamage,主词条：武器伤害,+25%武器伤害
+ClassMod_Part_Stat_Secondary_Accuracy,副词条：精准度,职业模组副词条
+ClassMod_Part_Stat_Secondary_ActionSkillCooldownRate,职业技能 （未收录）,职业模组技能
+ClassMod_Part_Stat_Secondary_ActionSkillDamage,职业技能 （未收录）,职业模组技能
+ClassMod_Part_Stat_Secondary_AreaDamage,副词条：范围伤害,职业模组副词条
+ClassMod_Part_Stat_Secondary_AreaDamageRadius,副词条：范围伤害半径,职业模组副词条
+ClassMod_Part_Stat_Secondary_AssaultRifleDamage,副词条：突击步枪伤害,职业模组副词条
+ClassMod_Part_Stat_Secondary_ATLAS_WeaponCriticalDamage,副词条：武器暴击伤害,职业模组副词条
+ClassMod_Part_Stat_Secondary_ATLAS_WeaponDamage,副词条：武器伤害,职业模组副词条
+ClassMod_Part_Stat_Secondary_ATLAS_WeaponFireRate,副词条：武器射速,职业模组副词条
+ClassMod_Part_Stat_Secondary_ATLAS_WeaponReloadSpeed,副词条：武器装填速度,职业模组副词条
+ClassMod_Part_Stat_Secondary_ChargeTime,副词条：充能时间,职业模组副词条
+ClassMod_Part_Stat_Secondary_CoV_WeaponAccuracy,副词条：秘藏之子·武器精准度,职业模组副词条
+ClassMod_Part_Stat_Secondary_CoV_WeaponDamage,副词条：秘藏之子·武器伤害,职业模组副词条
+ClassMod_Part_Stat_Secondary_CoV_WeaponFireRate,副词条：秘藏之子·武器射速,职业模组副词条
+ClassMod_Part_Stat_Secondary_CritDamage,副词条：暴击伤害,职业模组副词条
+ClassMod_Part_Stat_Secondary_DAHL_WeaponAccuracy,副词条：武器精准度,职业模组副词条
+ClassMod_Part_Stat_Secondary_DAHL_WeaponCriticalDamage,副词条：武器暴击伤害,职业模组副词条
+ClassMod_Part_Stat_Secondary_DAHL_WeaponDamage,副词条：武器伤害,职业模组副词条
+ClassMod_Part_Stat_Secondary_DAHL_WeaponFireRate,副词条：武器射速,职业模组副词条
+ClassMod_Part_Stat_Secondary_DAHL_WeaponReloadSpeed,副词条：武器装填速度,职业模组副词条
+ClassMod_Part_Stat_Secondary_Elemental_Resistance_Corrosive,副词条：腐蚀抗性,职业模组副词条
+ClassMod_Part_Stat_Secondary_Elemental_Resistance_Cryo,副词条：冰冻抗性,职业模组副词条
+ClassMod_Part_Stat_Secondary_Elemental_Resistance_Fire,副词条：火焰抗性,职业模组副词条
+ClassMod_Part_Stat_Secondary_Elemental_Resistance_Normal,副词条：普通伤害抗性,职业模组副词条
+ClassMod_Part_Stat_Secondary_Elemental_Resistance_Radiation,副词条：辐射抗性,职业模组副词条
+ClassMod_Part_Stat_Secondary_Elemental_Resistance_Shock,副词条：电击抗性,职业模组副词条
+ClassMod_Part_Stat_Secondary_FireRate,副词条：射速,职业模组副词条
+ClassMod_Part_Stat_Secondary_GrenadeAmmo,副词条：手雷弹药,职业模组副词条
+ClassMod_Part_Stat_Secondary_GrenadeDamage,副词条：手雷伤害,职业模组副词条
+ClassMod_Part_Stat_Secondary_GrenadeRadius,副词条：手雷半径,职业模组副词条
+ClassMod_Part_Stat_Secondary_Handling,副词条：操控性,职业模组副词条
+ClassMod_Part_Stat_Secondary_HealthMax,副词条：最大生命值,职业模组副词条
+ClassMod_Part_Stat_Secondary_HealthRegen,副词条：生命恢复,职业模组副词条
+ClassMod_Part_Stat_Secondary_HeavyDamage,副词条：重型武器伤害,职业模组副词条
+ClassMod_Part_Stat_Secondary_Hyperion_WeaponCriticalDamage,副词条：亥伯龙·武器暴击伤害,职业模组副词条
+ClassMod_Part_Stat_Secondary_Hyperion_WeaponDamage,副词条：亥伯龙·武器伤害,职业模组副词条
+ClassMod_Part_Stat_Secondary_Hyperion_WeaponFireRate,副词条：亥伯龙·武器射速,职业模组副词条
+ClassMod_Part_Stat_Secondary_Hyperion_WeaponReloadSpeed,副词条：亥伯龙·武器装填速度,职业模组副词条
+ClassMod_Part_Stat_Secondary_Jakobs_WeaponAccuracy,副词条：雅各布斯·武器精准度,职业模组副词条
+ClassMod_Part_Stat_Secondary_Jakobs_WeaponCriticalDamage,副词条：雅各布斯·武器暴击伤害,职业模组副词条
+ClassMod_Part_Stat_Secondary_Jakobs_WeaponDamage,副词条：雅各布斯·武器伤害,职业模组副词条
+ClassMod_Part_Stat_Secondary_Jakobs_WeaponReloadSpeed,副词条：雅各布斯·武器装填速度,职业模组副词条
+ClassMod_Part_Stat_Secondary_MagazineSize,副词条：弹匣容量,职业模组副词条
+ClassMod_Part_Stat_Secondary_Maliwan_WeaponAccuracy,副词条：马里旺·武器精准度,职业模组副词条
+ClassMod_Part_Stat_Secondary_Maliwan_WeaponDamage,副词条：马里旺·武器伤害,职业模组副词条
+ClassMod_Part_Stat_Secondary_Maliwan_WeaponFireRate,副词条：马里旺·武器射速,职业模组副词条
+ClassMod_Part_Stat_Secondary_Maliwan_WeaponReloadSpeed,副词条：马里旺·武器装填速度,职业模组副词条
+ClassMod_Part_Stat_Secondary_MeleeDamage,副词条：近战伤害,职业模组副词条
+ClassMod_Part_Stat_Secondary_PistolDamage,副词条：手枪伤害,职业模组副词条
+ClassMod_Part_Stat_Secondary_ReloadSpeed,副词条：装填速度,职业模组副词条
+ClassMod_Part_Stat_Secondary_ShieldCapacity,副词条：护盾容量,职业模组副词条
+ClassMod_Part_Stat_Secondary_ShieldRegenDelay,副词条：护盾充能延迟,职业模组副词条
+ClassMod_Part_Stat_Secondary_ShieldRegenRate,副词条：护盾充能速率,职业模组副词条
+ClassMod_Part_Stat_Secondary_ShotgunDamage,副词条：霰弹枪伤害,职业模组副词条
+ClassMod_Part_Stat_Secondary_SMGDamage,副词条：冲锋枪伤害,职业模组副词条
+ClassMod_Part_Stat_Secondary_SniperRifleDamage,副词条：狙击步枪伤害,职业模组副词条
+ClassMod_Part_Stat_Secondary_Tediore_WeaponAccuracy,副词条：泰迪尔·武器精准度,职业模组副词条
+ClassMod_Part_Stat_Secondary_Tediore_WeaponDamage,副词条：泰迪尔·武器伤害,职业模组副词条
+ClassMod_Part_Stat_Secondary_Tediore_WeaponFireRate,副词条：泰迪尔·武器射速,职业模组副词条
+ClassMod_Part_Stat_Secondary_Tediore_WeaponReloadSpeed,副词条：泰迪尔·武器装填速度,职业模组副词条
+ClassMod_Part_Stat_Secondary_Torgue_WeaponAccuracy,副词条：托格·武器精准度,职业模组副词条
+ClassMod_Part_Stat_Secondary_Torgue_WeaponDamage,副词条：托格·武器伤害,职业模组副词条
+ClassMod_Part_Stat_Secondary_Torgue_WeaponProjectileSpeed,副词条：托格·武器弹速,职业模组副词条
+ClassMod_Part_Stat_Secondary_Torgue_WeaponReloadSpeed,副词条：托格·武器装填速度,职业模组副词条
+ClassMod_Part_Stat_Secondary_Vladof_WeaponAccuracy,副词条：弗拉多夫·武器精准度,职业模组副词条
+ClassMod_Part_Stat_Secondary_Vladof_WeaponDamage,副词条：弗拉多夫·武器伤害,职业模组副词条
+ClassMod_Part_Stat_Secondary_Vladof_WeaponFireRate,副词条：弗拉多夫·武器射速,职业模组副词条
+ClassMod_Part_Stat_Secondary_Vladof_WeaponReloadSpeed,副词条：弗拉多夫·武器装填速度,职业模组副词条
+ClassMod_Part_Stat_Secondary_WeaponDamage,副词条：武器伤害,职业模组副词条
+CM_Part_Skill_BeastMaster_GrimHarvest_Raid1,恐怖收割,职业模组技能
+CM_Part_Skill_BeastMaster_HeadCount_Raid1,清点人数,职业模组技能
+CM_Part_Skill_BeastMaster_PackTactics_Raid1,捆绑战略,职业模组技能
+CM_Part_Skill_BSM_DLCSkill_11,兽王DLC 技能 11,职业模组技能
+CM_Part_Skill_BSM_DLCSkill_13,兽王DLC 技能 13,职业模组技能
+CM_Part_Skill_BSM_DLCSkill_15,兽王DLC 技能 15,职业模组技能
+CM_Part_Skill_BSM_DLCSkill_16,兽王DLC 技能 16,职业模组技能
+CM_Part_Skill_BSM_DLCSkill_18,兽王DLC 技能 18,职业模组技能
+CM_Part_Skill_BSM_DLCSkill_4,兽王DLC 技能 4,职业模组技能
+CM_Part_Skill_BSM_Ixora2_EagerToImpress,大显身手,职业模组技能
+CM_Part_Skill_BSM_Ixora2_MonkeyDo,有样学样！,职业模组技能
+CM_Part_Skill_BSM_Ixora2_Throatripper,裂喉者,职业模组技能
+CM_Part_Skill_GUN_DLCSkill_1,枪手DLC 技能 1,职业模组技能
+CM_Part_Skill_GUN_DLCSkill_13,枪手DLC 技能 13,职业模组技能
+CM_Part_Skill_GUN_DLCSkill_14,枪手DLC 技能 14,职业模组技能
+CM_Part_Skill_GUN_DLCSkill_3,枪手DLC 技能 3,职业模组技能
+CM_Part_Skill_GUN_DLCSkill_6,枪手DLC 技能 6,职业模组技能
+CM_Part_Skill_GUN_DLCSkill_9,枪手DLC 技能 9,职业模组技能
+CM_Part_Skill_GUN_Ixora2_FeatureCreep,功能蔓延,职业模组技能
+CM_Part_Skill_GUN_Ixora2_ReallyBigGuns,巨炮,职业模组技能
+CM_Part_Skill_GUN_Ixora2_ScorchingRPMS,炽热转速,职业模组技能
+CM_Part_Skill_Gunner_Deadlines_Raid1,最后期限,职业模组技能
+CM_Part_Skill_Gunner_StainlessSteelBear_Raid1,不锈钢熊,职业模组技能
+CM_Part_Skill_Gunner_StokeTheEmbers_Raid1,火上浇油,职业模组技能
+CM_Part_Skill_OPE_Adrenaline_Alisma,肾上腺素,职业模组技能
+CM_Part_Skill_OPE_Brainfreeze_Alisma,脑冻结,职业模组技能
+CM_Part_Skill_OPE_DLCSkill_10,特工DLC 技能 10,职业模组技能
+CM_Part_Skill_OPE_DLCSkill_12,特工DLC 技能 12,职业模组技能
+CM_Part_Skill_OPE_DLCSkill_16,特工DLC 技能 16,职业模组技能
+CM_Part_Skill_OPE_DLCSkill_3,特工DLC 技能 3,职业模组技能
+CM_Part_Skill_OPE_DLCSkill_4,特工DLC 技能 4,职业模组技能
+CM_Part_Skill_OPE_DLCSkill_6,特工DLC 技能 6,职业模组技能
+CM_Part_Skill_OPE_Hib_Adrenaline,肾上腺素,职业模组技能
+CM_Part_Skill_OPE_Hib_BorrowedTime,借来的时间,职业模组技能
+CM_Part_Skill_OPE_Hib_GoodMisfortune,好运连连,职业模组技能
+CM_Part_Skill_OPE_Ixora2_DejaVu,既视感,职业模组技能
+CM_Part_Skill_OPE_Ixora2_DominoEffect,多米诺效应,职业模组技能
+CM_Part_Skill_OPE_Ixora2_PlayingDirty,脏手段,职业模组技能
+CM_Part_Skill_OPE_LikeAGhost_Alisma,如幽灵般,职业模组技能
+CM_Part_Skill_Operative_Supersonic_Raid1,超音速,职业模组技能
+CM_Part_Skill_Operative_ViolentMomentum_Raid1,暴力动量,职业模组技能
+CM_Part_Skill_Operative_ViolentSpeed_Raid1,暴力速度,职业模组技能
+CM_Part_Skill_Siren_Awakening_Hib,觉醒,职业模组技能
+CM_Part_Skill_Siren_Clarity_Raid1,清晰,职业模组技能
+CM_Part_Skill_Siren_DoHarm_Hib,造成伤害,职业模组技能
+CM_Part_Skill_Siren_HelpingHands_Raid1,援手,职业模组技能
+CM_Part_Skill_Siren_IlluminatedFist_Alisma,光明之拳,职业模组技能
+CM_Part_Skill_Siren_JabCross_Alisma,刺拳交叉,职业模组技能
+CM_Part_Skill_Siren_LaidBare_Alisma,暴露,职业模组技能
+CM_Part_Skill_Siren_Mindfulness_Raid1,正念,职业模组技能
+CM_Part_Skill_Siren_ViolentTapestry_Hib,华丽织锦,职业模组技能
+CM_Part_Skill_SRN_DLCSkill_10,魔女DLC 技能 10,职业模组技能
+CM_Part_Skill_SRN_DLCSkill_14,魔女DLC 技能 14,职业模组技能
+CM_Part_Skill_SRN_DLCSkill_15,魔女DLC 技能 15,职业模组技能
+CM_Part_Skill_SRN_DLCSkill_16,魔女DLC 技能 16,职业模组技能
+CM_Part_Skill_SRN_DLCSkill_2,魔女DLC 技能 2,职业模组技能
+CM_Part_Skill_SRN_DLCSkill_5,魔女DLC 技能 5,职业模组技能
+CM_Part_Skill_SRN_Ixora2_DLCSkill_14,魔女DLC 技能 14,职业模组技能
+CM_Part_Skill_SRN_Ixora2_Remnant,残响,职业模组技能
+CM_Part_Skill_SRN_Ixora2_Wrath,愤怒,职业模组技能
+GM_Part_Behavior_01_Large,广域爆炸,增加20%/40%/60%的爆炸半径。
+GM_Part_Behavior_03_Bouncy,弹性,弹跳3次，每次伤害提升10%
+GM_Part_Behavior_04_Sticky,粘弹,对被黏住的目标增加25%的伤害。
+GM_Part_Behavior_06_MIRV,分裂弹,生成3枚分裂式手雷。
+GM_Part_Behavior_07_Lingering,留存,留下一个喷射器造成持续元素伤害
+GM_Part_Behavior_09_Singularity,奇点,吸附敌人1/1.5/2秒。
+GM_Part_Behavior_10_Transfusion,吸血,30%的伤害值恢复为生命值。
+GM_Part_Behavior_11_Force,震波,手雷将造成非常强烈的击退效果
+GM_Part_Behavior_12_Mini_MIRV,迷离分裂,MIRV额外生成3枚手雷。
+GM_Part_Behavior_15_Spring,弹簧,爆炸并跳跃1次，每多跳跃一次可使伤害和范围+10%。
+GM_Part_Behavior_16_Money,金钱,敌人受到伤害时将掉落一些现金。
+GM_Part_Behavior_18_Generator,发电机,30%的伤害值恢复为护盾容量。
+GM_Part_Behavior_19_Artillery,火炮,发射子弹对周围造成持续伤害。
+GM_Part_Behavior_20_Nuke,核弹,消耗手雷+1，增加50%的伤害。
+GM_Part_Behavior_21_Link,链接,每个受到伤害的敌人可额外造成+15%的伤害。
+GM_Part_Behavior_22_Divider,分裂体,在空中分裂成2个手雷。
+GM_Part_Behavior_23_Roider,类固醇,增加20%的手雷伤害。
+GM_Part_Behavior_24_ElementalDamage,元素伤害,增加20%的元素伤害并提高85%的元素伤害几率。
+GM_Part_Behavior_25_Rain,暴雨,升空并向周围发射3/4/5枚手雷。
+GM_Part_Behavior_NONE,无,
+GM_Part_Behavior_Ringer_Big,替身,
+GM_Part_Behavior_Ringer_Dead,替身,
+GM_Part_Element_01_Normal,无属性,
+GM_Part_Element_02_Fire,燃烧,
+GM_Part_Element_03_Shock,电击,
+GM_Part_Element_04_Corrosive,酸蚀,
+GM_Part_Element_05_Cryo,冰冻,
+GM_Part_Element_06_Radiation,辐射,
+GM_Part_Manufacturer_01_Torgue,爆炸,接触后较慢起爆，范围和伤害增加
+GM_Part_Manufacturer_02_Atlas,追踪,自身和子雷带有追踪能力，伤害和范围降低
+GM_Part_Manufacturer_03_Hyperion,长弓,手雷传输到目的地
+GM_Part_Manufacturer_04_Vladof,冲击,接触瞬间起爆
+GM_Part_Manufacturer_06_Pangolin,橡胶,自带弹跳5次
+GM_Part_Manufacturer_07_Tediore,抛投,接触后短时间起爆，常规爆炸
+GM_Part_Material_Atlas_01_Common,皮肤,阿特拉斯 白装皮肤
+GM_Part_Material_Atlas_02_Uncommon,皮肤,阿特拉斯 绿装皮肤
+GM_Part_Material_Atlas_03_Rare,皮肤,阿特拉斯 蓝装皮肤
+GM_Part_Material_Atlas_04_VeryRare,皮肤,阿特拉斯 紫装皮肤
+GM_Part_Material_Hyperion_01_Common,皮肤,亥柏龙 白装皮肤
+GM_Part_Material_Hyperion_02_Uncommon,皮肤,亥柏龙 绿装皮肤
+GM_Part_Material_Hyperion_03_Rare,皮肤,亥柏龙 蓝装皮肤
+GM_Part_Material_Hyperion_04_VeryRare,皮肤,亥柏龙 紫装皮肤
+GM_Part_Material_Pangolin_01_Common,皮肤,穿山甲 白装皮肤
+GM_Part_Material_Pangolin_02_Uncommon,皮肤,穿山甲 绿装皮肤
+GM_Part_Material_Pangolin_03_Rare,皮肤,穿山甲 蓝装皮肤
+GM_Part_Material_Pangolin_04_VeryRare,皮肤,穿山甲 紫装皮肤
+GM_Part_Material_Tediore_01_Common,皮肤,泰迪尔 白装皮肤
+GM_Part_Material_Tediore_02_Uncommon,皮肤,泰迪尔 绿装皮肤
+GM_Part_Material_Tediore_03_Rare,皮肤,泰迪尔 蓝装皮肤
+GM_Part_Material_Tediore_04_VeryRare,皮肤,泰迪尔 紫装皮肤
+GM_Part_Material_Torgue_01_Common,皮肤,托格 白装皮肤
+GM_Part_Material_Torgue_02_Uncommon,皮肤,托格 绿装皮肤
+GM_Part_Material_Torgue_03_Rare,皮肤,托格 蓝装皮肤
+GM_Part_Material_Torgue_04_VeryRare,皮肤,托格 紫装皮肤
+GM_Part_Material_Vladof_01_Common,皮肤,弗拉多夫 白装皮肤
+GM_Part_Material_Vladof_02_Uncommon,皮肤,弗拉多夫 绿装皮肤
+GM_Part_Material_Vladof_03_Rare,皮肤,弗拉多夫 蓝装皮肤
+GM_Part_Material_Vladof_04_VeryRare,皮肤,弗拉多夫 紫装皮肤
+GM_Part_Rarity_01_Common,普通,定义词条对属性无影响
+GM_Part_Rarity_02_Uncommon,罕见,定义词条对属性无影响
+GM_Part_Rarity_03_Rare,稀有,定义词条对属性无影响
+GM_Part_Rarity_04_VeryRare,非常稀有,定义词条对属性无影响
+GM_Part_Rarity_05_Legendary,传奇,定义词条对属性无影响
+gpart_all_damagemitigation,,18 当主动技能生效时，稍微减少所受到的伤害
+gpart_all_grenadedamage,,15 当主动技能生效时，额外造成150%的手雷伤害
+gpart_all_healingpool,,19 当主动技能失效时，创造一个持续数秒的回复池
+gpart_all_highhealthbreaker,,70 对生命值高于90%的敌人额外造成300%的武器伤害
+GPart_All_Passive_GenerateTerror_Melee,,30 近战攻击有25%几率会自身施加恐惧状态。
+GPart_All_Passive_TerrorAmmoRegen,,3 处于恐惧状态时，获得弹药回复。恐惧层数越多，弹药回复越快。
+GPart_All_Passive_TerrorBonus_CryoDamage,,9 处于恐惧状态时，造成额外50%冰冻伤害。
+gpart_all_passive_terrorbonus_cryodamger,,9 处于恐惧状态时，造成额外50%冰冻伤害。
+gpart_all_passive_terrorbullerreflect,,8 处于恐惧状态时，有一定几率将敌人的子弹弹开。恐惧层数越多，弹开子弹几率越高。
+GPart_All_Passive_TerrorBulletReflect,,8 处于恐惧状态时，有一定几率将敌人的子弹弹开。恐惧层数越多，弹开子弹几率越高。
+GPart_All_Passive_TerrorCritDamage,,2 处于恐惧状态时，获得暴击伤害加成。恐惧层数越多，暴击伤害加成越高。
+GPart_All_Passive_TerrorDamageFireRate,,6 处于恐惧状态时，伤害和射速将提升。恐惧层数越多，获得的加成越高。
+GPart_All_Passive_TerrorDamageMitigation,,7 处于恐惧状态时，小幅降低受到的所有伤害。恐惧层数越多，受到的伤害越低。
+gpart_all_passive_terrordamgerfirerate,,6 处于恐惧状态时，伤害和射速将提升。恐惧层数越多，获得的加成越高。
+gpart_all_passive_terrordamgermitigation,,7 处于恐惧状态时，小幅降低受到的所有伤害。恐惧层数越多，受到的伤害越低。
+GPart_All_Passive_TerrorHealthRegen,,4 处于恐惧状态时，获得生命恢复。恐惧层数越多，恢复速度越快。
+GPart_All_Passive_TerrorProjectilesPerShot,,5 处于恐惧状态时，每次开火有一定概率射出额外一发弹药。恐惧层数越多，额外弹药几率越高。
+gpart_all_shieldbreakamp,,78 当护盾破碎时，下一发子弹额外造成护盾容量100%的伤害
+gpart_all_shockfeedback,,16 当主动技能生效时，以电属性反弹所受生命伤害的250%
+GPart_All_SkillEnd_AccuracyHandling,,108 在主动技能失效时，武器精准度和操作性都会在短时间内大幅提升。
+GPart_All_SkillEnd_AddGrenade,,83 在主动技能刚生效时，可以恢复1个手雷。
+GPart_All_SkillEnd_CooldownRate,,113 在主动技能结束后，主动技能冷却速率会在短时间内提升20%
+GPart_All_SkillEnd_CritDamage,,93 在主动技能失效时，暴击伤害会在短时间内提升25%。
+GPart_All_SkillEnd_DamageReduction,,107 在主动技能结束后，受到的伤害会在短时间内降低13%
+GPart_All_SkillEnd_EleChanceDamage,,110 在主动技能失效时，武器状态效果有一定几率会在短时间内提升75%。
+GPart_All_SkillEnd_FireRateReload,,106 在主动技能失效时，射速提升11%，装填速度在短时间内提升26%。
+GPart_All_SkillEnd_GenerateTerror,,112 在主动技能失效时，之后的18秒内每5秒便对自身施加恐惧状态。
+GPart_All_SkillEnd_HealthRegen,,95 在主动技能失效时，短时间内每秒最多可恢复5%生命值。
+GPart_All_SkillEnd_LifeSteal,,94 在主动技能结束后，短时间内可获得15%汲取生命的能力
+GPart_All_SkillEnd_MeleeDamage,,104 在主动技能失效时，近战伤害会在短时间内提升100%。
+GPart_All_SkillEnd_MoveSpeed,,111 在主动技能结束后，移动速度会在短时间内提升5%
+GPart_All_SkillEnd_NextMagBonusDamageCorrosive,,102 在主动技能结束后，接下来的2个弹匣会额外增加50%腐蚀伤害
+GPart_All_SkillEnd_NextMagBonusDamageCryo,,99 在主动技能结束后，接下来的2个弹匣会额外增加50%冰冻伤害
+GPart_All_SkillEnd_NextMagBonusDamageFire,,103 在主动技能结束后，接下来的2个弹匣会额外增加50%燃烧伤害
+GPart_All_SkillEnd_NextMagBonusDamageRadiation,,101 在主动技能结束后，接下来的2个弹匣会额外增加50%辐射伤害
+GPart_All_SkillEnd_NextMagBonusDamageShock,,100 在主动技能结束后，接下来的2个弹匣会额外增加50%电击伤害
+GPart_All_SkillEnd_ProjectileSpeed,,105 在主动技能失效时，射弹速度会在短时间内提升100%。
+gpart_all_skillend_splashdamage,,98 在主动技能结束后，溅射伤害会在短时间内提升125%
+GPart_All_SkillEnd_TerrorHeal,,97 在主动技能失效时，恢复生命值上限的25%。每多一层恐惧，效果便增强15%。消耗所有恐惧层数。
+GPart_All_SkillEnd_UniqueEnemyDamage,,96 在主动技能失效时，对恶棍、头目和指定的敌人可以在短时间内造成125%武器伤害。
+GPart_All_SkillEnd_WeaponDamage,,109 在主动技能失效时，武器伤害会在短时间提升100%。
+gpart_all_skillstart_overchargeshield,,85 当主动技能生效时，触发所有破盾或盾充满时的效果
+gpart_all_slideregenshield,,79 滑铲时，回复你的部分护盾
+gpart_all_unhealthyraddamage,,11 当自身生命值低于50%，额外造成150%辐射伤害
+gpart_all_uniqueenemydamge,,14 当主动技能生效时，对恶棍，BOSS额外造成75%伤害
+gpart_all_weapondamage,,17 当主动技能生效时，额外造成200%武器伤害
+GPart_Beast_AttackCmd_Lifesteal,,43 使用攻击指令后可在短时间内获得30%生命涉取效果。
+GPart_Beast_AttackCmd_Movespeed,,69 使用攻击指令后，暂时获得8%移动速度
+GPart_Beast_AttackCmd_TerrorFireDMG,,42 兽王技能增强：使用攻击指令后，消耗所有恐惧层数，FL4K的宠物将在短时间内造成额外50%火焰伤害。
+GPart_Beast_ExitStealthNova,,68 离开隐踪状态时，会造成一次13013伤害的爆发
+gpart_beast_fadeactivedamage,,76 隐踪激活时，武器伤害增加100%
+gpart_beast_gravitysnareactivedamage,,115 重力圈套激活时，武器伤害增加100%
+GPart_Beast_RakkCharge,,28 获得额外一层飞龙出击!。
+GPart_Beast_RakkCrit,,41 使用飞龙出击！后，可在短时间内获得25%暴击伤害加成。
+GPart_Beast_RakkSlag,,114 遭到飞龙出击！的敌人会在短时间额外承受额外50%伤害。
+GPart_Beast_Stealth_AccuracyHandling,,33 开启隐匿时可大幅提升精度和操作性。
+GPart_BonusRadiationDamage,,31 开启伽马爆发时可造成115%额外的辐射伤害。
+GPart_CloneSwap_WeaponDamage,,24 和数码克隆体交换位置后，武器伤害短时间内可以提升75%。
+GPart_EG_Generic_ConsecutiveHitsDmgStack,,34 连续打击时，伤害提升1%，攻击落空时随即移除所有叠加效果（最高200层）
+gpart_eg_generic_consecutivelhitsdmgstack,,34 连续打击时，伤害提升1%，攻击落空时随即移除所有叠加效果（最高200层）
+GPart_EG_Generic_KillStackReloadDamage,,40 杀死一名敌人可以提升5%武器伤害和装填速度，可叠加，效果持续25秒
+GPart_EG_Generic_LowHealthExecutor,,20 敌人的生命低于25%时，对其造成的伤害提升50%
+GPart_EG_GrenadeThrow_GlobalDamage,,81 扔出手雷时，武器、手雷和技能伤害提升25%，效果持续6秒
+gpart_eg_skillactive_pulsefirenova,,13 当主动技能生效时，持续造成伤害为13678的小范围爆炸
+gpart_eg_skillend_cyberspike,,84 当主动技能结束时，创造一个全息尖刺伤害附近敌人
+GPart_EG_SkillEndBonusEleDamage_Corrosive,,88 在主动技能失效后，武器会在10秒内造成50%的额外腐蚀伤害
+GPart_EG_SkillEndBonusEleDamage_Cryo,,89 在主动技能失效后，武器会在10秒内造成50%的额外冰冻伤害
+GPart_EG_SkillEndBonusEleDamage_Fire,,92 在主动技能失效后，武器会在10秒内造成50%的额外火焰伤害
+GPart_EG_SkillEndBonusEleDamage_Radiation,,91 在主动技能失效后，武器会在10秒内造成50%的额外辐射伤害
+GPart_EG_SkillEndBonusEleDamage_Shock,,90 在主动技能失效后，武器会在10秒内造成50%的额外电击伤害
+GPart_EG_WhileAirborn_AccuracyHandling,,51 腾空时，精准度提升75%，操控性提升10%
+GPart_EG_WhileAirborn_CritDamage,,50 腾空时，暴击伤害提升25%
+GPart_EG_WhileAirborn_Damage,,52 腾空时，伤害提升30%
+GPart_EG_WhileAirborn_FireRate,,53 腾空时，射速提升20%
+GPart_EG_WhileSliding_AccuracyHandling,,25 滑铲时，精准度提升50%，操控性提升10%
+GPart_EG_WhileSliding_Damage,,26 滑铲时，伤害提升40%
+GPart_EG_WhileSliding_FireRate,,27 滑铲时，射速提升25%
+GPart_Gunner_AutoBear_AmmoRegen,,117 自动熊激活时间，每秒都会回复8%弹夹容量。
+GPart_Gunner_AutoBear_FireDamage,,118 自动熊启用时，造成20%点额外燃烧伤害
+gpart_gunner_bearfistdamage,,57 铁甲巨熊激活时，熊拳伤害增加100%
+GPart_Gunner_EnterExit_Nova,,80 进入和离开铁甲巨熊时会创造一个新星，造成13013伤害。
+GPart_Gunner_IBGrenadeChance,,39 铁甲巨熊启用时，受到伤害有20%的机率生成手榴弹
+gpart_gunner_ironcubactivedamage,,60 铁甲幼兽激活时，武器伤害增加100%
+GPart_Gunner_KillsLowerCooldown,,64 退出铁甲巨熊后，击杀敌人可以使铁甲巨熊的冷却速率提升30%。
+gpart_gunner_minigundamage,,59 铁甲巨熊激活时，转轮机枪伤害增加100%
+GPart_Gunner_NextMagFireDamage,,66 退出铁甲巨熊后，下一个2弹匣会40%额外燃烧伤害。
+GPart_Gunner_NextMagFirerateCrit,,61 退出铁甲巨熊后，接下来2弹匣子弹会提升10%射速和20%暴击。
+GPart_Gunner_NextMagReloadHandling,,62 退出铁甲巨熊后，接下来3弹匣子的子弹会提升33%装填速度操作性提升67%。
+GPart_Gunner_NoAmmoConsumption,,67 退出铁甲巨熊后，5秒内不消耗弹药
+gpart_gunner_railgundamage,,55 铁甲巨熊激活时，磁轨炮伤害增加100%
+GPart_Gunner_Reload_TerrorNova,,82 枪手技能增强：在重新装填后，消耗所有恐惧层数并在原地造成一次冰冻星爆。
+gpart_gunner_salamanderdamage,,56 铁甲巨熊激活时，火蜥蜴伤害增加100%
+GPart_Gunner_ShieldHealthMax,,63 退出铁甲巨熊后，护盾和生命值提升75%持续25秒。
+gpart_gunner_splashdamageincrease,,65 退出铁甲巨熊后，可造成120%溅射伤害持续18s。
+gpart_gunner_v35launcherdamage,,54 铁甲巨熊激活时，V-35榴弹发射器伤害增加100%
+gpart_gunner_vanquisherdamage,,58 铁甲巨熊激活时，征服者火箭发射器伤害增加100%
+GPart_Operative_BarrierActive_AccuracyCrit,,32 开启屏障时。射击精度提升60%，暴击伤害提升30%。
+gpart_operative_barrieractive_statuseffectchance,,10 当屏障启动时，状态效果触发几率提升50%。
+GPart_Operative_BarrierDeploy_ShieldRecharge,,1 部署屏障后会立即为护盾充能。
+GPart_Operative_CloneActive_AmmoRegen,,12 当数码克隆体激活时，每秒可以恢复12%弹匣弹药。
+GPart_Operative_CloneActive_HealthRegen,,29 当数码克隆体激活时，每秒可以恢复3%最大生命值。
+GPart_Operative_CloneSwapInstaReload,,23 和数码克隆体交换位置后，武器会重新装弹。
+GPart_Operative_DroneActive_FireRateReload,,36 启动SNTNL时，射速提升9%，装填速度提升23%。
+GPart_Operative_DroneActiveBonusDamage,,38 启用SNTNL时，赞恩可以造成额外100%冰冻伤害。
+GPart_Operative_DroneActiveMovespeed,,37 启用SNTNL时，移动速度提升15%。
+GPart_Operative_DroneActiveTerrorLifesteal,,35 特工技能增强：启用SNTNL后，进入恐惧状态时SNTNL将获得100%生命汲取。
+gpart_operative_mntisdamage,,49 螳螂肩载加农炮的伤害提升100%
+gpart_passive_all_critstatuseffect,,77 元素暴击会造成对应的元素爆炸，造成500%的元素爆炸伤害
+gpart_siren_cast_elementalchance,,48 使用相位投掷后会在短时间内怎加50%的状态触发几率。
+GPart_Siren_Cast_WeaponDamage,,47 使用相位投掷后，武器伤害会在短时间增加250%.
+GPart_Siren_Grasp_AccuracyCrit,,22 对一位敌人使用相位擒拿后，会大幅提升武器精准度和操作性。
+gpart_siren_grasp_chargespeed,,74 相位擒拿激活时，武器的蓄力时间会降低71%且射速提升12%
+GPart_Siren_Grasp_ConstantNova,,73 相位擒拿激活后，阿玛拉可以不断出发能够造成3718伤害的新星。
+GPart_Siren_Grasp_TerrorSkulls,,21 魔女技能增强：对一名敌人使用相位擒拿后。阿玛拉将对被擒拿的目标发射恐惧头骨，造成伤害。
+gpart_siren_graspactivedamage,,116 抓握激活时，武器伤害增加100%
+gpart_siren_phasecastdamage,,75 相位投掷和相关主动技能的幻像投影伤害提升100%
+gpart_siren_phaseflaredamage,,71 相位烈焰和相关主动技能的元素球伤害提升100%
+gpart_siren_phaseslamdamage,,72 相位猛击和相关主动技能的猛击伤害提升100%
+GPart_Siren_SkillEnd_AttunedSkillDamage,,87 在主动技能失效后，短时间内科造成75%的额外辐射伤害。
+GPart_Siren_Slam_DamageReduction,,45 使用相位猛击后，所受伤害减少20%移动速度提升12%。
+GPart_Siren_Slam_MeleeDamage,,44 使用相位猛击后，近战伤害短时间提升200%。
+GPart_Siren_Slam_ReturnDamage,,86 在主动技能失效后，短时间内，所受伤害的30%会返回给攻击者。
+GPart_Siren_Slam_WeaponDamage,,46 使用相位猛击后，武器伤害会在短时间内提升300%
+None,无（空配件）,空配件
+Part_AR_ATL_Barrel_01,N系列步枪,
+Part_AR_ATL_Barrel_01_A,阿特拉斯突击步枪枪管附件 01 A,弹匣容量+10%
+Part_AR_ATL_Barrel_01_B,阿特拉斯突击步枪枪管附件 01 B,装弹时间-10% 准心范围-15
+Part_AR_ATL_Barrel_01_C,阿特拉斯突击步枪枪管附件 01 C,射速+10%
+Part_AR_ATL_Barrel_02,Q系列步枪,默认一次两发弹片，仅消耗1发弹药
+Part_AR_ATL_Barrel_02_A,阿特拉斯突击步枪枪管附件 02 A,射速+10%
+Part_AR_ATL_Barrel_02_B,阿特拉斯突击步枪枪管附件 02 B,装弹时间-10%，伤害+10%
+Part_AR_ATL_Barrel_02_C,阿特拉斯突击步枪枪管附件 02 C,伤害+10%
+Part_AR_ATL_Barrel_03,V系列步枪,
+Part_AR_ATL_Barrel_03_A,阿特拉斯突击步枪枪管附件 03 A,武器晃动-20%，准心范围扩散-25%
+Part_AR_ATL_Barrel_03_B,阿特拉斯突击步枪枪管附件 03 B,准心范围-15%
+Part_AR_ATL_Barrel_03_C,阿特拉斯突击步枪枪管附件 03 C,准心范围-15%
+Part_AR_ATL_Barrel_Carrier,航空母舰,准心范围扩散-15%，伤害-50% 航母已经抵达 不管有没有标记敌人 只要一发子弹命中了敌人 该发子弹就会弹飞并试图追踪敌人再次命中1次 子弹飞行速度慢
+Part_AR_ATL_Barrel_OPQ,OPQ系列步枪,伤害+80% B.Y.O.B.B.  双发配件  子弹击中目标有几率产生电击爆炸。
+part_ar_atl_barrel_portals,传送门,这就超出科学范畴了。 标记目标后子弹追踪打击，暴击率高，射速慢
+Part_AR_ATL_Barrel_RebelYell,反抗的号角,纵向后坐力幅度-25%，伤害-30% 冲锋的时候，要像复仇女神那样呐喊   子弹从枪左右两边射出，相当于双倍射速，必然为电击元素
+Part_AR_ATL_Foregrip_01,阿特拉斯突击步枪前握把 01,准心范围-10%，伤害+5%
+Part_AR_ATL_Foregrip_02,阿特拉斯突击步枪前握把 02,武器晃动-30%，射速+5%
+Part_AR_ATL_Foregrip_03,阿特拉斯突击步枪前握把 03,装弹时间-5%，准心范围扩散-30%
+Part_AR_ATL_Foregrip_04,阿特拉斯突击步枪前握把 04,暴击伤害+10%
+Part_AR_ATL_Grip_01,阿特拉斯突击步枪握把 01,准心范围扩散-20% 射速+5%
+Part_AR_ATL_Grip_02,阿特拉斯突击步枪握把 02,装弹时间-5% 准心范围-20%
+Part_AR_ATL_Grip_03,阿特拉斯突击步枪握把 03,暴击伤害+10% 弹匣容量+10% 伤害-5% 准心范围+10%
+Part_AR_ATL_Grip_04,阿特拉斯突击步枪握把 04,纵向后坐力幅度-15% 伤害+5%
+Part_AR_ATL_Mag_01,阿特拉斯突击步枪弹匣 01,22发弹匣 伤害+10%
+Part_AR_ATL_Mag_02,阿特拉斯突击步枪弹匣 02,28发弹匣
+Part_AR_ATL_Mag_03,阿特拉斯突击步枪弹匣 03,34发弹匣 伤害-10%
+Part_AR_ATL_Material_01_Common,阿特拉斯突击步枪外观（普通）,皮肤 白装 武器皮肤
+Part_AR_ATL_Material_02_UnCommon,阿特拉斯突击步枪外观（罕见）,皮肤 绿装 武器皮肤
+Part_AR_ATL_Material_03_Rare,阿特拉斯突击步枪外观（稀有）,皮肤 蓝装 武器皮肤
+Part_AR_ATL_Material_04_VeryRare,阿特拉斯突击步枪外观（史诗）,皮肤 紫装 武器皮肤
+Part_AR_ATL_Material_Carrier,航空母舰,皮肤
+Part_AR_ATL_Material_OPQ,O.P.Q.系列步枪,皮肤
+Part_AR_ATL_Material_Portals,,皮肤
+Part_AR_ATL_Material_RebelYell,反抗的号角,皮肤
+Part_AR_ATL_Scope_01,阿特拉斯突击步枪瞄准镜 01,1.5倍镜
+Part_AR_ATL_Scope_02,阿特拉斯突击步枪瞄准镜 02,5倍镜
+Part_AR_ATL_Scope_03,阿特拉斯突击步枪瞄准镜 03,2.9倍镜
+Part_AR_ATL_Tracker_01,航空母舰,"标记冰球 辅助武器会发射一枚冰球黏在敌人身上,武器的主要武器会跟踪冰球所在位置"
+Part_AR_ATL_Tracker_02,航空母舰,"标记手雷，纵向后坐力幅度-25% 次要开火模式将发射一枚延时触爆手雷,手雷引爆时将标记附近敌人,你的主开火模式将会跟踪这些敌人"
+Part_AR_ATL_Tracker_03,航空母舰,"标记飞镖，武器晃动-20% 辅助武器会发射多支能黏住敌人的飞镖, 武器的主要武器将瞄准飞镖的位置"
+Part_AR_ATL_Tracker_OPQ,跟踪冰球,跟踪冰球 B.Y.O.B.B.   打出一把相同枪支帮助射击
+Part_AR_ATL_Tracker_RebelYell,反抗的号角,标记飞镖，武器晃动-20% 同Tracker_03，专属配件
+Part_AR_COV_Barrel_01,秘藏之子突击步枪枪管 01,
+Part_AR_COV_Barrel_01_A,秘藏之子突击步枪枪管附件 01 A,射速+10%
+Part_AR_COV_Barrel_01_B,秘藏之子突击步枪枪管附件 01 B,每击热量增加-25%
+Part_AR_COV_Barrel_01_C,秘藏之子突击步枪枪管附件 01 C,伤害+10%
+Part_AR_COV_Barrel_02,秘藏之子突击步枪枪管 02,
+Part_AR_COV_Barrel_02_A,秘藏之子突击步枪枪管附件 02 A,准心范围-15%
+Part_AR_COV_Barrel_02_B,秘藏之子突击步枪枪管附件 02 B,纵向后坐力幅度-25%，近战伤害+80%
+Part_AR_COV_Barrel_02_C,秘藏之子突击步枪枪管附件 02 C,射速+10%
+Part_AR_COV_Barrel_02_D,秘藏之子突击步枪枪管附件 02,射速+10%
+Part_AR_COV_Barrel_03,秘藏之子突击步枪枪管 03,
+Part_AR_COV_Barrel_03_A,秘藏之子突击步枪枪管附件 03 A,伤害+10%
+Part_AR_COV_Barrel_03_B,秘藏之子突击步枪枪管附件 03 B,伤害+10%
+Part_AR_COV_Barrel_03_C,秘藏之子突击步枪枪管附件 03 C,准心范围扩散-25%
+Part_AR_COV_Barrel_BioBetsy_Rad,巨兽  紫,辐射属性枪管 她变大了，也变凶了。  弹匣容量无限，持续使用时会过热，最终导致无法使用。过热慢。
+Part_AR_COV_Barrel_BioBetsy_Shock,秘藏之子突击步枪枪管,电属性枪管
+Part_AR_COV_Barrel_ETech,秘藏之子突击步枪外星枪管外星科技,每击热量增加+100%
+Part_AR_COV_Barrel_ETech_A,秘藏之子突击步枪枪管附件外星科技 A,每击热量增加-25%
+Part_AR_COV_Barrel_HeatDamage,痛苦之力,伤害-20% 没人能打败我！ 武器在过热之前能射出更多的子弹 大概延长1/3~1/4 并对自己造成燃烧伤害
+Part_AR_COV_Barrel_HeatFirerate,拥抱痛苦,准心范围+35% 痛，哈哈哈哈哈！好痛！！ 射速越来越快，达到一定温度时会对自己造成伤害，进入燃烧状态时射击不消耗子弹
+Part_AR_COV_Barrel_Homicidal,连环杀手,伤害+40% 瞧那淡淡的血红色…  击杀敌人会增加伤害射速 并降低热能弹消耗 可叠加3次
+Part_AR_COV_Barrel_PewPew,不准翁,"每次射击产生的热量-33.3%，伤害+110% 大辣特辣。  高伤，多弹片,每发子弹产生三个火箭，射速逐渐提升"
+Part_AR_COV_Barrel_Sawbar,锯条,伤害-40% 火力压制！ 射出去的子弹飞行一定距离后 会向三角形的3个角各自分裂出1颗爆炸子弹 如果飞行距离不够则不会分裂
+Part_AR_COV_Barrel_Sawhorse,反弹,伤害+100% 量两次，切两次！打出绑着炸药的小飞盘，反弹两次，每次反弹造成爆炸
+Part_AR_COV_Barrel_Sawhorse_Epic,财奴锯架（紫）,伤害+100% 量一次，切一次！打出绑着炸药的小飞盘
+Part_AR_COV_Barrel_SparkyBoom,十字结,装弹时间-25% 听到一声长叹…  有几率造成自燃 自燃必定暴击 增加火焰伤害 降低射击消耗 玩家在自燃期间会遭受伤害
+Part_AR_COV_Barrel_Trash,倒霉鬼,元素伤害+70% 每次射击产生的热量-15% 伤害+2.5% 霉到骨髓。 大概吧。  射速时快时慢，有时过热仍可射击一段时间
+Part_AR_COV_Barrel_Zheitsev,梅尔加尼的爆发,伤害+15% 痛苦和不幸在虚空中爆发。武器过热时 发射自动跟踪的子弹8发 每发子弹命中会获得额外的20%的伤害持续7秒钟。
+Part_AR_COV_Barrel_Zheitsev_A,秘藏之子突击步枪枪管附件 A,每次射击产生的热量-25%
+Part_AR_COV_Barrel_Zheitsev_B,秘藏之子突击步枪枪管附件 B,伤害+10%
+Part_AR_COV_Barrel_Zheitsev_C,秘藏之子突击步枪枪管附件 C,暴击伤害+10%
+Part_AR_COV_Body,秘藏之子突击步枪枪身,不！可！移！除！
+Part_AR_COV_Body_A,秘藏之子突击步枪配件 A,每击热量增加-25%，伤害-5%，准心范围+10%
+Part_AR_COV_Body_B,秘藏之子突击步枪配件 B,每击热量增加-25%，伤害-5%，准心范围+10%
+Part_AR_COV_Body_C,秘藏之子突击步枪配件 C,伤害+10%
+Part_AR_COV_Bottle,秘藏之子突击步枪枪身,BottleScope
+Part_AR_COV_Ele_Corr,秘藏之子突击步枪元素,腐蚀
+Part_AR_COV_Ele_Cryo,秘藏之子突击步枪元素：冰冻,冰冻
+Part_AR_COV_Ele_Fire,秘藏之子突击步枪元素：燃烧,燃烧
+Part_AR_COV_Ele_Radiation,秘藏之子突击步枪元素：辐射,辐射
+Part_AR_COV_Ele_Shock,秘藏之子突击步枪元素：电击,电击
+Part_AR_COV_Foregrip_01,秘藏之子突击步枪前握把 01,武器晃动-30%，伤害+5%
+Part_AR_COV_Foregrip_02,秘藏之子突击步枪前握把 02,武器晃动-30%，纵向后坐力幅度-30%
+Part_AR_COV_Foregrip_03,秘藏之子突击步枪前握把 03,每次射击射弹数+1，横向后坐力幅度-15% 准心范围+10%，每击热量增加+40%，准心范围扩散+20%，伤害-20%
+Part_AR_COV_Foregrip_04,秘藏之子突击步枪前握把 04,纵向后坐力幅度-30%，射速+5%
+Part_AR_COV_Grip_01,秘藏之子突击步枪握把 01,武器晃动-30%，射速+5%
+Part_AR_COV_Grip_02,秘藏之子突击步枪握把 02,纵向后坐力幅度-15%，伤害+5%
+Part_AR_COV_Grip_03,秘藏之子突击步枪握把 03,每击热量增加-15%，准心范围扩散-20%
+Part_AR_COV_Grip_04,秘藏之子突击步枪握把 04,横向后坐力幅度-30%，每次射击射弹数+1 准心范围+10%，伤害-20%，准心范围扩散+20%
+Part_AR_COV_Material_01_Common,秘藏之子突击步枪外观（普通）,皮肤 白装 武器皮肤
+Part_AR_COV_Material_02_UnCommon,秘藏之子突击步枪外观（罕见）,皮肤 绿装 武器皮肤
+Part_AR_COV_Material_03_rare,秘藏之子突击步枪外观,皮肤 蓝装 武器皮肤
+Part_AR_COV_Material_04_VeryRare,秘藏之子突击步枪外观（史诗）,皮肤 紫装 武器皮肤
+Part_AR_COV_Material_BioBetsy,巨兽,外观
+Part_AR_COV_Material_Homicidal,连环杀手,外观
+Part_AR_COV_Material_KriegAR,苦痛之力,皮肤 武器皮肤
+Part_AR_COV_Material_PewPew,不准嗡,外观
+Part_AR_COV_Material_Sawbar,锯条,皮肤 武器皮肤
+Part_AR_COV_Material_Sawhorse,秘藏之子突击步枪外观,外观
+Part_AR_COV_Material_SparkyBoom,火刑架,外观
+Part_AR_COV_Material_Trash,倒霉鬼,外观
+Part_AR_COV_Material_Zheitsev,梅尔加尼的爆发,外观
+Part_AR_COV_Scope_01,秘藏之子突击步枪瞄准镜 01,3x 破瓶子
+Part_AR_COV_Scope_02,秘藏之子突击步枪瞄准镜 02,4.2x
+Part_AR_COV_Scope_03,秘藏之子突击步枪瞄准镜 03,1.8x 双红点
+Part_AR_COV_ScopeMount,秘藏之子突击步枪导轨,
+Part_AR_COV_Starter_01,秘藏之子突击步枪配件 01,每击热量增加-25% 伤害-5%，准心范围+10%
+Part_AR_COV_Starter_02,秘藏之子突击步枪配件 02,射速+10%
+Part_AR_COV_Starter_03,秘藏之子突击步枪配件 03,伤害+10%
+Part_AR_JAK_Barrel_01,雅各布斯突击步枪枪管 01,
+Part_AR_JAK_Barrel_01_A,雅各布斯突击步枪枪管附件 01 A,伤害 +10% 制退器
+Part_AR_JAK_Barrel_01_B,雅各布斯突击步枪枪管附件 01 B,伤害 +10% 加粗枪管
+Part_AR_JAK_Barrel_01_C,雅各布斯突击步枪枪管附件 01 C,准心范围 -15% 侧面连接线
+Part_AR_JAK_Barrel_01_Clairvoyance,千里眼,伤害 +75% 在她低语的翅膀下藏着心碎的微笑  暴击时生成一发粘弹
+Part_AR_JAK_Barrel_02,雅各布斯突击步枪枪管 02,
+Part_AR_JAK_Barrel_02_A,雅各布斯突击步枪枪管附件 02 A,射速 +10 枪管散热管
+Part_AR_JAK_Barrel_02_B,雅各布斯突击步枪枪管附件 02 B,"准心范围扩散 -25%, 近战伤害 +60% 刺刀"
+Part_AR_JAK_Barrel_02_C,雅各布斯突击步枪枪管附件 02 C,射速 +10 水冷套筒（带喇叭口消焰器）
+Part_AR_JAK_Barrel_03,雅各布斯突击步枪枪管 03,
+Part_AR_JAK_Barrel_03_A,雅各布斯突击步枪枪管附件 03 A,准心范围 -15%
+Part_AR_JAK_Barrel_03_B,雅各布斯突击步枪枪管附件 03 B,"暴击伤害 +10%, 近战伤害 +60% 刺刀"
+Part_AR_JAK_Barrel_03_C,雅各布斯突击步枪枪管附件 03 C,准心范围 -15% 消音器
+Part_AR_JAK_Barrel_Bekah,贝卡,纵向后坐力幅度 +45% 射他们一脸，一次不够来两次。  每枪射出横向的三发弹片。
+Part_AR_JAK_Barrel_BladeFury,利刃之怒,
+Part_AR_JAK_Barrel_CoolBeans,破冰者  紫,弹匣容量 +20 五十度以下比五十度以上更可怕。 固定冰属性，攻击方式为喷冰器
+Part_AR_JAK_Barrel_GatlingGun,加特林枪,"纵向后坐力幅度-25% 弹匣容量+25 准心范围扩散-15% 横向后坐力幅度-25% 准心范围+150% 看我转动它, 看我动起来  按住开火会越射越快"
+Part_AR_JAK_Barrel_HandOfGlory,荣耀之手,"弹匣容量 +4, 伤害 -10% 一，二，三！  2连发，射击3次后有较大后摇。"
+Part_AR_JAK_Barrel_LeadSprinkler,弹雨,纵向后坐力幅度-25% 每击热量增加-90% 准心范围扩散-15%  暴击伤害-25% 准心范围+50% 伤害-25% 玩水了  射击敌人身体会落下一发榴弹，射击头部会落下三发榴弹
+Part_AR_JAK_Barrel_McSmugger,圣杯    紫,你可得做得更好才行啊，亲爱的。  暴击生成1颗跳弹，暴击击杀会使下一个弹匣造成额外100%伤害。
+Part_AR_JAK_Barrel_Mutant,突变体,弹匣容量+15 准心范围-90% 武器晃动-100% 超级不自然  发射激光
+Part_AR_JAK_Barrel_PasRifle,老爸步枪,弹匣容量 +6 他希望你能收下（电属性）  击中敌人时，会从敌人身上向四周发射子弹
+Part_AR_JAK_Barrel_RowansCall,罗恩的召唤,纵向后坐力幅度 -30%，准心范围 +25% 噢喔！暴击时会返还2颗子弹，并生成两颗跳弹攻击最近的敌人。
+Part_AR_JAK_Barrel_Stonethrow,投石器,伤害 +60% 远在天边，近在眼前。 子弹命中后产生多次弹射
+Part_AR_JAK_Barrel_TraitorsDeath,叛徒之死,准心范围扩散 -75% 不想蒙受更多的恩惠  25%几率在燃烧时造成双倍伤害
+Part_AR_JAK_Body,雅各布斯突击步枪枪身,不！可！移！除！
+Part_AR_JAK_Bolt_01,雅各布斯突击步枪枪机 01,暴击伤害 +10%
+Part_AR_JAK_Bolt_02,雅各布斯突击步枪枪机 02,射速 +10
+Part_AR_JAK_Bolt_03,雅各布斯突击步枪枪机 03,装弹时间 -10%
+Part_AR_JAK_Bolt_BladeFury,利刃之怒,
+Part_AR_JAK_CoolBeans_Ele_Cryo,破冰者,冰属性
+Part_AR_JAK_Foregrip_01,雅各布斯突击步枪前握把 01,"武器晃动 -30%, 纵向后坐力幅度 -30%"
+Part_AR_JAK_Foregrip_02,雅各布斯突击步枪前握把 02,"准心范围 -10%, 暴击伤害 +10%"
+Part_AR_JAK_Foregrip_03,雅各布斯突击步枪前握把 03,"武器晃动 -30%, 准心范围扩散 -30%"
+Part_AR_JAK_Foregrip_04,雅各布斯突击步枪前握把 04,"纵向后坐力幅度 -30%, 伤害 +5%"
+Part_AR_JAK_Mag_01,雅各布斯突击步枪弹匣 01,"8 弹匣, 伤害 +20%"
+Part_AR_JAK_Mag_02,雅各布斯突击步枪弹匣 02,"10 弹匣, 伤害 +10%"
+Part_AR_JAK_Mag_03,雅各布斯突击步枪弹匣 03,20 弹匣，伤害 -10%
+Part_AR_JAK_Mag_04,雅各布斯突击步枪弹匣 04,14 弹匣
+Part_AR_JAK_Material_01_Common,雅各布斯突击步枪外观（普通）,皮肤 白装 武器皮肤
+Part_AR_JAK_Material_02_UnCommon,雅各布斯突击步枪外观（罕见）,皮肤 绿装 武器皮肤
+Part_AR_JAK_Material_03_Rare,雅各布斯突击步枪外观（稀有）,皮肤 蓝装 武器皮肤
+Part_AR_JAK_Material_04_VeryRare,利刃之怒,皮肤 紫装 武器皮肤
+Part_AR_JAK_Material_Bekah,贝卡,皮肤 武器皮肤
+Part_AR_JAK_Material_Clairvoyance,灵视,外观
+Part_AR_JAK_Material_CoolBeans,破冰者,外观
+Part_AR_JAK_Material_GatlingGun,加特林枪,皮肤 武器皮肤
+Part_AR_JAK_Material_HandOfGlory,荣耀之手,皮肤 武器皮肤
+Part_AR_JAK_Material_LeadSprinkler,弹雨,皮肤 武器皮肤
+Part_AR_JAK_Material_McSmugger,圣杯,外观
+Part_AR_JAK_Material_Mutant,突变体,外观
+Part_AR_JAK_Material_PasRifle,老爸步枪,皮肤 武器皮肤
+Part_AR_JAK_Material_RowansCall,罗恩的召唤,皮肤 武器皮肤
+Part_AR_JAK_Material_Stonethrow,投石器,外观
+Part_AR_JAK_Material_TraitorsDeath,叛徒之死,皮肤 武器皮肤
+Part_AR_JAK_Rowan_Ele_Fire,雅各布斯突击步枪元素：燃烧,燃烧
+Part_AR_JAK_Rowan_Ele_Radiation,雅各布斯突击步枪元素：辐射,辐射
+Part_AR_JAK_Rowan_Ele_Shock,雅各布斯突击步枪元素：电击,电击
+Part_AR_JAK_Scope_01,雅各布斯突击步枪瞄准镜 01,1.7x
+Part_AR_JAK_Scope_02,雅各布斯突击步枪瞄准镜 02,3.3x
+Part_AR_JAK_Scope_03,雅各布斯突击步枪瞄准镜 03,4.5x
+Part_AR_JAK_Stock_01,雅各布斯突击步枪枪托 01,"武器晃动 -30%, 准心范围 -20%"
+Part_AR_JAK_Stock_02,雅各布斯突击步枪枪托 02,"装弹时间 -5%, 射速 +5%"
+Part_AR_JAK_Stock_03,雅各布斯突击步枪枪托 03,"准心范围扩散 -20%, 伤害 +5%"
+Part_AR_JAK_Stock_04,雅各布斯突击步枪枪托 04,"武器晃动 -30%, 装弹时间 -5%"
+Part_AR_JAK_Stock_05,雅各布斯突击步枪枪托 05,"横向后坐力幅度 -30%, 纵向后坐力幅度 -15%"
+Part_AR_JAK_StockMod_01,雅各布斯突击步枪枪托附件 01,暴击伤害 +10%
+Part_AR_JAK_StockMod_02,雅各布斯突击步枪枪托附件 02,装弹时间 -10%
+Part_AR_JAK_StockMod_03,雅各布斯突击步枪枪托附件 03,准心范围 -15%
+Part_AR_JAK_StockMod_04,雅各布斯突击步枪枪托附件 04,"弹匣容量 +4，准心范围 +10%, 伤害 -5%"
+Part_AR_JAK_StockMod_05,雅各布斯突击步枪枪托附件 05,武器晃动 -20%
+Part_AR_JAK_Trigger_01,雅各布斯突击步枪扳机 01,射速 +10%      （转轮连发）
+Part_AR_JAK_Trigger_02,雅各布斯突击步枪扳机 02,伤害 +10%
+Part_AR_JAK_Trigger_03,雅各布斯突击步枪扳机 03,准心范围 -15%
+Part_AR_JAK_Trigger_04,捣碎器,"每次射击射弹数 +3 准心范围扩散 +25%, 射速 -30%, 伤害 -58%, 准心范围 +120% 准心范围扩散 +25%, 射速 -30%, 伤害 -58%, 准心范围 +120%, 纵向后坐力 +55%"
+Part_AR_JAK_Trigger_04_BladeFury,利刃之怒,
+Part_AR_TOR_Barrel_01,托格突击步枪枪管 01,
+Part_AR_TOR_Barrel_01_A,托格突击步枪枪管附件 01 A,弹道速度 +30%
+Part_AR_TOR_Barrel_01_B,托格突击步枪枪管附件 01 B,溅射伤害半径 +20%
+Part_AR_TOR_Barrel_01_C,托格突击步枪枪管附件 01 C,弹道速度 +30%
+Part_AR_TOR_Barrel_02,托格突击步枪枪管 02,
+Part_AR_TOR_Barrel_02_A,托格突击步枪枪管附件 02 A,伤害 +10%
+Part_AR_TOR_Barrel_02_AmberManagement,琥珀管理,魂之将尽。  在愤怒状态下击杀敌人可以使伤害提升25% 幸福状态下直接命中敌人可以恢复生命值 同时会移除愤怒状态下的加成
+Part_AR_TOR_Barrel_02_B,托格突击步枪枪管附件 02 B,射速 +10%
+Part_AR_TOR_Barrel_02_C,托格突击步枪枪管附件 02 C,伤害 +10%
+Part_AR_TOR_Barrel_03,托格突击步枪枪管 03,
+Part_AR_TOR_Barrel_03_A,托格突击步枪枪管附件 03 A,准心范围扩散 -25%
+Part_AR_TOR_Barrel_03_B,托格突击步枪枪管附件 03 B,射速 +10%
+Part_AR_TOR_Barrel_03_C,托格突击步枪枪管附件 03 C,射速 +10%
+Part_AR_TOR_Barrel_Alchemist,炼金术士,伤害 -20% 天下没有免费的午餐  效果是射击时自伤 粘性弹药，每多粘上一枚弹药伤害可以增加9%的伤害
+Part_AR_TOR_Barrel_Bearcat,熊狸,装弹时间 -25%，准心范围 +200% 我喜欢晨间爆米花的味道  8耗弹共射出双排6个榴弹，榴弹碰到地形会弹跳，碰到敌人或弹跳次数耗尽的时候爆炸
+Part_AR_TOR_Barrel_Contained,遏制爆炸,盖上盖子。 3弹耗，打出火箭弹，3弹片中有两个粘弹。
+Part_AR_TOR_Barrel_ETech,托格突击步枪外星枪管外星科技,弹匣容量 +25% 异形枪管
+Part_AR_TOR_Barrel_ETech_A,托格突击步枪枪管附件外星科技 A,元素伤害 +10% 异形枪管
+Part_AR_TOR_Barrel_Hotfoot,疾行泰迪,异形枪管，元素几率+50%，伤害+100%，弹匣容量+25% 你本可阻止这一切。   命中敌人后自动打脚
+Part_AR_TOR_Barrel_Juliet,朱丽叶的闪耀,横向、纵向后坐力-50%，溅射伤害半径+50，伤害+30% 照亮整个世界。  打出子弹为发光的手里剑，可以弹射，一段时间后爆炸，杀死敌人后会自动补充弹药。
+Part_AR_TOR_Barrel_LaserSploder,激光爆炸枪,激光≠爆炸？！  发射高频激光的同时发射低频爆炸球
+Part_AR_TOR_Barrel_LovableRogue_Ali,可爱流氓,横向后坐力-50%，纵向后坐力-50%，伤害+140% 我知道。粘性迷你火箭有几率生成一枚制导导弹。
+Part_AR_TOR_Barrel_LovableRogue_Epic,欢喜无赖,横向后坐力-50%，纵向后坐力-50%，伤害+140% 你肯定有一大堆问题吧。粘性迷你火箭有几率生成一枚制导导弹。
+Part_AR_TOR_Barrel_TryBolt,原力试炼,伤害 +60% 要么做，要么不做，没有试试看  消耗3发子弹发射三连发导弹，飞行一定距离后爆炸
+Part_AR_TOR_Barrel_Varlope,瓦洛普,溅射伤害半径+30% 伤害+10% 弹匣容量+4 最上面的修剪一点
+Part_AR_TOR_Barrel_Warden,鞭挞者,准心范围 +800%  （弹匣为0，无法开枪） 无红字
+Part_AR_TOR_Body,托格突击步枪枪身,不！可！移！除！
+Part_AR_TOR_Body_A,托格突击步枪配件 A,装弹时间 -10%
+Part_AR_TOR_Body_B,托格突击步枪配件 B,伤害 +10%
+Part_AR_TOR_Body_C,托格突击步枪配件 C,溅射伤害半径 +20%
+Part_AR_TOR_Ele_Corr,托格突击步枪元素,腐蚀
+Part_AR_TOR_Ele_Cryo,托格突击步枪元素：冰冻,冰冻
+Part_AR_TOR_Ele_Fire,托格突击步枪元素：燃烧,燃烧
+Part_AR_TOR_Ele_Radiation,托格突击步枪元素：辐射,辐射
+Part_AR_TOR_Ele_Shock,托格突击步枪元素：电击,电击
+Part_AR_TOR_Exhaust_01,托格突击步枪排气 01,伤害 +10% 排气管
+Part_AR_TOR_Exhaust_02,托格突击步枪排气 02,弹道速度 +30% 排气管
+Part_AR_TOR_Exhaust_03,托格突击步枪排气 03,溅射伤害半径 +20% 排气管
+Part_AR_TOR_ForeGrip_01,托格突击步枪前握把 01,"准心范围扩散 -30%, 射速 +5%"
+Part_AR_TOR_ForeGrip_02,托格突击步枪前握把 02,"弹道速度 +15%, 准心范围 -10%"
+Part_AR_TOR_ForeGrip_03,托格突击步枪前握把 03,"溅射伤害半径 +20%, 横向后坐力幅度 -15%"
+Part_AR_TOR_ForeGrip_04,托格突击步枪前握把 04,"武器晃动 -30%, 纵向后坐力幅度 -30%"
+Part_AR_TOR_ForeGrip_05,托格突击步枪前握把 05,"准心范围 -10%, 伤害 +5%"
+Part_AR_TOR_Grip_01,托格突击步枪握把 01,"弹道速度 +15%, 准心范围 -20%"
+Part_AR_TOR_Grip_02,托格突击步枪握把 02,"溅射伤害半径 +20%, 武器晃动 -30%"
+Part_AR_TOR_Grip_03,托格突击步枪握把 03,"装弹时间 -5%, 弹匣容量 +10% 伤害 -5%, 准心范围 +10%"
+Part_AR_TOR_Grip_04,托格突击步枪握把 04,"准心范围扩散 -20%, 伤害 +5%"
+Part_AR_TOR_Grip_05,托格突击步枪握把 05,"横向后坐力幅度 -30%     （双发配件） 准心范围扩散 +25%, 准心范围 +10%, 伤害 -30%"
+Part_AR_TOR_Magazine_01,托格突击步枪弹匣 01,22 弹匣
+Part_AR_TOR_Magazine_02,托格突击步枪弹匣 02,"16 弹匣, 伤害 +10%"
+Part_AR_TOR_Magazine_03,托格突击步枪弹匣 03,28 弹匣 伤害 -10%
+Part_AR_TOR_Magazine_03_AmberManagement,托格突击步枪弹匣：琥珀管理,28 弹匣 伤害 -10%
+Part_AR_TOR_Magazine_BearCat,托格突击步枪弹匣：熊狸,48 弹匣 伤害 -10%
+Part_AR_TOR_Material_01_Common,托格突击步枪外观（普通）,皮肤 白装 武器皮肤
+Part_AR_TOR_Material_02_UnCommon,托格突击步枪外观（罕见）,皮肤 绿装 武器皮肤
+Part_AR_TOR_Material_03_Rare,托格突击步枪外观（稀有）,皮肤 蓝装 武器皮肤
+Part_AR_TOR_Material_04_VeryRare,托格突击步枪外观（史诗）,皮肤 紫装 武器皮肤
+Part_AR_TOR_Material_Alchemist,炼金术师,皮肤 武器皮肤
+Part_AR_TOR_Material_AmberManagement,琥珀管理,皮肤 武器皮肤
+Part_AR_TOR_Material_Bearcat,熊狸,皮肤 武器皮肤
+Part_AR_TOR_Material_Contained,遏制爆炸,外观
+Part_AR_TOR_Material_Hotfoot,疾行泰迪,外观
+Part_AR_TOR_Material_Juliet,朱丽叶的闪耀,外观
+Part_AR_TOR_Material_LaserSploder,激光爆炸枪,皮肤 武器皮肤
+Part_AR_TOR_Material_LovableRogue_Ali,可爱流氓,外观
+Part_AR_TOR_Material_TryBolt,原力试炼,皮肤 武器皮肤
+Part_AR_TOR_Material_Varlope,瓦洛普,外观
+Part_AR_TOR_Scope_01,托格突击步枪瞄准镜 01,1.5x
+Part_AR_TOR_Scope_02,托格突击步枪瞄准镜 02,2.2x
+Part_AR_TOR_Scope_03,托格突击步枪瞄准镜 03,3.3x
+Part_AR_VLA_Barrel_01,弗拉多夫突击步枪枪管 01,-
+Part_AR_VLA_Barrel_01_A,弗拉多夫突击步枪枪管附件 01 A,伤害 +10%
+Part_AR_VLA_Barrel_01_A_FS,弗拉多夫突击步枪配件 01 A,伤害 +10%
+Part_AR_VLA_Barrel_01_B,弗拉多夫突击步枪枪管附件 01 B,准心范围 -15%
+Part_AR_VLA_Barrel_01_C,弗拉多夫突击步枪枪管附件 01 C,-
+Part_AR_VLA_Barrel_01_FrontSight,弗拉多夫突击步枪配件 01,伤害 +10%
+Part_AR_VLA_Barrel_01_FrontSight2,弗拉多夫突击步枪配件 01,射速 +10%
+Part_AR_VLA_Barrel_02,弗拉多夫突击步枪枪管 02,精准度 -15%
+Part_AR_VLA_Barrel_02_A,弗拉多夫突击步枪枪管附件 02 A,伤害+10%
+Part_AR_VLA_Barrel_02_B,弗拉多夫突击步枪枪管附件 02 B,射速 +10%
+Part_AR_VLA_Barrel_02_C,弗拉多夫突击步枪枪管附件 02 C,准心范围 -15%
+Part_AR_VLA_Barrel_03,弗拉多夫突击步枪枪管 03,-
+Part_AR_VLA_Barrel_03_A,弗拉多夫突击步枪枪管附件 03 A,射速 +10%
+Part_AR_VLA_Barrel_03_B,弗拉多夫突击步枪枪管附件 03 B,"准心范围扩散 -25%, 近战伤害 +60% 近战附件"
+Part_AR_VLA_Barrel_03_C,弗拉多夫突击步枪枪管附件 03 C,伤害 +10%
+Part_AR_VLA_Barrel_04,弗拉多夫突击步枪枪管 04,
+Part_AR_VLA_Barrel_04_A,弗拉多夫突击步枪枪管附件 04 A,准心范围扩散 -25%
+Part_AR_VLA_Barrel_04_B,弗拉多夫突击步枪枪管附件 04 B,射速 +10% (与元素不兼容)
+Part_AR_VLA_Barrel_04_C,弗拉多夫突击步枪枪管附件 04 C,射速 +10% (与元素不兼容)
+Part_AR_VLA_Barrel_Damn,厄难,好吧，我会...  开镜后会在枪前方展开护盾吸收伤害，护盾从正面受到伤害后，会将子弹反射给攻击者。
+Part_AR_VLA_Barrel_Dictator,独裁者,"伤害 -10%, 准心范围 +125%   （黄油枪管） 让他们恨我，然后他们才知道要畏惧我。  横向弹片。双脚架模式弹片数量×2+1，且无法奔跑和跳跃。"
+Part_AR_VLA_Barrel_Dowsing,探矿杖,它应该就在这里，让我再好好看看。  连续射击越打越快
+Part_AR_VLA_Barrel_ETech,弗拉多夫突击步枪外星枪管外星科技,
+Part_AR_VLA_Barrel_ETech_A,蛛网尖刺龙,
+Part_AR_VLA_Barrel_Faisor,费索,（黄油枪管） 让费塞尔去杀  必带下挂霰弹枪配件，霰弹射击为e管弹幕（弹速较慢弹伤害较高）
+Part_AR_VLA_Barrel_LuciansCall,罗西恩的召唤,出什么事了？  暴击时会返还2颗子弹到你的弹匣，并生成2颗跳弹攻击最近的敌人
+Part_AR_VLA_Barrel_Monarch,君王,伤害 +60%，准心范围 +125%  （黄油枪管） 君王的致命刺痛！  方形散布的弹道，高射速，高弹容
+Part_AR_VLA_Barrel_Ogre,食人魔,（疯狂枪管） 一切都结束了。  射出子弹为小火箭，弹片产生小型爆炸效果
+Part_AR_VLA_Barrel_Shredifier,破碎者,准心范围 +220% 瞬杀。  极高的射速与弹容量
+Part_AR_VLA_Barrel_WebSlinger,蛛网尖刺龙,伤害 +100%  （异型枪管）自带下挂火箭，类似离子炮 最后再干一次吧。  螺旋形弹道，子弹可反弹，两弹片，随机可打出4发冰弹片，下挂火箭类似离子炮
+Part_AR_VLA_Body,弗拉多夫突击步枪枪身,不！可！移！除！
+Part_AR_VLA_Body_A,弗拉多夫突击步枪配件 A,射速 +10%
+Part_AR_VLA_Body_C,弗拉多夫突击步枪配件 C,伤害 +10%
+Part_AR_VLA_Body_D,弗拉多夫突击步枪配件,准心范围扩散 -25%
+Part_AR_VLA_BoomSickle,爆炸配件,溅射伤害半径 +150 加上该词条子弹附带溅射伤害
+Part_AR_VLA_Ele_Corr,弗拉多夫突击步枪元素,腐蚀
+Part_AR_VLA_Ele_Cryo,弗拉多夫突击步枪元素：冰冻,冰冻
+Part_AR_VLA_Ele_Fire,弗拉多夫突击步枪元素：燃烧,燃烧
+Part_AR_VLA_Ele_Radiation,弗拉多夫突击步枪元素：辐射,辐射
+Part_AR_VLA_Ele_Shock,弗拉多夫突击步枪元素：电击,电击
+Part_AR_VLA_Foregrip_01,弗拉多夫突击步枪前握把 01,"横向后坐力幅度 -15%, 准心范围扩散 -30%"
+Part_AR_VLA_Foregrip_02,弗拉多夫突击步枪前握把 02,"准心范围 -10%, 射速 +5%"
+Part_AR_VLA_Foregrip_03,弗拉多夫突击步枪前握把 03,"纵向后坐力幅度 -30%, 伤害 +5%"
+Part_AR_VLA_Grip_01,弗拉多夫突击步枪握把 01,"横向后坐力幅度 -30%, 伤害 +5%"
+Part_AR_VLA_Grip_02,弗拉多夫突击步枪握把 02,"纵向后坐力幅度 -15%, 准心范围扩散 -20%"
+Part_AR_VLA_Grip_03,弗拉多夫突击步枪握把 03,准心范围 -12% 弹匣容量 +10% 伤害 -5%
+Part_AR_VLA_Grip_03_A,弗拉多夫突击步枪握把附件 03 A,准心范围 -20%
+Part_AR_VLA_Grip_03_B,弗拉多夫突击步枪握把附件 03 B,射速 +5%
+Part_AR_VLA_Grip_04,弗拉多夫突击步枪握把 04,"每次射击时射弹+1 装弹时间 -5% 准心范围扩散 +35%, 准心范围 +10%, 伤害 -30%"
+Part_AR_VLA_Grip_05,弗拉多夫突击步枪握把 05,"武器晃动 -30%, 射速 +5%"
+Part_AR_VLA_Grip_06,弗拉多夫突击步枪握把 06,"装弹时间 -5%, 弹匣容量 +10%"
+Part_AR_VLA_Magazine_01,弗拉多夫突击步枪弹匣 01,"40 弹匣, 伤害 +10%"
+Part_AR_VLA_Magazine_02,弗拉多夫突击步枪弹匣 02,60 弹匣 伤害 -10%
+Part_AR_VLA_Magazine_03,弗拉多夫突击步枪弹匣 03,60 弹匣 伤害 -10%
+Part_AR_VLA_Magazine_Dowsing,弗拉多夫突击步枪弹匣,60 弹匣 伤害 -10%
+Part_AR_VLA_Magazine_Shredifier,弗拉多夫突击步枪弹匣：破碎者,100 弹匣
+Part_AR_VLA_Magazine_Sickle,弗拉多夫突击步枪弹匣：镰刀,12 弹匣
+Part_AR_VLA_Material_01_Common,弗拉多夫突击步枪外观（普通）,皮肤 白装 武器皮肤
+Part_AR_VLA_Material_02_UnCommon,弗拉多夫突击步枪外观（罕见）,皮肤 绿装 武器皮肤
+Part_AR_VLA_Material_03_Rare,弗拉多夫突击步枪外观（稀有）,皮肤 蓝装 武器皮肤
+Part_AR_VLA_Material_04_Epic,弗拉多夫突击步枪外观（史诗）,皮肤 紫装 武器皮肤
+Part_AR_VLA_Material_BigSucc,“大果”,皮肤 武器皮肤
+Part_AR_VLA_Material_Damn,厄难,皮肤 武器皮肤
+Part_AR_VLA_Material_Dictator,独裁者,皮肤 武器皮肤
+Part_AR_VLA_Material_Dowsing,探矿杖,外观
+Part_AR_VLA_Material_Faisor,费索,皮肤 武器皮肤
+Part_AR_VLA_Material_Lorelei,,皮肤 武器皮肤
+Part_AR_VLA_Material_LuciansCall,卢西恩的召唤,皮肤 武器皮肤
+Part_AR_VLA_Material_Monarch,君王,外观
+Part_AR_VLA_Material_Ogre,食人魔,皮肤 武器皮肤
+Part_AR_VLA_Material_Shredifier,破碎者,皮肤 武器皮肤
+Part_AR_VLA_Material_Sickel,镰刀,皮肤 武器皮肤
+Part_AR_VLA_Material_WebSlinger,蛛网尖刺龙,外观
+Part_AR_VLA_Rail_01,弗拉多夫突击步枪导轨 01,准心范围 -10% （T型）
+Part_AR_VLA_Rail_02,弗拉多夫突击步枪导轨 02,装弹时间 -5% （I型）
+Part_AR_VLA_Rail_03,弗拉多夫突击步枪配件 03,机械瞄具
+Part_AR_VLA_Scope_01,弗拉多夫突击步枪瞄准镜 01,5.0X倍镜
+Part_AR_VLA_Scope_02,弗拉多夫突击步枪瞄准镜 02,1.5X倍镜
+Part_AR_VLA_Scope_03,弗拉多夫突击步枪瞄准镜 03,3.3X倍镜
+Part_AR_VLA_Underbarrel_01,弗拉多夫突击步枪下挂 01,武器带有双脚架，射击稳定
+Part_AR_VLA_Underbarrel_02,弗拉多夫突击步枪下挂 02,武器下挂两发榴弹发射器，弹匣从你的背包中自动回复弹药
+Part_AR_VLA_Underbarrel_02_A,弗拉多夫突击步枪下挂 02 A,使下挂式榴弹发射器弹匣容量翻倍
+Part_AR_VLA_Underbarrel_03,弗拉多夫突击步枪下挂 03,"武器下挂霰弹枪, 4发弹匣"
+Part_AR_VLA_Underbarrel_03_A,弗拉多夫突击步枪下挂 03 A,增加50%霰弹枪 弹匣容量
+Part_AR_VLA_Underbarrel_04,弗拉多夫突击步枪下挂 04,双枪管，射速 +15%
+Part_AR_VLA_Underbarrel_04_A,弗拉多夫突击步枪下挂 04 A,射速 +5%
+Part_AR_VLA_Underbarrel_04_B,弗拉多夫突击步枪下挂 04 B,准心范围 -15%
+Part_AR_VLA_Underbarrel_Dictator,独裁者,武器带有双脚架，射击稳定。交战时，增加射击的次数
+Part_AR_VLA_Underbarrel_DoubleShredifier,超级粉碎者,"武器带有两根枪管, 射速 +15%"
+Part_AR_VLA_Underbarrel_Dowsing_Grenade,探矿杖,带2发弹匣的下挂式榴弹发射器，弹匣从你的背包中自动回复弹药。
+Part_AR_VLA_Underbarrel_Faisor,费索,"武器下挂霰弹枪, 4发弹匣，弹匣将通过你的背包逐渐生成弹药"
+Part_AR_VLA_Underbarrel_Monarch,君王,武器带有双脚架，射击稳定。交战时，增加射击的次数
+part_ar_vla_underbarrel_sickel,镰刀,伤害 +150% 准心范围扩散+300% 准心范围+700% 挥舞镰刀吧！  射击模式为多弹片霰弹，弹片散布为镰刀形
+Part_AR_VLA_Underbarrel_Sickle,镰刀,伤害 +150%，准心扩散 -300%，精准度 +700%
+Part_AR_VLA_UnderbarrelShield,弗拉多夫突击步枪配件,武器带有护盾，可以反射敌人子弹
+Part_ATL_AR_Body,阿特拉斯突击步枪枪身,不！可！移！除！
+Part_ATL_AR_Body_A,阿特拉斯突击步枪配件 A,伤害+10%
+Part_ATL_AR_Body_B,阿特拉斯突击步枪配件 B,射速+10%
+Part_ATL_AR_Body_C,阿特拉斯突击步枪配件 C,装弹时间-10%，准心范围-15%
+Part_ATL_Barrel_01,透明图层,溅射伤害半径+202
+Part_ATL_Barrel_01_A,阿特拉斯枪管附件 01 A,射速+10%
+Part_ATL_Barrel_01_B,阿特拉斯枪管附件 01 B,射速+10%
+Part_ATL_Barrel_01_C,阿特拉斯枪管附件 01 C,伤害+10%
+Part_ATL_Barrel_02,黑色图层,黑色图层
+Part_ATL_Barrel_02_A,阿特拉斯枪管附件 02 A,每次射击的射弹数+1 准心范围-15%
+Part_ATL_Barrel_02_B,阿特拉斯枪管附件 02 B,装弹时间-10%
+Part_ATL_Barrel_02_C,阿特拉斯枪管附件 02 C,每次射击的射弹数+1
+Part_ATL_Barrel_03,红色图层,红色图层 溅射伤害半径+176
+Part_ATL_Barrel_03_A,阿特拉斯枪管附件 03 A,溅射伤害半径+20% 纵向后坐力幅度-25%
+Part_ATL_Barrel_03_B,阿特拉斯枪管附件 03 B,伤害+10%
+Part_ATL_Barrel_03_C,阿特拉斯枪管附件 03 C,弹匣容量+2 伤害+10%
+Part_ATL_Barrel_Freeman,弗里曼,溅射伤害半径+176，伤害+70%，准心范围+50% 正确的人被放到错误的地方可以改变世上的一切。发射由准星制导的灵活的导弹
+Part_ATL_Barrel_RubysWrath,鲁比的愤怒,溅射伤害半径+163，弹匣容量+7，装弹时间+50% 一个也逃不了跟踪。 用旋涡手雷标记一片区域，你的射弹将会在8秒内跟踪被标记的敌人。
+Part_ATL_Body,阿特拉斯枪身,不！可！移！除！
+Part_ATL_Body_A,阿特拉斯配件 A,伤害+10%
+Part_ATL_Body_B,阿特拉斯配件 B,溅射伤害半径+20%
+Part_ATL_Body_C,阿特拉斯配件 C,装弹时间-10%
+Part_ATL_Foregrip_01,阿特拉斯前握把 01,射速+5%
+Part_ATL_Foregrip_02,阿特拉斯前握把 02,伤害+5%
+Part_ATL_Foregrip_03,阿特拉斯前握把 03,溅射伤害半径+20%，装弹时间-5%
+Part_ATL_Grip_01,阿特拉斯握把 01,溅射伤害半径+20%，纵向后坐力幅度-15%
+Part_ATL_Grip_02,阿特拉斯握把 02,武器晃动-30%，射速+5%
+Part_ATL_Grip_03,阿特拉斯握把 03,准心范围-20%，伤害+5%
+Part_ATL_Mag_Pod_01,阿特拉斯弹匣 01,8弹匣伤害-10%
+Part_ATL_Mag_Pod_02,阿特拉斯弹匣 02,3弹匣，伤害+10%
+Part_ATL_Mag_Pod_03,阿特拉斯弹匣 03,6弹匣
+Part_ATL_Mag_Pod_Plumage,阿特拉斯弹匣：羽毛,3弹匣，伤害+10% 羽毛专属弹匣
+Part_ATL_Marker_01,阿特拉斯追踪方式 01,"跟踪手雷 次要开火模式发射一枚延时触爆手雷,手雷引爆时降标记附近敌人,你的主开火模式将会跟踪这些敌人"
+Part_ATL_Marker_02,阿特拉斯追踪方式 02,"跟踪冰球 次要开火模式发射一枚冰球黏在敌人身上,黏住敌人时,主武器会跟踪冰球所在位置"
+Part_ATL_Marker_03,阿特拉斯追踪方式 03,"跟踪飞镖 发射多支黏住敌人的飞镖,黏住敌人时,主武器将瞄准飞镖的位置"
+Part_ATL_Marker_Freeman,弗里曼,跟踪飞镖 同Marker_03，专属配件
+Part_ATL_Marker_Plumage,羽毛,"跟踪手雷 次要开火模式发射一枚延时触爆手雷,手雷引爆时降标记附近敌人,你的主开火模式将会跟踪这些敌人"
+Part_ATL_Marker_RubysWrath,鲁比的愤怒,跟踪手雷 发射一枚标记手雷，爆炸时会产生一个奇点
+Part_ATL_Material_01_Common,阿特拉斯武器外观（普通）,皮肤 白装 武器皮肤
+Part_ATL_Material_02_Uncommon,阿特拉斯武器外观（罕见）,皮肤 绿装 武器皮肤
+Part_ATL_Material_03_Rare,阿特拉斯武器外观（稀有）,皮肤 蓝装 武器皮肤
+Part_ATL_Material_04_VeryRare,阿特拉斯武器外观（史诗）,皮肤 紫装 武器皮肤
+Part_ATL_Material_Freeman,弗里曼,皮肤 武器皮肤
+Part_ATL_Material_RubysWrath,鲁比的愤怒,皮肤 武器皮肤
+Part_ATL_Scope_01,阿特拉斯瞄准镜 01,2x
+Part_ATL_Scope_02,阿特拉斯瞄准镜 02,
+Part_ATL_Scope_03,阿特拉斯瞄准镜 03,
+Part_ATL_Wire_01,阿特拉斯配件 01,弹匣容量+10%
+Part_ATL_Wire_02,阿特拉斯配件 02,溅射伤害半径+20%
+Part_ATL_Wire_03,阿特拉斯配件 03,准心范围扩散-25%，准心范围-15%
+Part_CM_Beastmaster_Alisma,模组类型,飞龙在袋里颤颤巍巍。我又赢了。 游隼 飞龙击中敌人时会掉落一枚手雷。该效果冷却时间较短。
+Part_CM_Beastmaster_DLC1,模组类型,当你让上帝流血 神话就被打破了 叠加机器人 打出暴击时 Fl4k的武器伤害将提升 出现普通伤害时停止 该效果可叠加
+Part_CM_Beastmaster_Hib,模组类型,这就是我的事业！ 驯兽师 宠物击杀敌人后，有25%几率能够扰乱敌人，仅持续20秒。敌人被控制后，生命值定格为25%，等持续时间结束后，敌人将会被击杀。
+Part_CM_Beastmaster_Raid1,模组类型,幸会！飞龙包 Fl4k的飞龙击中一名敌人后会裂变出两条自动索敌的飞龙
+Part_CM_Gunner_Alisma,模组类型,这就是天赋，搞笑的天赋。 闪耀 巨熊激活时，至多获得+100%伤害加成，并随巨熊消耗燃料而降低
+Part_CM_Gunner_DLC1,模组类型,面对暴力 请保持微笑 绿色怪兽 在开火后的几秒内 莫泽的武器能够获得腐蚀伤害加成 武器持续开火时间越久 加成就越高
+Part_CM_Gunner_Hib,模组类型,按需分配。 爆破手  莫泽最多可以获得12%生命汲取。她按住开火键时间越长，生命汲取效果越强。
+Part_CM_Gunner_Raid1,模组类型,你不仅会变得强大，还会无懈可击 愤怒熊 铁甲巨熊每击杀一名敌人后 燃料消耗就会降低 铁甲巨熊受到伤害后 造成的伤害就会提升
+Part_CM_Ixora2_BSM_L01,逆向翻滚,
+Part_CM_Ixora2_GUN_L01,主热交换器,
+Part_CM_Ixora2_OPE_L01,临界质量,
+Part_CM_Ixora2_SRN_L01,死神的祝福,
+Part_CM_Ixora_BSM_L01,模组类型,你养的。 指令  对敌人造成伤害，宠物将有几率自动攻击那个敌人并使用攻击指令。此技能拥有6秒的冷却时间。
+Part_CM_Ixora_GUN_L01,引燃，盛放。,引燃，盛放。  永恒之火  每当莫泽引燃一名敌人，她就有15%几率重置主动技能。
+Part_CM_Ixora_OPE_L01,模组类型,只有在失去一切之后才能感受到绝对的自由。 间谍  每当赞恩使用螳螂加农炮最后一发充能时，他将发动自己所有的杀戮技能，杀戮技能可提升10%效益，并延长8秒持续时间。
+part_cm_ixora_ope_l02,,只有在失去一切之后才能感受到绝对的自由。 （无名称）  每当赞恩造成一次暴击，他即可拥有10%几率激活所有杀戮技能两次。此外，他的杀戮技能持续额外8秒。
+Part_CM_Ixora_SRN_L01,不断训练，直到武器已经与你融为一体。,不断训练，直到武器已经与你融为一体。  剑圣  激活主动技能后，以武器伤害为基础，阿玛拉将造成相应元素类型的额外10%近战伤害，6秒内有效。
+Part_CM_Operative_Alisma,模组类型,我每天都忙得要死。皮条客 使用非暴击造成伤害，可叠加+25%暴击伤害加成并有+5%几率将非暴击攻击转化为暴击，会消耗掉全部叠加层数。可叠加5层
+Part_CM_Operative_DLC1,模组类型,噜啦啦 噜啦啦 噜啦噜啦嘞 见证死亡 赞恩使用武器击中敌人时 有几率自动激活所有杀戮技能 此外 他的杀戮技能还能额外获得25%效果加成
+Part_CM_Operative_Hib,模组类型,半个联盟的行军。 导体 赞恩根据剩余的主技能持续时间。最多可获得25%额外点击伤害。剩余持续时间越长，加成越高。效果可叠加。
+Part_CM_Operative_Raid1,模组类型,喷气推进器脱离 防冻 在滑铲或腾空时 赞恩的武器伤害提升40%和20%伤害减免 被减速后 赞恩的移动速度提升25%
+Part_CM_Siren_Alisma,模组类型,登上最光明的发明天堂。 缪斯 用近战对敌人造成伤害时，会对附近另一名敌人造成调谐元素近战伤害，冷却较短
+Part_CM_Siren_DLC1,模组类型,我能玩一整天 黄金法则 敌人对阿玛拉造成伤害时 她将提升主动技能冷却速率并持续数秒 此效果可叠加
+Part_CM_Siren_Hib,模组类型,她很强啊。 顽石 每当阿玛拉受到伤害时，有+10%几率获得一层狂涌。每叠加一层狂涌，获得+3%伤害减免。最大狂涌层数+5
+Part_CM_Siren_Raid1,模组类型,身处险境 才能看清 灵魂车手 激活主动技能后 阿玛拉自身受到其主动技能元素的持续伤害 移动时提升枪械伤害 移动速度越快就能得到更高的枪械伤害
+Part_DAL_AR_Auto_Burst,达尔突击步枪射击模式,全自动/连发
+Part_DAL_AR_Auto_Single,达尔突击步枪射击模式,全自动/点射
+Part_DAL_AR_Barrel_01,达尔突击步枪枪管 01,
+Part_DAL_AR_Barrel_01_A,达尔突击步枪枪管附件 01 A,纵向后坐力幅度-25%
+Part_DAL_AR_Barrel_01_B,达尔突击步枪枪管附件 01 B,伤害+10%
+Part_DAL_AR_Barrel_01_C,达尔突击步枪枪管附件 01 C,伤害+10%
+Part_DAL_AR_Barrel_02,达尔突击步枪枪管 02,
+Part_DAL_AR_Barrel_02_A,达尔突击步枪枪管附件 02 A,准心范围-15%
+Part_DAL_AR_Barrel_02_B,达尔突击步枪枪管附件 02 B,准心范围-15%
+Part_DAL_AR_Barrel_02_C,达尔突击步枪枪管附件 02 C,射速+10%
+Part_DAL_AR_Barrel_03,达尔突击步枪枪管 03,
+Part_DAL_AR_Barrel_03_A,达尔突击步枪枪管附件 03 A,射速+10%
+Part_DAL_AR_Barrel_03_B,达尔突击步枪枪管附件 03 B,射速+10%
+Part_DAL_AR_Barrel_03_C,达尔突击步枪枪管附件 03 C,准心范围扩散-25%
+Part_DAL_AR_Barrel_Barrage,狂轰滥炸,弹匣容量+10 暴击伤害+15% 横向后坐力幅度-75% 准心范围扩散-50% 真简单。强制三连发，切换射击模式只改变瞄准镜大小（有机瞄版本）
+Part_DAL_AR_Barrel_Corruption,诡异腐化,
+Part_DAL_AR_Barrel_Digby,迪格比光滑管,伤害+20% 热还是冷 兄弟 超级爵士乐就是超级爵士乐 开枪时有特殊音效，固定冰属性
+Part_DAL_AR_Barrel_Earworm,害虫,伤害+15% 最致命的夏日专辑
+Part_DAL_AR_Barrel_ETech,达尔突击步枪外星枪管外星科技,弹匣容量+20%
+Part_DAL_AR_Barrel_ETech_A,达尔突击步枪枪管附件外星科技 A,装弹时间-10%
+Part_DAL_AR_Barrel_ETech_Juju,幸运护符,射速+1250% 伤害+125% 暴击伤害-50% 真的好想消灭一切活物。 杀死敌人自动填弹夹暴击伤害会在非弱点处提升 打出暴击时不提升 该加成在换弹后消失
+Part_DAL_AR_Barrel_ETech_Juju_A,达尔突击步枪枪管附件外星科技 A,装弹时间-10% 强制3连发
+Part_DAL_AR_Barrel_Hail,冰雹,暴击伤害+150% 今天能给我些什么玩具？抛物线弹道 高下坠 高暴击伤害
+Part_DAL_AR_Barrel_Kaos,卡奥斯,伤害+15% 准心范围+60% 蕴含了爆炸小手的神秘艺术。命中敌人并击杀后产生一次爆炸效果
+Part_DAL_AR_Barrel_Soulrender,裂魂者,伤害+70% 画一个灵魂。现在，撕了那东西！ 射击有几率飞出骷髅头造成高伤害
+Part_DAL_AR_Barrel_StarHelix,恒星螺旋,伤害-15% 没有我们，这些星星会更好。开枪时左右各增加一颗斜射子弹，螺旋围绕主弹道飞行
+Part_DAL_AR_Barrel_Warlord,军阀,我的武器将歌颂你的血液。全自动，切换射击方式只会改变瞄准镜倍率 射击时有30%几率不消耗子弹
+Part_DAL_AR_Body,达尔突击步枪枪身,不！可！移！除！
+Part_DAL_AR_Body_A,达尔突击步枪配件 A,横向后坐力幅度-25%
+Part_DAL_AR_Body_B,达尔突击步枪配件 B,装弹时间-10%
+Part_DAL_AR_Body_C,达尔突击步枪配件 C,准心范围-15%
+Part_DAL_AR_Bolt_01,达尔突击步枪枪机 01,射速+10%
+Part_DAL_AR_Bolt_02,达尔突击步枪枪机 02,准心范围-15%
+Part_DAL_AR_BOTD,垂死之息,伤害+45% 元素几率-100% VexHelELELdZodEth  腐蚀属性 射击不会附加腐蚀DOT 杀敌人会产生爆炸 并向四周发出10颗腐蚀球
+Part_DAL_AR_Burst_Single,裂魂者,连发/点射
+Part_DAL_AR_Ele_Corr,达尔突击步枪元素,腐蚀
+Part_DAL_AR_Ele_Cryo,达尔突击步枪元素：冰冻,冰冻
+Part_DAL_AR_Ele_Fire,达尔突击步枪元素：燃烧,燃烧
+Part_DAL_AR_Ele_Radiation,达尔突击步枪元素：辐射,辐射
+Part_DAL_AR_Ele_Shock,达尔突击步枪元素：电击,电击
+Part_DAL_AR_Foregrip_01,达尔突击步枪前握把 01,纵向后坐力幅度-30%，装弹时间-5%
+Part_DAL_AR_Foregrip_02,达尔突击步枪前握把 02,武器晃动-30%，准心范围扩散-30%
+Part_DAL_AR_Foregrip_03,达尔突击步枪前握把 03,纵向后坐力幅度-30%，准心范围-10%
+Part_DAL_AR_Foregrip_04,达尔突击步枪前握把 04,武器晃动-30%，准心范围扩散-30%
+Part_DAL_AR_Foregrip_05,达尔突击步枪前握把 05,横向后坐力幅度-15%，伤害+5%
+Part_DAL_AR_Grip_01,达尔突击步枪握把 01,横向后坐力幅度-30%，射速+5%
+Part_DAL_AR_Grip_02,达尔突击步枪握把 02,武器晃动-30%，纵向后坐力幅度-15%
+Part_DAL_AR_Grip_03,达尔突击步枪握把 03,装弹时间-5%，暴击伤害+10%
+Part_DAL_AR_Grip_04,达尔突击步枪握把 04,准心范围扩散-20%，伤害+5%
+Part_DAL_AR_Grip_05,达尔突击步枪握把 05,武器晃动-30%，弹匣容量+10% 伤害-5%，准心范围+10%
+Part_DAL_AR_Grip_06,达尔突击步枪握把 06,纵向后坐力幅度-15%，准心范围-20%
+Part_DAL_AR_Magazine_01,达尔突击步枪弹匣 01,24弹匣，伤害+10%
+Part_DAL_AR_Magazine_02,达尔突击步枪弹匣 02,32弹匣
+Part_DAL_AR_Magazine_03,达尔突击步枪弹匣 03,45弹匣 伤害-10%
+Part_DAL_AR_Magazine_Warlord,达尔突击步枪弹匣：军阀,45弹匣
+Part_DAL_AR_Material_01_Common,达尔突击步枪外观（普通）,皮肤 白装 武器皮肤
+Part_DAL_AR_Material_02_Uncommon,达尔突击步枪外观（罕见）,皮肤 绿装 武器皮肤
+Part_DAL_AR_Material_03_Rare,达尔突击步枪外观（稀有）,皮肤 蓝装 武器皮肤
+Part_DAL_AR_Material_04_VeryRare,诡异腐化,皮肤 紫装 武器皮肤
+Part_DAL_AR_Material_Barrage,狂轰滥炸,皮肤 武器皮肤
+Part_DAL_AR_Material_BOTD,垂死之息,皮肤 武器皮肤
+Part_DAL_AR_Material_Digby,迪格比的光滑管,外观
+Part_DAL_AR_Material_DigiClone,,皮肤 武器皮肤
+Part_DAL_AR_Material_Earworm,害虫,皮肤 武器皮肤
+Part_DAL_AR_Material_Gaige,,皮肤 武器皮肤
+Part_DAL_AR_Material_Hail,冰雹,皮肤 武器皮肤
+Part_DAL_AR_Material_Juju,幸运护符,外观
+Part_DAL_AR_Material_Kaos,卡奥斯,皮肤 武器皮肤
+Part_DAL_AR_Material_Soulrender,裂魂者,外观
+Part_DAL_AR_Material_StarHelix,恒星螺旋,皮肤 武器皮肤
+Part_DAL_AR_Material_Warlord,军阀,皮肤 武器皮肤
+Part_DAL_AR_Rail_01,达尔突击步枪导轨 01,
+Part_DAL_AR_Rail_02,达尔突击步枪导轨 02,
+Part_DAL_AR_Rail_03,达尔突击步枪导轨 03,
+Part_DAL_AR_Rail_04,达尔突击步枪配件 04,IronSights
+Part_DAL_AR_Scope_01,达尔突击步枪瞄准镜 01,2x，5x
+Part_DAL_AR_Scope_02,达尔突击步枪瞄准镜 02,4x
+Part_DAL_AR_Scope_03,达尔突击步枪瞄准镜 03,0x
+Part_Dal_PS_AAA,惊雷AAA,元素几率+400% 准心范围扩散-15%纵向后坐力-100% 伤害-10% 坚持住，他们是锂！必定为三连发，发射A型子弹
+Part_Dal_PS_Acc_01,手枪配件 01,装弹时间-10%，暴击伤害+10%
+Part_Dal_PS_Acc_02,手枪配件 02,伤害+10%，近战伤害+40%
+Part_Dal_PS_Acc_03,手枪配件 03,武器晃动-30%，准心范围-10%
+Part_Dal_PS_Acc_04,手枪配件 04,射速+10%
+Part_Dal_PS_Acc_05,手枪配件 05,横向后坐力幅度-25%，准心范围扩散-25%
+Part_Dal_PS_Barrel_01,手枪枪管 01,
+Part_Dal_PS_Barrel_01_A,手枪枪管附件 01 A,准心范围-15%
+Part_Dal_PS_Barrel_01_B,手枪枪管附件 01 B,准心范围-15%
+Part_Dal_PS_Barrel_01_C,手枪枪管附件 01 C,纵向后坐力幅度-25%
+Part_Dal_PS_Barrel_02,手枪枪管 02,
+Part_Dal_PS_Barrel_02_A,手枪枪管附件 02 A,伤害+10%
+Part_Dal_PS_Barrel_02_B,手枪枪管附件 02 B,伤害+10%
+Part_Dal_PS_Barrel_02_C,手枪枪管附件 02 C,暴击伤害+10%
+Part_Dal_PS_Barrel_03,手枪枪管 03,
+Part_Dal_PS_Barrel_03_A,手枪枪管附件 03 A,射速+10%
+Part_Dal_PS_Barrel_03_B,手枪枪管附件 03 B,准心范围扩散-25%
+Part_Dal_PS_Barrel_03_C,手枪枪管附件 03 C,射速+10%
+Part_Dal_PS_Barrel_ETech,手枪外星枪管外星科技,弹匣容量+20%，近战伤害+60%
+Part_Dal_PS_Barrel_ETech_A,手枪枪管附件外星科技 A,子弹速度+30%，装弹时间-10%，近战伤害+60%
+Part_Dal_PS_Barrel_Hornet,猛毒大黄蜂,溅射伤害半径+85 装弹时间-5% 元素触发几率+15% 准心范围+10% 感受蜂群的恐怖吧！高几率高溅射DOT伤害
+Part_Dal_PS_Barrel_Kaleidoscope,万花筒,伤害+10% 看，我能飞两倍高…  在全自动和4连发之间切换。
+Part_Dal_PS_Barrel_Nemesis,涅墨西斯,准心范围扩散-30% 伤害+60% 罪有应得。全属性，射速面板极高，全自动三连发
+Part_Dal_PS_Barrel_Omniloader,万用装载器,准心范围+45% 万用锁。万用轴。万用死。重新装弹将为你装备的所有武器更换弹药。
+Part_Dal_PS_Barrel_PrivateInvestigator,纯白,伤害+25% 这台机器将直指真相。切换射击模式时对敌人造成伤害会在短时间内赋予+35%的武器伤害，可叠加10次。可弹射1次
+Part_Dal_PS_Barrel_Rakkman,夜间飞行者,伤害+35% 我有一条原则。平地射击2连发 空中射击全自动 会给敌人留下1点hp。
+Part_Dal_PS_Body,达尔特工手枪枪身（请勿移除）,请勿移除
+Part_Dal_PS_Ele_Corr,手枪元素,腐蚀
+Part_Dal_PS_Ele_Cryo,布兰科,冰冻
+Part_Dal_PS_Ele_Fire,手枪元素：燃烧,燃烧
+Part_Dal_PS_Ele_Radiation,布兰科,辐射
+Part_Dal_PS_Ele_Shock,布兰科,电击
+Part_Dal_PS_FiringMode_Auto_Burst,手枪射击模式,全自动/连发
+Part_Dal_PS_FiringMode_Auto_Single,布兰科,全自动/点射
+Part_Dal_PS_FiringMode_Burst_Single,手枪射击模式,点射/连发
+Part_Dal_PS_Grip_01,手枪握把 01,纵向后坐力幅度-15%，准心范围扩散-20%
+Part_Dal_PS_Grip_02,手枪握把 02,武器晃动-30%，射速+5%
+Part_Dal_PS_Grip_03,手枪握把 03,装弹时间-5%，伤害+5%
+Part_Dal_PS_Mag_01,手枪弹匣 01,12弹匣，伤害+10%
+Part_Dal_PS_Mag_02,手枪弹匣 02,18弹匣
+Part_Dal_PS_Mag_03,手枪弹匣 03,24弹匣，伤害-10%
+Part_Dal_PS_Mag_AAA,手枪弹匣,9弹匣
+Part_Dal_PS_Mat_01_Common,手枪外观（普通）,皮肤 白装 武器皮肤
+Part_Dal_PS_Mat_02_UnCommon,手枪外观（罕见）,皮肤 绿装 武器皮肤
+Part_Dal_PS_Mat_03_Rare,手枪外观（稀有）,皮肤 蓝装 武器皮肤
+Part_Dal_PS_Mat_04_VeryRare,手枪外观（史诗）,皮肤 紫装 武器皮肤
+Part_Dal_PS_Mat_AAA,手枪外观,皮肤 武器皮肤
+Part_Dal_PS_Mat_Hornet,大黄蜂,皮肤 武器皮肤
+Part_Dal_PS_Mat_Kaleidoscope,万花筒,外观
+Part_Dal_PS_Mat_Nemesis,涅墨西斯,皮肤 武器皮肤
+Part_Dal_PS_Mat_Omniloader,万用装载器,皮肤 武器皮肤
+Part_Dal_PS_Mat_PrivateInvestigator,布兰科,外观
+Part_Dal_PS_Mat_Rakkman,夜间飞行者,皮肤 武器皮肤
+Part_Dal_PS_Scope_01,手枪瞄准镜 01,2倍，4倍倍镜
+Part_Dal_PS_Scope_02,手枪瞄准镜 02,0倍，1倍倍镜
+Part_Dal_PS_Scope_03,手枪瞄准镜 03,1.5x & 5x
+Part_Dal_PS_Stock_01,手枪枪托 01,武器晃动-30%，准心范围-20%
+Part_Dal_PS_Stock_02,手枪枪托 02,准心范围扩散-20%，弹匣容量+10%，伤害-5%，准心范围+10%
+Part_GM_Aug_AcidBurn,酸性灼伤,入侵群星！将装载机转化为友军，持续8秒。
+Part_GM_Aug_BirthdaySuprise,终结者,给我些奖励！对狂蚊和蛛蚁等昆虫类造成100%额外伤害。
+Part_GM_Aug_Bloodsucker,嗜血者,
+Part_GM_Aug_ButtStallion,钻石屁屁弹,再见了，屁屁种马！具有吸血效果
+Part_GM_Aug_CashMoneyPreorder,奶酪切割机,让它来的更猛烈些吧。敌人受伤后会掉落大量现金。
+Part_GM_Aug_Chupa,舒帕的管风琴,蠢货。无视护甲护盾，直接对生命值造成伤害，附带吸血
+Part_GM_Aug_CoreBurst,核心爆发,去做吧。    绿色效果，爆炸向四周分裂成8颗分裂弹。
+Part_GM_Aug_EchoV2,ECHO-2,不要扔ECHO-2。ECHO-2不能放在脸旁。不要直视ECHO-2。无特效
+Part_GM_Aug_EMP,电磁脉冲,放下护盾。对护盾造成巨额伤害，对装甲和肉体几乎没有伤害。
+Part_GM_Aug_Epicenter,震中,会烧啊，会烧啊。爆炸后环形水平炸出14个紫色受福球，带燃烧属性。
+Part_GM_Aug_Fastball,快球,别打曲球了瑞奇，打快球。抛出弹道极快，爆炸范围小，伤害高。
+Part_GM_Aug_FireStorm,烈焰风暴,不久后，云朵降临地面。以爆炸位置为中心上空生成4颗元素弹轰炸爆炸区域。
+Part_GM_Aug_FishSlap,鱼拍,跟我的小鱼问好！伤害视为近战伤害
+Part_GM_Aug_FontOfDarkness,恶鬼召唤,我是过去的故事，向你娓娓道来。扔出爆炸后召唤出恐惧头骨攻击敌人。
+Part_GM_Aug_HipHop,缇娜跳跳虫,今天还是野兔，明天就是炸弹。弹跳3次 每次弹跳分裂出2个手雷 跳跃方向与爆炸方向相反。
+Part_GM_Aug_HOTSpring1,温泉,拜托，叫我医生。  生成一个治疗光环。伤害：55014，半径：614
+Part_GM_Aug_HOTSpring2,抚慰温泉,拜托，叫我医生。  生成一个治疗光环。伤害：66017，半径：614
+Part_GM_Aug_HOTSpring3,热能温泉,拜托，叫我医生。  生成一个治疗光环。伤害：82521，半径：614
+Part_GM_Aug_HunterSeeker,追猎者,握紧了。慢速飞行，自动追踪敌人并且会自动射击。
+Part_GM_Aug_JustDeserts,巧克力闪电,轰沙卡拉卡！超小蛋糕粉碎特效爆炸。
+Part_GM_Aug_Kryll,科利尔,围攻！自带弹性，爆炸后分裂三枚手雷，三枚手雷会各再分裂3枚手雷
+Part_GM_Aug_Lightspeed,光速,一瞬千里。  长弓传送，爆炸后分裂一排4个光球弹射，并生成4发自导小火箭
+Part_GM_Aug_Mesmer,神秘,
+Part_GM_Aug_Nagate,永田,小行星带万岁！投掷时环形分裂成8个手雷，并转送到目标集中轰炸
+Part_GM_Aug_ObviousTrap,低语之冰,你把我一头的雪花吹起来了！自带奇点 粘性 6分裂弹 爆炸产生冰柱 初次碰撞撞直接引爆
+Part_GM_Aug_PAN_MoxiesBosom,莫西的大波,有备无患，事半功倍。分裂成不同元素的手雷，自带吸血
+Part_GM_Aug_Piss,一团糟,伙计们！造成伤害后目标6秒内承受20%额外伤害。并驱散敌人增益buff。
+Part_GM_Aug_Pyroburst,烈焰狂欢,
+Part_GM_Aug_Quasar,类星体,E=mc^(OMG)/wtf 自带奇点，然后对周围的敌人持续释放元素伤害
+Part_GM_Aug_RedQueen,红桃皇后,砍他们的头！分裂成两颗手雷向前跳跃飞行，中间连着激光能造成伤害，自带弹性
+Part_GM_Aug_Ringer,替身,
+Part_GM_Aug_Seeker,六角,行星守护者，真希望从来就没有发生过... 追踪并环绕敌人飞行，持续释放属性链造成伤害。
+Part_GM_Aug_Shroom,病毒侵蚀,打开，收听，退出。蘑菇造型，粘性，附着在敌人身上，持续造成伤害，无视护盾。
+Part_GM_Aug_Sidewinder,响尾蛇,
+Part_GM_Aug_SkagOil,希娜博士的神奇手雷,给我热量。  固定火属性，可弹跳，落地形成多片岩浆地域，没有自伤。
+Part_GM_Aug_Slider,小滑球,同样的星球，不同的维度。飞出一段距离后产生折射，瞎逼飞。
+Part_GM_Aug_StormFront,风暴前线,真的很吓人。爆炸后分裂出子手雷，发出闪电链接造成电属性伤害
+Part_GM_Aug_Summit,燃烧瓶,使用它就能完成燃烧瓶自焚！自杀手雷，脱手即炸，并形成燃烧洼坑
+Part_GM_Aug_Surge,浪涌,她真逊。爆炸后跳跃5次，每次都会爆炸和释放3枚小炸弹。
+Part_GM_Aug_ToiletBombs,瓷管炸弹,潜行，照射，飞溅。爆炸后留下元素区域，并不断向外喷出小炸弹
+Part_GM_Aug_ToyGrenade,超级球,别嘲讽快乐趣味球。扔出后会一直弹跳直到接触敌人后爆炸 产生五颜六色的小彩球 非常漂亮
+Part_GM_Aug_TranFusion,传输,地狱降临。120%的伤害值恢复为生命值。
+Part_GM_Aug_WidowMaker,黑寡妇,致生命，致死亡。自带粘弹，起爆较慢，跃向空中，朝下分裂成三枚跟踪炸弹
+Part_GM_Aug_WizardOfNOG,诺格药水9号,那是另一回事！将诺格转化为友军，持续12秒
+Part_GM_Mat_Lightspeed,光速,外观
+Part_GM_Material_AcidBurn,皮肤,酸性灼伤
+Part_GM_Material_BirthdaySuprise,皮肤,终结者
+Part_GM_Material_ButtStallion,皮肤,钻石屁屁弹
+Part_GM_Material_CashMoneyPreorder,皮肤,奶酪切割机
+Part_GM_Material_Chupa,皮肤,舒帕的管风琴
+Part_GM_Material_CoreBurst,核心爆发,外观
+Part_GM_Material_EchoV2,皮肤,ECHO-2
+Part_GM_Material_EMP,皮肤,电磁脉冲
+Part_GM_Material_Epicenter,皮肤,震中
+Part_GM_Material_Fastball,皮肤,快球
+Part_GM_Material_FireStorm,皮肤,烈焰风暴
+part_gm_material_fishslap,皮肤,鱼拍
+Part_GM_Material_FontOfDarkness,皮肤,恶鬼召唤
+Part_GM_Material_HipHop,皮肤,缇娜跳跳虫
+Part_GM_Material_HunterSeeker,皮肤,追猎者
+Part_GM_Material_JustDeserts,皮肤,巧克力闪电
+Part_GM_Material_Kryll,皮肤,科利尔
+Part_GM_Material_Nagate,皮肤,永田
+Part_GM_Material_ObviousTrap,皮肤,低语之冰
+Part_GM_Material_PAN_MoxiesBosom,皮肤,莫西的大波
+Part_GM_Material_Piss,皮肤,一团糟
+Part_GM_Material_Quasar,皮肤,类星体
+Part_GM_Material_RedQueen,皮肤,红桃皇后
+Part_GM_Material_Seeker,皮肤,六角
+Part_GM_Material_Shroom,皮肤,病毒侵蚀
+Part_GM_Material_SkagOil,希娜医生的奇迹手雷,外观
+Part_GM_Material_Slider,小滑球,外观
+Part_GM_Material_StormFront,皮肤,风暴前线
+Part_GM_Material_Summit,皮肤,燃烧瓶
+Part_GM_Material_Surge,皮肤,浪涌
+Part_GM_Material_ToiletBombs,皮肤,瓷管炸弹
+Part_GM_Material_ToyGrenade,皮肤,超级球
+Part_GM_Material_TranFusion,皮肤,传输
+Part_GM_Material_WidowMaker,皮肤,黑寡妇
+Part_GM_Material_WizardOfNOG,皮肤,诺格药水9号
+Part_HW_ATL_Barrel_Plumage,羽毛,溅射伤害半径+163，伤害+50% 别再到处瞎炫耀了。
+Part_HW_ATL_Material_Plumage,羽毛,外观
+Part_HW_COV_Barrel_01,秘藏之子重型武器枪管 01,
+Part_HW_COV_Barrel_01_A,秘藏之子重型武器枪管附件 01 A,伤害+10%
+Part_HW_COV_Barrel_01_B,秘藏之子重型武器枪管附件 01 B,伤害+10%
+Part_HW_COV_Barrel_01_C,秘藏之子重型武器枪管附件 01 C,每击热量增加-25%
+Part_HW_COV_Barrel_02,秘藏之子重型武器枪管 02,溅射伤害半径+300
+Part_HW_COV_Barrel_02_A,秘藏之子重型武器枪管附件 02 A,溅射伤害半径+20%
+Part_HW_COV_Barrel_02_B,秘藏之子重型武器枪管附件 02 B,伤害+10%，近战伤害+80%
+Part_HW_COV_Barrel_02_C,秘藏之子重型武器枪管附件 02 C,溅射伤害半径+20%
+Part_HW_COV_Barrel_03,秘藏之子重型武器枪管 03,溅射伤害半径+130
+Part_HW_COV_Barrel_03_A,秘藏之子重型武器枪管附件 03 A,每次射击射弹数+1
+Part_HW_COV_Barrel_03_B,秘藏之子重型武器枪管附件 03 B,准心范围-15%
+Part_HW_COV_Barrel_03_C,秘藏之子重型武器枪管附件 03 C,纵向后坐力幅度-25%，射速+10%
+Part_HW_COV_Barrel_BanditoLauncher,大钢炮,溅射伤害半径+300，伤害+200%，每击热量 +33% 嗨！ 充能增加伤害及弹药伤害，打出一枚火箭，落地分裂出小火箭
+Part_HW_COV_Barrel_BanditoLauncher_Epic,小钢炮（紫）,溅射伤害半径+300，伤害+140%，每击热量 +100% 亲爱的约翰… 充能增加伤害及弹药伤害，打出一枚火箭，落地分裂出小火箭
+Part_HW_COV_Barrel_ETech,秘藏之子重型武器外星枪管外星科技,溅射伤害半径+275
+Part_HW_COV_Barrel_ETech_A,秘藏之子重型武器枪管附件外星科技 A,
+Part_HW_COV_Barrel_ETech_YellowCake,黄饼,溅射伤害半径 +275，伤害 +75%
+Part_HW_COV_Barrel_Globetrotter,环球旅行家,溅射伤害半径+275 我要毁灭全世界。  发射3个圆形锯轮，一段距离后升空产生爆炸。
+Part_HW_COV_Barrel_HotDrop,灼热飞弹,溅射伤害半径+300，准心范围-50% 嗨起来。 发射1发炮弹击中地形并形成一片持续3秒的岩浆坑，然后视距离溅射出2或4枚额外炮弹。
+Part_HW_COV_Barrel_Mechanic,技工,溅射伤害半径 +130，伤害 +100%
+Part_HW_COV_Barrel_PortaPooper,移动喷粪器5000,溅射伤害半径+400，伤害+45% 永远洗不掉。大范围辐射溅射伤害，在爆炸处留下辐射坑洼。
+Part_HW_COV_Barrel_Terror,痛苦制造者1500,溅射伤害半径+420，伤害+25% 向炖牛肉王雷德尔鞠躬。发射圆形锯片。
+part_hw_cov_barrel_yellowcake,黄饼,溅射伤害半径+275，伤害+175% 我更像是个买馅饼的。发射1发炮弹，飞行一段距离后分裂成2发，再飞行一段距离后再各分裂成2发。
+Part_HW_COV_Body,秘藏之子重型武器枪身,不！可！移！除！
+Part_HW_COV_Body_A,秘藏之子重型武器配件 A,每击热量增加-25%
+Part_HW_COV_Body_B,秘藏之子重型武器配件 B,伤害+10%
+Part_HW_COV_Body_C,秘藏之子重型武器配件 C,每击热量增加-25%
+Part_HW_COV_Body_Hose,秘藏之子重型武器枪身,
+Part_HW_COV_Body_OilCan,秘藏之子重型武器枪身,
+Part_HW_COV_Ele_Corr,秘藏之子重型武器元素,腐蚀
+Part_HW_COV_Ele_Cryo,秘藏之子重型武器元素：冰冻,冰冻
+Part_HW_COV_Ele_Fire,秘藏之子重型武器元素：燃烧,燃烧
+Part_HW_COV_Ele_Normal,秘藏之子重型武器元素：无属性,无属性
+Part_HW_COV_Ele_Normal_BanditLauncher,大钢炮,
+Part_HW_COV_Ele_Radiation,秘藏之子重型武器元素：辐射,辐射
+Part_HW_COV_Ele_Shock,秘藏之子重型武器元素：电击,电击
+Part_HW_COV_Engine_01,秘藏之子重型武器配件 01,每击热量增加-15%
+Part_HW_COV_Engine_02,秘藏之子重型武器配件 02,射速+5%
+Part_HW_COV_Engine_03,秘藏之子重型武器配件 03,伤害+5%
+Part_HW_COV_Grip_01,秘藏之子重型武器握把 01,准心范围-10%，射速+5%
+Part_HW_COV_Grip_02,秘藏之子重型武器握把 02,溅射伤害半径+20%，每击热量增加-15%
+Part_HW_COV_Grip_03,秘藏之子重型武器握把 03,伤害+5%
+Part_HW_COV_Material_01_Common,秘藏之子重型武器外观（普通）,皮肤 白装 武器皮肤
+Part_HW_COV_Material_02_Uncommon,秘藏之子重型武器外观（罕见）,皮肤 绿装 武器皮肤
+Part_HW_COV_Material_03_Rare,秘藏之子重型武器外观（稀有）,皮肤 蓝装 武器皮肤
+Part_HW_COV_Material_04_VeryRare,黄饼,皮肤 紫装 武器皮肤
+Part_HW_COV_Material_BanditLauncher,秘藏之子重型武器外观,外观
+Part_HW_COV_Material_Globetrotter,环球旅行家,外观
+Part_HW_COV_Material_HotDrop,炽热飞弹,皮肤 武器皮肤
+Part_HW_COV_Material_Mechanic,技工,外观
+Part_HW_COV_Material_PortaPooper,移动喷粪机5000,皮肤 武器皮肤
+Part_HW_COV_Material_Terror,痛苦制造机1500,皮肤 武器皮肤
+Part_HW_COV_Scope_01,秘藏之子重型武器瞄准镜 01,
+Part_HW_COV_Scope_02,秘藏之子重型武器瞄准镜 02,
+Part_HW_COV_Scope_03,秘藏之子重型武器瞄准镜 03,
+Part_HW_COV_Starter_01,秘藏之子重型武器配件 01,射速+10%
+Part_HW_COV_Starter_02,秘藏之子重型武器配件 02,每击热量增加-25%
+Part_HW_COV_Starter_03,秘藏之子重型武器配件 03,伤害+10%
+Part_HW_COV_Tail_01,秘藏之子重型武器枪托 01,准心范围-20%
+Part_HW_COV_Tail_02,秘藏之子重型武器枪托 02,纵向后坐力幅度-15%，伤害+5%
+Part_HW_COV_Tail_03,秘藏之子重型武器枪托 03,每击热量增加+75%   (射弹数翻倍)
+Part_HW_COV_Tail_04,秘藏之子重型武器枪托 04,射速+5%
+Part_HW_COV_Tail_05,秘藏之子重型武器枪托 05,溅射伤害半径+20%，每击热量增加-15%
+Part_HW_COV_Tail_06,秘藏之子重型武器枪托 06,元素伤害+10%，元素几率+10%
+Part_HW_COV_Tail_Mechanic,技工,
+Part_HW_TOR_Barrel_01,托格重型武器枪管 01,
+Part_HW_TOR_Barrel_01_A,托格重型武器枪管附件 01 A,伤害 +10%
+part_hw_tor_barrel_01_ai_useonly,,溅射范围+600 准心范围-90%
+Part_HW_TOR_Barrel_01_B,托格重型武器枪管附件 01 B,弹道速度 +30%
+Part_HW_TOR_Barrel_01_C,托格重型武器枪管附件 01 C,伤害 +10%
+Part_HW_TOR_Barrel_02,三道,溅射伤害半径 +420
+Part_HW_TOR_Barrel_02_A,托格重型武器枪管附件 02 A,弹道速度 +30%
+Part_HW_TOR_Barrel_02_B,托格重型武器枪管附件 02 B,射速 +10%
+Part_HW_TOR_Barrel_02_C,托格重型武器枪管附件 02 C,溅射伤害半径 +20%
+Part_HW_TOR_Barrel_03,托格重型武器枪管 03,溅射伤害半径 +495
+Part_HW_TOR_Barrel_03_A,托格重型武器枪管附件 03 A,弹道速度 +30%
+Part_HW_TOR_Barrel_03_B,托格重型武器枪管附件 03 B,射速 +10%
+Part_HW_TOR_Barrel_03_C,托格重型武器枪管附件 03 C,射速 +10%
+Part_HW_TOR_Barrel_BurgerCannon,格塔堡,横向纵向后坐力幅度-55% 溅射伤害半径+130 弹匣容量+6 准心范围+300% 伤害-40% 元素几率-50% 该死，该死，该死  发射一个汉堡，命中后有时会分裂成两个汉堡，射程极近
+Part_HW_TOR_Barrel_Creamer,奶油分离器,溅射伤害半径 +500 非乳制品。无属性，射出子弹会在一定时间内分裂击中爆炸，击中敌人时有吸血的效果
+Part_HW_TOR_Barrel_ETech,隆起,"溅射伤害半径 +300, 装弹时间 +25% （异形枪管）蓄力能量球"
+Part_HW_TOR_Barrel_ETech_A,托格重型武器枪管附件外星科技 A,"元素伤害 +10%, 元素几率 +15% （异形枪管）"
+Part_HW_TOR_Barrel_ETech_Plague,瘟疫传播者,溅射伤害半径 +200，准心范围 -30%，伤害+10%  （异形枪管） 很高兴你能来。一发2弹耗慢速火箭弹 飞行一段距离后生成数枚小飞弹环绕母弹 并带有一定追踪能力，爆炸产生奇点
+Part_HW_TOR_Barrel_Hive,蜂巢,"溅射伤害半径 +300, 弹匣容量 +3，伤害 -25%, 装弹时间 +45% 到处都是蜜蜂  将发射一颗蜂巢从蜂巢中会生产追踪功能的小火箭弹（12枚）"
+Part_HW_TOR_Barrel_IceAge,冰河世纪,就让我来破冰。  向斜上方发射一发炮弹，冰爆
+Part_HW_TOR_Barrel_Nukem,核子,溅射伤害半径 +500 沽名钓誉。固定无属性，抛物线炮弹，伤害高，溅射范围大，核弹爆炸特效。
+Part_HW_TOR_Barrel_Rampager,四元主宰,"溅射伤害半径 +450, 弹匣容量 +6，伤害 -20%, 准心范围 +70% 该死，差点就干掉他们了。  平行扩散四发导弹，第一发造成辐射伤害，第二发造成腐蚀伤害，第三方造成火焰伤害。每次发射消耗2发弹药。"
+Part_HW_TOR_Barrel_RYNO,R.Y.N.A.H,"溅射伤害半径 +300，伤害 -20%, 准心范围 +70%, 装弹时间 +40% 你在很久以前就这样过了（异形枪管）蓄力能量球"
+Part_HW_TOR_Barrel_Satisfaction,满意度,"溅射伤害半径 +420，伤害+45%, 准心范围 +50% 半小时，或者更短。 4弹片，射程越远扩散越大，粘弹，产生爆炸伤害。"
+Part_HW_TOR_Barrel_Swarm,鞭笞,"溅射伤害半径 +200, 准心范围 -30% 还是我? 一发4弹耗慢速火箭弹 飞行一段距离后生成数枚小飞弹环绕母弹 并带有一定追踪能力"
+Part_HW_TOR_Barrel_Tunguska,通古斯大爆炸,"弹匣容量 +2, 溅射伤害半径 +50, 准心范围 -30%，伤害 -75% 炸裂匐犬  消耗RPG子弹，可以选择切换粘性与冲击模式。冲击模式发射火箭，火箭向前飞行一段距离后，火箭会升空爆炸，造成范围伤害。"
+Part_HW_TOR_Body,托格重型武器枪身,弹道速度 +30%
+Part_HW_TOR_Body_A,托格重型武器配件 A,伤害 +10%
+Part_HW_TOR_Body_B,托格重型武器枪身 B,伤害 +10%
+Part_HW_TOR_Ele_Corr,托格重型武器元素,冰冻 冰冻
+Part_HW_TOR_Ele_Cryo,托格重型武器元素：冰冻,燃烧 燃烧
+Part_HW_TOR_Ele_Fire,托格重型武器元素：燃烧,辐射 辐射
+Part_HW_TOR_Ele_Radiation,托格重型武器元素：辐射,电击 电击
+Part_HW_TOR_Ele_Shock,托格重型武器元素：电击,
+Part_HW_TOR_Grip_01,托格重型武器握把 01,射速 +5%
+Part_HW_TOR_Grip_02,托格重型武器握把 02,伤害 +5%
+Part_HW_TOR_Grip_03,托格重型武器握把 03,伤害 +5%
+Part_HW_TOR_Mag_01,托格重型武器弹匣 01,4 弹匣
+Part_HW_TOR_Mag_02,托格重型武器弹匣 02,2 弹匣
+Part_HW_TOR_Mag_03,托格重型武器弹匣 03,2 发
+Part_HW_TOR_Material_01_Common,托格重型武器外观（普通）,皮肤 绿装 武器皮肤
+Part_HW_TOR_Material_02_Uncommon,托格重型武器外观（罕见）,皮肤 蓝装 武器皮肤
+Part_HW_TOR_Material_03_Rare,托格重型武器外观（稀有）,皮肤 紫装 武器皮肤
+Part_HW_TOR_Material_04_VeryRare,托格重型武器外观（史诗）,皮肤 武器皮肤
+Part_HW_TOR_Material_BurgerCannon,格塔堡,皮肤 武器皮肤
+Part_HW_TOR_Material_Creamer,奶油分离器,外观
+Part_HW_TOR_Material_Hive,蜂巢,皮肤 武器皮肤
+Part_HW_TOR_Material_Marcus,,皮肤 武器皮肤
+Part_HW_TOR_Material_Nukem,核子,外观
+Part_HW_TOR_Material_Plague,瘟疫传播者,外观
+Part_HW_TOR_Material_Rampager,四元主宰,皮肤 武器皮肤
+Part_HW_TOR_Material_RYNO,托格重型武器外观,皮肤 武器皮肤
+Part_HW_TOR_Material_Satisfaction,满意度,外观
+Part_HW_TOR_Material_Swarm,鞭笞,皮肤 武器皮肤
+Part_HW_TOR_Material_Tunguska,通古斯大爆炸,外观
+Part_HW_TOR_Scope_01,托格重型武器瞄准镜 01,铁圈，中间人字准心
+Part_HW_TOR_Scope_02,托格重型武器瞄准镜 02,1.5x 斜置薄片光学瞄具
+Part_HW_TOR_Scope_03,托格重型武器瞄准镜 03,1.5 倍
+Part_HW_TOR_Tail_01,托格重型武器枪托 01,弹匣容量 +1
+Part_HW_TOR_Tail_01_A,托格重型武器枪托附件 01 A,弹匣容量 +1
+Part_HW_TOR_Tail_01_B,托格重型武器枪托附件 01 B,射速 +5%
+Part_HW_TOR_Tail_02,托格重型武器枪托 02,元素伤害 +10%
+Part_HW_TOR_Tail_02_A,托格重型武器枪托附件 02 A,溅射伤害半径 +20%
+Part_HW_TOR_Tail_02_B,托格重型武器枪托附件 02 B,伤害 +5%
+Part_HW_TOR_Tail_03,托格重型武器枪托 03,每次射击射弹+1 准心范围+25%
+Part_HW_TOR_Tail_03_A,托格重型武器枪托附件 03 A,伤害 +5%
+Part_HW_TOR_Tail_03_B,托格重型武器枪托附件 03 B,伤害 +5%
+Part_HW_VLA_Barrel_01,弗拉多夫重型武器枪管 01,溅射伤害半径 +143
+Part_HW_VLA_Barrel_01_A,弗拉多夫重型武器枪管附件 01 A,弹道速度 +30%
+Part_HW_VLA_Barrel_01_B,弗拉多夫重型武器枪管附件 01 B,伤害 +10%
+Part_HW_VLA_Barrel_01_C,弗拉多夫重型武器枪管附件 01 C,伤害 +10%
+Part_HW_VLA_Barrel_02,弗拉多夫重型武器枪管 02,
+Part_HW_VLA_Barrel_02_A,弗拉多夫重型武器枪管附件 02 A,射速 +10%
+Part_HW_VLA_Barrel_02_B,弗拉多夫重型武器枪管附件 02 B,装弹时间 -10%
+Part_HW_VLA_Barrel_02_C,弗拉多夫重型武器枪管附件 02 C,射速 +10%
+Part_HW_VLA_Barrel_03,弗拉多夫重型武器枪管 03,溅射伤害半径 +195
+Part_HW_VLA_Barrel_03_A,弗拉多夫重型武器枪管附件 03 A,溅射伤害半径 +20%
+Part_HW_VLA_Barrel_03_B,弗拉多夫重型武器枪管附件 03 B,溅射伤害半径 +20%
+Part_HW_VLA_Barrel_03_C,弗拉多夫重型武器枪管附件 03 C,准心范围 -15%
+Part_HW_VLA_Barrel_CloudBurst,杰里科,"弹匣容量 +8, 溅射伤害半径 +300, 元素几率 +30%   伤害 -50% 最好的武器只需要发射一次。 曲线向上弹道，升空后爆炸分裂"
+Part_HW_VLA_Barrel_ETech,污水坑,
+Part_HW_VLA_Barrel_ETech_A,弗拉多夫重型武器枪管附件外星科技 A,"元素几率 +15%, 弹匣容量 +10%"
+Part_HW_VLA_Barrel_ETech_BackBurner,备胎,弹匣容量 +6， 伤害 +100%   （异形枪管） 最后肯定会找到的。 弹耗3发，发出一个能量球，击中分裂成多个小球
+Part_HW_VLA_Barrel_ETech_Kickcharger,踢击充能器,装填时间 -25%，伤害 +300%
+Part_HW_VLA_Barrel_IonCannon,离子炮,"溅射伤害半径+195, 伤害+400% 装弹时间+40% 搞笑一刻：去死 弹耗6发，装填5秒，超高伤害，需要短时充能发射。"
+Part_HW_VLA_Barrel_Mongol,蒙古,"溅射伤害半径+175, 弹匣容量+8 伤害 -40%, 纵向后坐力幅度 +45% 人类是群居动物。 炮弹在飞行过程中不断分裂，距离越远弹片越多"
+Part_HW_VLA_Body,弗拉多夫重型武器枪身,不！可！移！除！
+Part_HW_VLA_Body_A,弗拉多夫重型武器配件 A,溅射伤害半径 +20%
+Part_HW_VLA_Body_B,弗拉多夫重型武器配件 B,伤害 +10%
+Part_HW_VLA_Body_C,弗拉多夫重型武器配件 C,射速 +10%
+Part_HW_VLA_Elemental_Corr,弗拉多夫重型武器元素,腐蚀
+Part_HW_VLA_Elemental_Cryo,弗拉多夫重型武器元素：冰冻,冰冻
+Part_HW_VLA_Elemental_Fire,弗拉多夫重型武器元素：燃烧,燃烧
+Part_HW_VLA_Elemental_Radiation,弗拉多夫重型武器元素：辐射,辐射
+Part_HW_VLA_Elemental_Shock,弗拉多夫重型武器元素：电击,电击
+Part_HW_VLA_Grip_01,弗拉多夫重型武器握把 01,装弹时间 -5%  双发部件 双发部件
+Part_HW_VLA_Grip_02,弗拉多夫重型武器握把 02,"弹道速度 +15%, 射速 +5%"
+Part_HW_VLA_Grip_03,弗拉多夫重型武器握把 03,"准心范围 -10%, 伤害 +5%"
+Part_HW_VLA_Grip_Redeye,红眼火箭发射器,
+Part_HW_VLA_Mag_01,弗拉多夫重型武器弹匣 01,"6 弹匣, 伤害 +10%"
+Part_HW_VLA_Mag_02,弗拉多夫重型武器弹匣 02,10 弹匣
+Part_HW_VLA_Mag_03,弗拉多夫重型武器弹匣 03,16 弹匣
+Part_HW_VLA_Material_01_Common,弗拉多夫重型武器外观（普通）,皮肤 白装 武器皮肤
+Part_HW_VLA_Material_02_Uncommon,弗拉多夫重型武器外观（罕见）,皮肤 绿装 武器皮肤
+Part_HW_VLA_Material_03_Rare,弗拉多夫重型武器外观（稀有）,皮肤 蓝装 武器皮肤
+Part_HW_VLA_Material_04_VeryRare,弗拉多夫重型武器外观（史诗）,皮肤 紫装 武器皮肤
+Part_HW_VLA_Material_BackBurner,备胎,外观
+Part_HW_VLA_Material_CloudBurst,杰里科,皮肤 武器皮肤
+Part_HW_VLA_Material_IonCannon,离子炮,外观
+Part_HW_VLA_Material_Kickcharger,踢击充能器,外观
+Part_HW_VLA_Material_Mongol,蒙古,皮肤 武器皮肤
+Part_HW_VLA_Material_Redeye,红眼火箭发射器,外观
+Part_HW_VLA_Scope_01,弗拉多夫重型武器瞄准镜 01,
+Part_HW_VLA_Scope_02,弗拉多夫重型武器瞄准镜 02,
+Part_HW_VLA_Scope_03,弗拉多夫重型武器瞄准镜 03,
+Part_HW_VLA_Shoulder_01,弗拉多夫重型武器肩托 01,"弹匣容量 +2, 弹道速度 +150%"
+Part_HW_VLA_Shoulder_02,弗拉多夫重型武器肩托 02,"装弹时间 -5%, 射速 +5%"
+Part_HW_VLA_Shoulder_03,弗拉多夫重型武器肩托 03,"溅射伤害半径 +20%, 准心范围 -20%"
+Part_HW_VLA_Tail_01,弗拉多夫重型武器枪托 01,"弹匣容量 +2, 射速 +5%"
+Part_HW_VLA_Tail_02,弗拉多夫重型武器枪托 02,"弹道速度 +15%, 装弹时间 -5%"
+Part_HW_VLA_Tail_03,弗拉多夫重型武器枪托 03,"准心范围 -20%, 伤害 +5%"
+Part_HW_VLA_Tail_04,弗拉多夫重型武器枪托 04,"溅射伤害半径 +20%, 纵向后坐力幅度 -30%"
+Part_HW_VLA_Underbarrel_01,弗拉多夫重型武器下挂 01,2发火箭齐射
+Part_HW_VLA_Underbarrel_02,弗拉多夫重型武器下挂 02,发射一个大火箭
+Part_HW_VLA_Underbarrel_03,弗拉多夫重型武器下挂 03,武器下挂4发迫击炮
+Part_HW_VLA_Underbarrel_CloudBurst,弗拉多夫重型武器下挂,下挂迫击炮
+Part_HW_VLA_Underbarrel_Redeye,红眼火箭发射器,
+Part_MAL_SR_Barrel_01,多变元素,
+Part_MAL_SR_Barrel_01_A,马里旺狙击步枪枪管附件 01 A,射速 +10%
+Part_MAL_SR_Barrel_01_B,马里旺狙击步枪枪管附件 01 B,射速 +10%
+Part_MAL_SR_Barrel_01_C,马里旺狙击步枪枪管附件 01 C,"充能时间 -20%, 近战伤害 +80% 近战部件"
+Part_MAL_SR_Barrel_02,粒子步枪,
+Part_MAL_SR_Barrel_02_A,马里旺狙击步枪枪管附件 02 A,伤害 +10%
+Part_MAL_SR_Barrel_02_B,马里旺狙击步枪枪管附件 02 B,伤害 +10%
+Part_MAL_SR_Barrel_02_C,马里旺狙击步枪枪管附件 02 C,充能时间 -20%
+Part_MAL_SR_Barrel_03,马里旺狙击步枪枪管 03,溅射伤害半径 +80
+Part_MAL_SR_Barrel_03_A,马里旺狙击步枪枪管附件 03 A,元素伤害 +10%
+Part_MAL_SR_Barrel_03_B,马里旺狙击步枪枪管附件 03 B,元素几率 +15%
+Part_MAL_SR_Barrel_03_C,马里旺狙击步枪枪管附件 03 C,元素伤害 +10%
+Part_MAL_SR_Barrel_ASMD,人造电磁毁灭者,"准心范围 -75%, 溅射伤害半径 +80，伤害 -30% 你在计划后续动作？  有能量光束和能量球两种射击模式。能量球移动慢并且可以被子弹引爆。固定电属性"
+Part_MAL_SR_Barrel_BinaryOperator,二次元运算大师,伤害+0%，弹道速度-50% 啥叫试试？要么干，要么不干。  每次使用前必须进行武器充能。
+Part_MAL_SR_Barrel_ETech,反物质步枪,弹匣容量 +8 异形枪管
+Part_MAL_SR_Barrel_ETech_A,马里旺狙击步枪枪管附件外星科技 A,"射速 +10%, 弹匣容量 +10% 异形枪管配件"
+Part_MAL_SR_Barrel_FireStorm,烈焰风暴,溅射伤害半径 +300 伤害+125% 快去找避难所  蓄力后三连击 每发子弹射中后(非命中也可以)生成三个火球 2秒后火球掉落造成范围伤害 等于一次射击9个火球  固定火属性
+Part_MAL_SR_Barrel_ImaginaryNumber,复杂根须,你的脑袋就像一台富有创造力的计算机。 蓄能，打出三段伤害，子弹伤害，弹片不规则运动时产生伤害，爆炸伤害。
+Part_MAL_SR_Barrel_Krakatoa,喀拉喀托,元素几率 -100% 伤害+325% 激怒他，他就会暴走。  击杀敌人后，原地生成一座小型火山，发射火焰炮弹
+Part_MAL_SR_Barrel_Soleki,索勒基协议,元素几率 +25%，伤害 -25% 把小片川的小玩意切掉。  两种协议，X横向反弹，Y纵向反弹，都是5个弹片。固定电击属性
+Part_MAL_SR_Barrel_Storm,风暴,"溅射伤害半径 +300, 伤害+125% 啧，啧，看起来要下雨了  超长蓄力 射出后在目标点生成4枚电球 电球会不断电击附近的敌人"
+Part_MAL_SR_Body,马里旺狙击步枪枪身,不！可！移！除！
+Part_MAL_SR_Body_A,马里旺狙击步枪配件 A,伤害 +10%
+Part_MAL_SR_Body_B,马里旺狙击步枪配件 B,装弹时间 -10%
+Part_MAL_SR_Body_C,马里旺狙击步枪配件 C,元素伤害 +10%
+Part_MAL_SR_Ele_Primary_Corr,复杂根须,腐蚀
+Part_MAL_SR_Ele_Primary_Cryo,复杂根须,冰冻
+Part_MAL_SR_Ele_Primary_Fire,马里旺狙击步枪元素：燃烧,燃烧
+Part_MAL_SR_Ele_Primary_Radiation,复杂根须,辐射
+Part_MAL_SR_Ele_Primary_Shock,马里旺狙击步枪元素：电击,电击
+Part_MAL_SR_Ele_Secondary_Corr,马里旺狙击步枪配件,腐蚀
+Part_MAL_SR_Ele_Secondary_Cryo,马里旺狙击步枪配件,冰冻
+Part_MAL_SR_Ele_Secondary_Fire,马里旺狙击步枪配件,燃烧
+Part_MAL_SR_Ele_Secondary_Radiation,马里旺狙击步枪配件,辐射
+Part_MAL_SR_Ele_Secondary_Shock,马里旺狙击步枪配件,电击
+Part_MAL_SR_Foregrip_01,马里旺狙击步枪前握把 01,充能时间 -10%
+Part_MAL_SR_Foregrip_02,马里旺狙击步枪前握把 02,武器晃动 -30%
+Part_MAL_SR_Foregrip_03,马里旺狙击步枪前握把 03,元素几率 +10%
+Part_MAL_SR_Foregrip_04,马里旺狙击步枪前握把 04,"弹匣容量 +2 准心范围 +10%, 伤害 -5%"
+Part_MAL_SR_Foregrip_05,马里旺狙击步枪前握把 05,装弹时间 -5%
+Part_MAL_SR_Foregrip_06,马里旺狙击步枪前握把 06,横向后坐力幅度 -15%
+Part_MAL_SR_Grip_01,马里旺狙击步枪握把 01,"武器晃动 -30%, 伤害 +5%"
+Part_MAL_SR_Grip_02,马里旺狙击步枪握把 02,"充能时间 -10%, 准心范围 -20%"
+Part_MAL_SR_Grip_02_A,准心范围,准心范围 Blom -20%
+Part_MAL_SR_Grip_03,马里旺狙击步枪握把 03,"武器晃动 -30%, 横向后坐力幅度 -30%"
+Part_MAL_SR_Grip_03_A,马里旺狙击步枪握把附件 03 A,装弹时间 -5%
+Part_MAL_SR_Grip_04,马里旺狙击步枪握把 04,"元素伤害 +10%, 横向后坐力幅度 -30%"
+Part_MAL_SR_Grip_05,马里旺狙击步枪握把 05,"武器晃动 -30%, 准心范围 -20%"
+Part_MAL_SR_Grip_05_A,马里旺狙击步枪握把附件 05 A,元素几率 +10%
+Part_MAL_SR_Grip_06,马里旺狙击步枪握把 06,"元素几率 +10%, 横向后坐力幅度 -30%"
+Part_MAL_SR_Grip_07,马里旺狙击步枪握把 07,"武器晃动 -30%, 装弹时间 -5%"
+Part_MAL_SR_Mag_01,马里旺狙击步枪弹匣 01,6 弹匣，伤害 +10%
+Part_MAL_SR_Mag_02,马里旺狙击步枪弹匣 02,10 弹匣
+Part_MAL_SR_Mag_03,马里旺狙击步枪弹匣 03,14 弹匣，伤害 -10%
+Part_MAL_SR_Material_01_Common,马里旺狙击步枪外观（普通）,皮肤 白装 武器皮肤
+Part_MAL_SR_Material_02_UnCommon,马里旺狙击步枪外观（罕见）,皮肤 绿装 武器皮肤
+Part_MAL_SR_Material_03_Rare,马里旺狙击步枪外观（稀有）,皮肤 蓝装 武器皮肤
+Part_MAL_SR_Material_04_VeryRare,马里旺狙击步枪外观（史诗）,皮肤 紫装 武器皮肤
+Part_MAL_SR_Material_ASMD,人造电磁毁灭者,皮肤 武器皮肤
+Part_MAL_SR_Material_BinaryOperator,二元运算大师,外观
+Part_MAL_SR_Material_ImaginaryNumber,复杂根须,外观
+Part_MAL_SR_Material_Krakatoa,喀拉喀托,皮肤 武器皮肤
+Part_MAL_SR_Material_LGD_FireStorm,风暴,皮肤 武器皮肤
+Part_MAL_SR_Material_LGD_Storm,风暴,皮肤 武器皮肤
+Part_MAL_SR_Material_Soleki,索勒基协议,皮肤 武器皮肤
+Part_MAL_SR_Scope_01,马里旺狙击步枪瞄准镜 01,4.3倍镜
+Part_MAL_SR_Scope_01_A,马里旺狙击步枪瞄准镜附件 01 A,武器晃动-30%
+Part_MAL_SR_Scope_01_B,马里旺狙击步枪瞄准镜附件 01 B,无属性
+Part_MAL_SR_Scope_02,马里旺狙击步枪瞄准镜 02,5.7倍镜
+Part_MAL_SR_Scope_02_A,马里旺狙击步枪瞄准镜附件 02 A,无属性
+Part_MAL_SR_Scope_02_B,马里旺狙击步枪瞄准镜附件 02 B,元素几率+10
+Part_MAL_SR_Scope_03,马里旺狙击步枪瞄准镜 03,5.4倍镜
+Part_MAL_SR_Scope_03_A,马里旺狙击步枪瞄准镜附件 03 A,充能持续时间-10%
+Part_MAL_SR_Scope_03_B,马里旺狙击步枪瞄准镜附件 03 B,充能持续时间-10%
+Part_MAL_SR_Scope_Soleki,马里旺狙击步枪瞄准镜,2倍镜
+Part_PS_ATL_Barrel_01,阿特拉斯手枪枪管 01,
+Part_PS_ATL_Barrel_01_A,阿特拉斯手枪枪管附件 01 A,射速+10%
+Part_PS_ATL_Barrel_01_B,阿特拉斯手枪枪管附件 01 B,射速+10%
+Part_PS_ATL_Barrel_01_C,阿特拉斯手枪枪管附件 01 C,准心范围-15%
+Part_PS_ATL_Barrel_02,阿特拉斯手枪枪管 02,
+Part_PS_ATL_Barrel_02_A,阿特拉斯手枪枪管附件 02 A,子弹速度+30%
+Part_PS_ATL_Barrel_02_B,阿特拉斯手枪枪管附件 02 B,伤害+10%
+Part_PS_ATL_Barrel_02_C,阿特拉斯手枪枪管附件 02 C,伤害+10%
+Part_PS_ATL_Barrel_03,阿特拉斯手枪枪管 03,
+Part_PS_ATL_Barrel_03_A,阿特拉斯手枪枪管附件 03 A,准心范围-15%
+Part_PS_ATL_Barrel_03_B,阿特拉斯手枪枪管附件 03 B,准心范围-15%
+Part_PS_ATL_Barrel_03_C,阿特拉斯手枪枪管附件 03 C,装弹时间-10%
+part_ps_atl_barrel_doubletab,多次点击,弹匣容量+10，伤害+100%，装弹时间+50% 双倍乐趣。用追踪手雷标记一个区域。射弹会在15秒内追踪至多5名被标记的敌人。装弹时间会向被标记的敌人发射冰冻火箭。
+Part_PS_ATL_Barrel_DoubleTap,多次点击,弹匣容量 +10，伤害 +450%，装填时间 +50%
+Part_PS_ATL_Barrel_Drill,连接,弹匣容量+40 装弹时间+50% 伤害-5.0% 力量就是披萨。弹片会在空中爆炸分裂成小飞弹自动追踪附近目标。
+Part_PS_ATL_Barrel_Replay,阿特拉斯回放,
+Part_PS_ATL_Barrel_SpiritOfMaya,抗性,她之前就在这里，我发誓。她的头发和天空一样蓝。为盟友恢复生命值，或在其进入殊死一搏时将其复活。冷却时间为30秒。
+Part_PS_ATL_Barrel_Warmonger,泛和平主义者,溅射伤害范围+130 伤害-30% 准心范围+300% 看看周围吧，酋长。你有保护自己的权利。子弹会分裂且自带追踪
+Part_PS_ATL_Body,阿特拉斯手枪枪身,不！可！移！除！
+Part_PS_ATL_Body_A,阿特拉斯手枪配件 A,射速+10%
+Part_PS_ATL_Body_B,阿特拉斯手枪配件 B,准心范围-15%
+Part_PS_ATL_Body_C,阿特拉斯手枪配件 C,装弹时间-10%
+Part_PS_ATL_Grip_01,阿特拉斯手枪握把 01,装弹时间-5%，准心范围-20%
+Part_PS_ATL_Grip_02,阿特拉斯手枪握把 02,伤害+5%
+Part_PS_ATL_Grip_03,阿特拉斯手枪握把 03,武器晃动-30%，射速+5%
+Part_PS_ATL_Launcher_01,标记榴弹,标记榴弹 GrenadeMarker
+Part_PS_ATL_Launcher_02,标记飞盘,标记飞盘 StickPuck
+Part_PS_ATL_Launcher_03,标记飞镖,标记飞镖 StickDarts
+Part_PS_ATL_Launcher_Replay,阿特拉斯回放,
+Part_PS_ATL_Mag_01,阿特拉斯手枪弹匣 01,14弹匣，伤害+10%
+Part_PS_ATL_Mag_02,阿特拉斯手枪弹匣 02,18弹匣
+Part_PS_ATL_Mag_03,阿特拉斯手枪弹匣 03,26弹匣，伤害-10%
+Part_PS_ATL_Material_01_Common,阿特拉斯手枪外观（普通）,皮肤 白装 武器皮肤
+Part_PS_ATL_Material_02_UnCommon,阿特拉斯手枪外观（罕见）,皮肤 绿装 武器皮肤
+Part_PS_ATL_Material_03_Rare,阿特拉斯手枪外观（稀有）,皮肤 蓝装 武器皮肤
+Part_PS_ATL_Material_04_VeryRare,阿特拉斯手枪外观（史诗）,皮肤 紫装 武器皮肤
+Part_PS_ATL_Material_DoubleTap,多次点击,皮肤 多次点击武器皮肤
+Part_PS_ATL_Material_Drill,连接,皮肤 连接武器皮肤
+Part_PS_ATL_Material_Replay,阿特拉斯回放,外观
+Part_PS_ATL_Material_SpiritOfMaya,抗性,外观
+Part_PS_ATL_Material_Warmonger,泛和平主义者,皮肤 泛和平主义者武器皮肤
+Part_PS_ATL_Radar_01,阿特拉斯手枪配件 01,武器晃动-30%，纵向后坐力幅度-30%，准心范围-10%
+Part_PS_ATL_Radar_02,阿特拉斯手枪配件 02,射速+5%，弹匣容量+10%
+Part_PS_ATL_Radar_03,阿特拉斯手枪配件 03,装弹时间-5%，伤害+5%
+Part_PS_COV_Accessory_01,秘藏之子手枪附件 01,暴击伤害+10%
+Part_PS_COV_Accessory_02,秘藏之子手枪附件 02,射速+5%
+Part_PS_COV_Accessory_03,秘藏之子手枪附件 03,每次射击射弹数+1，准心范围扩散-16%，准心范围+10%，伤害-20%
+Part_PS_COV_Accessory_04,秘藏之子手枪附件 04,"伤害+5%, 近战伤害 +80%"
+Part_PS_COV_Accessory_05,秘藏之子手枪附件 05,
+Part_PS_COV_Barrel_01,秘藏之子手枪枪管 01,
+Part_PS_COV_Barrel_01_A,秘藏之子手枪枪管附件 01 A,准心范围扩散-30%，近战伤害+40%
+Part_PS_COV_Barrel_01_B,秘藏之子手枪枪管附件 01 B,伤害+10%
+Part_PS_COV_Barrel_01_C,秘藏之子手枪枪管附件 01 C,射速+10%
+Part_PS_COV_Barrel_02,秘藏之子手枪枪管 02,
+Part_PS_COV_Barrel_02_A,秘藏之子手枪枪管附件 02 A,伤害+10%
+Part_PS_COV_Barrel_02_B,秘藏之子手枪枪管附件 02 B,每击增加热量-25%伤害-5%，准心范围+10%
+Part_PS_COV_Barrel_02_C,秘藏之子手枪枪管附件 02 C,伤害+10%
+Part_PS_COV_Barrel_03,秘藏之子手枪枪管 03,
+Part_PS_COV_Barrel_03_A,秘藏之子手枪枪管附件 03 A,射速+10%
+Part_PS_COV_Barrel_03_B,秘藏之子手枪枪管附件 03 B,射速+10%
+Part_PS_COV_Barrel_03_C,秘藏之子手枪枪管附件 03 C,每击增加热量-25%，充能持续时间-20%
+Part_PS_COV_Barrel_Chad,极端悬停查德,伤害-30%，准心范围扩散+100%，Acc+50% 所以查德那个也不是真的？ 全属性，无限子弹。
+Part_PS_COV_Barrel_Contagion,瘟疫,装弹+50%，准心范围+20%，伤害-10% 踏上征程，去征服它 过热会给自身造成辐射伤害。
+Part_PS_COV_Barrel_ETech,秘藏之子手枪外星枪管外星科技,每击增加热量+100%，弹道速度-50%
+Part_PS_COV_Barrel_ETech_A,秘藏之子手枪枪管附件外星科技 A,元素伤害+10%，每击增加热量-25%，近战伤害+60%
+Part_PS_COV_Barrel_Gargoyle,石像鬼,伤害+150% 弹道速度-50% 每击热量+100%  异形枪管 夜晚的守护者。 粘弹延时爆炸，随机打出一滩腐蚀液体，造成150%伤害。
+Part_PS_COV_Barrel_Hydrafrost,冰霜九头蛇,准心范围+100%  异形枪管 告诉你的脑袋要冷静 造成击杀后每秒射击造成200%电击或火焰伤害，持续6秒
+Part_PS_COV_Barrel_Legion,群,准心范围+300%伤害-12%，装弹时间+10%， 我名叫群，因为我们多的缘故。 一次发射多发子弹，高射速
+Part_PS_COV_Barrel_Mouthpiece,甜言蜜语,准心范围扩散-50%，伤害+40% 准心范围+20%，每击增加热量+100% 甜言蜜语，销魂蚀骨 射出波浪状弹道的子弹，开枪有特殊音效
+Part_PS_COV_Barrel_PsychoStabber,狂人刺客,伤害+25% 发发发发，发发发发发...  射出刀子状的子弹 +120%近战伤害
+Part_PS_COV_Barrel_Skeksis,司凯希斯,伤害+15% 回去，讨厌鬼！每次射击消耗7发弹药，中途会发射3个电浆球
+Part_PS_COV_Barrel_Tizzy,无影恐慌,横向、纵向后坐力-90%，射速+50%，准星范围-50%，伤害+100%，每击热量+250% 我感受到了痛楚…开始大闹一场吧！
+Part_PS_COV_Body,秘藏之子手枪枪身,
+Part_PS_COV_Body_A,秘藏之子手枪配件 A,不！可！移！除！伤害+10%
+Part_PS_COV_Body_B,秘藏之子手枪配件 B,射速+10%
+Part_PS_COV_Body_C,秘藏之子手枪配件 C,每击增加热量-25% 伤害-5% 准心范围+10%
+Part_PS_COV_Body_ForgeAndWater,秘藏之子手枪枪身,
+Part_PS_COV_Ele_Corr,秘藏之子手枪元素,将伤害转化为腐蚀伤害
+Part_PS_COV_Ele_Cryo,秘藏之子手枪元素：冰冻,将伤害转化为冰冻伤害
+Part_PS_COV_Ele_Fire,秘藏之子手枪元素：燃烧,将伤害转化为燃烧伤害
+Part_PS_COV_Ele_Radiation,秘藏之子手枪元素：辐射,将伤害转化为辐射伤害
+Part_PS_COV_Ele_Shock,秘藏之子手枪元素：电击,将伤害转化为电击伤害
+Part_PS_COV_Grip_01,秘藏之子手枪握把 01,横向后坐力幅度-30%，射速+5%
+Part_PS_COV_Grip_02,秘藏之子手枪握把 02,准心范围扩散-20%，暴击伤害+10%
+Part_PS_COV_Grip_03,秘藏之子手枪握把 03,准心范围-12%，每击增加热量-15%，伤害-5%
+Part_PS_COV_Material_01_Common,秘藏之子手枪外观（普通）,皮肤 白装 武器皮肤
+Part_PS_COV_Material_02_Uncommon,秘藏之子手枪外观（罕见）,皮肤 绿装 武器皮肤
+Part_PS_COV_Material_03_Rare,秘藏之子手枪外观（稀有）,皮肤 蓝装 武器皮肤
+Part_PS_COV_Material_04_VeryRare,秘藏之子手枪外观（史诗）,皮肤 紫装 武器皮肤
+Part_PS_COV_Material_Chad,极端悬停查德,皮肤
+Part_PS_COV_Material_Contagion,瘟疫,皮肤
+Part_PS_COV_Material_Gargoyle,石像鬼,外观
+Part_PS_COV_Material_Hydrafrost,冰霜九头蛇,皮肤
+Part_PS_COV_Material_Legion,群,皮肤
+Part_PS_COV_Material_Mouthpiece,甜言蜜语,皮肤
+Part_PS_COV_Material_PsychoStabber,狂人刺客,皮肤
+Part_PS_COV_Material_Skeksis,司凯希斯,皮肤
+Part_PS_COV_Material_Tizzy,无影恐慌,外观
+Part_PS_COV_Scope_01,秘藏之子手枪瞄准镜 01,Ironsights
+Part_PS_COV_Scope_02,秘藏之子手枪瞄准镜 02,8倍倍镜
+Part_PS_COV_Scope_03,秘藏之子手枪瞄准镜 03,5倍倍镜
+Part_PS_COV_Scope_04,秘藏之子手枪瞄准镜 04,3倍倍镜
+Part_PS_COV_Starter_01,拉线式,拉线式   每击热量-25%，伤害-5%，准心范围+10% 不可移除，移除不显示武器及换弹动作
+Part_PS_COV_Starter_02,按钮式,按钮式   射速+10% 不可移除，移除不显示武器及换弹动作
+Part_PS_COV_Starter_03,秘藏之子手枪配件 03,钥匙锁式 伤害+10% 不可移除，移除不显示武器及换弹动作
+Part_PS_COV_Stock_01,秘藏之子手枪枪托 01,武器晃动-30%
+Part_PS_COV_Stock_02,秘藏之子手枪枪托 02,纵向后坐力幅度-15%，每次射击射弹数+1， 准心范围+10%，伤害-20%，准心范围扩散+20%
+Part_PS_COV_Stock_02_Tizzy,咆哮无影恐慌,无影恐慌专属枪托，每击射弹数+1，纵向后坐力-15%，精准度扩散+20%，准心范围+10%
+Part_PS_JAK_Barrel_01,雅各布斯手枪枪管 01,
+Part_PS_JAK_Barrel_01_A,雅各布斯手枪枪管附件 01 A,伤害 +10%
+Part_PS_JAK_Barrel_01_B,雅各布斯手枪枪管附件 01 B,暴击伤害 +10%
+Part_PS_JAK_Barrel_01_C,雅各布斯手枪枪管附件 01 C,"纵向后坐力幅度 -25%, 近战伤害 +60%"
+Part_PS_JAK_Barrel_01_D,雅各布斯手枪枪管附件 01,伤害 +10%
+Part_PS_JAK_Barrel_02,雅各布斯手枪枪管 02,
+Part_PS_JAK_Barrel_02_A,雅各布斯手枪枪管附件 02 A,准心范围 -15%
+Part_PS_JAK_Barrel_02_B,雅各布斯手枪枪管附件 02 B,伤害 +10%
+Part_PS_JAK_Barrel_02_C,雅各布斯手枪枪管附件 02 C,"装弹时间 -10%, 近战伤害 +40%"
+Part_PS_JAK_Barrel_02_LittleYeeti,小雪怪,每次射击的射弹数+1 伤害+50% 装弹时间+25% 别让我逮到，不然嘿嘿！
+Part_PS_JAK_Barrel_03,警长,
+Part_PS_JAK_Barrel_03_A,雅各布斯手枪枪管附件 03 A,准心范围 -15%
+Part_PS_JAK_Barrel_03_B,雅各布斯手枪枪管附件 03 B,武器晃动 -20%
+Part_PS_JAK_Barrel_03_C,雅各布斯手枪枪管附件 03 C,准心范围 -15%
+Part_PS_JAK_Barrel_03_D,雅各布斯手枪枪管附件 03,装弹时间 -10%
+Part_PS_JAK_Barrel_AmazingGrace,奇异恩典,横向后坐力幅度 -60%，纵向后坐力幅度 -25%，伤害 +30% 勿忘你终有一死。每次暴击会向弹夹内返还一枚子弹。
+part_ps_jak_barrel_aureliapistol,警长,使敌人迟缓 自带冰属性
+Part_PS_JAK_Barrel_BiteSize,一口大小,溅射伤害半径 +100，伤害 +20% 可这也太充实了！着弹点产生紫色光环爆炸，子弹延时爆炸，暴击会为附近敌人附着粘弹
+Part_PS_JAK_Barrel_Buttplug,肛门塞,近战伤害 +50%，伤害 -90%，准星范围 -100% 把这些枪给他们整上，然后他们屁股上就会塞着这些玩意儿。
+Part_PS_JAK_Barrel_Doc,洪水,弹匣容量 +3，准星范围 +200%，伤害 -10% 带上我们  全自动射击
+Part_PS_JAK_Barrel_GodMother,双王的召唤,准星范围 -50% 元素几率 +100% 伤害 -35% 纵向后坐力幅度 +50% 装弹时间+20% 生命是我们自己的，想要怎么度过自己决定  暴击附带吸血效果并分裂出3发跳弹向上飞出 折返击中仅限同一个目标
+Part_PS_JAK_Barrel_JabberWeaponBase,,伤害 -40%
+Part_PS_JAK_Barrel_LoveDrill,爱情钻机 紫,暴击伤害+250% 准心范围扩散-50% 伤害-25% 无论贫穷与富有，不论祸福，贵贱，疾病还是健康... 高暴击伤害
+Part_PS_JAK_Barrel_LoveDrill_Legendary,爱情钻机,暴击伤害+250% 准心范围扩散-50% 伤害-50% 我们至死方离 有20%几率在电击时造成双倍伤害 高暴击
+Part_PS_JAK_Barrel_Lucky7,幸运7,弹匣容量+5 装弹时间+25% 伤害-30% 命运女神啊。换弹会随机生成效果（爆头、7形状子弹、单属性伤害、爆炸弹头、全自动）
+Part_PS_JAK_Barrel_Maggie,玛吉,弹匣容量 +4，准星范围 +250%，伤害 -65% 老蒙的老婆可不是吃素的  较高的弹容量和较低的白字（相较于多弹片的捣碎器而言），弹片为6块
+Part_PS_JAK_Barrel_Malevolent,死亡室,（超短枪管配件，属于枪口） 朋友，最好别耍花样  换弹有50%几率提升武器伤害，换弹幸运7特效
+Part_PS_JAK_Barrel_MelsCompanion,同伴,弹匣容量 +10，准星范围 +35%，伤害 -25%，元素几率 -100% 你无法夺走我的天空  每次暴击引燃敌人。
+Part_PS_JAK_Barrel_Peashooter,豌豆射手 紫,装弹时间 -50% 如果你觉得没有风险，那么你该吃药了。固定2连发，命中爆炸，每发子弹暴击产生3发分裂弹片，落地爆炸。
+Part_PS_JAK_Barrel_QuickDraw,快枪手   紫,纵向后坐力幅度 -80%，伤害 +25%  装弹时间 +50% 哦，真是机智啊！ 切换武器时能在够短时间内获得爆发装弹和强化伤害，暴击生成1颗跳弹。
+Part_PS_JAK_Barrel_RoboMasher,熔铁者,（超短枪管配件，属于枪口） 减用，重用，循环利用，没有作用。  必带腐蚀属性
+Part_PS_JAK_Barrel_Rose,绽放,横向后坐力幅度 -33.3%，纵向后坐力幅度 -33.3%，伤害 +50% 不管刺换成什么名字，该痛还是得痛。 按住扳机蓄力连射弹，蓄力越长连射越多，暴击产生3发跳弹。
+Part_PS_JAK_Barrel_SeventhGhost,雅各布斯手枪枪管,准心范围-50%，元素几率+100%，伤害-35%，纵向后坐力+50%，装弹时间+20% 异形枪管
+Part_PS_JAK_Barrel_SeventhSense,第七感,伤害 +200%
+Part_PS_JAK_Barrel_SpyRevolver,雅各布斯手枪枪管,纵向后坐力幅度 -50%，弹匣容量 +8，伤害 -30% /
+part_ps_jak_barrel_ss_l,,准心范围-50%，元素几率+100%，伤害-35%，纵向后坐力+50%，装弹时间+20% 纯绿色异形枪管
+Part_PS_JAK_Barrel_TheDuc,毁灭公爵,溅射伤害半径 +100，伤害 +20% 快说给我听  发射粘弹，射击造成低额伤害，粘弹爆炸造成高额伤害
+Part_PS_JAK_Barrel_TheSeventhSense,第七感,伤害+50% 有些东西是如此只近 却又 如此遥远 暴击产生的射弹不会主动攻击 装弹是所有射弹击中原先的目标
+part_ps_jak_barrel_theseventhsense_missionweapon,第七感任务枪,伤害+50% 异形枪管，无红字无特效
+Part_PS_JAK_Barrel_Trickshot,花式射击,精准度扩散-90%，准星范围-75%，纵向后坐力-75%，伤害+200%，装弹时间+100% 六六大顺哟。命中目标后可以迅速排出剩余圆柱的自动武器。
+Part_PS_JAK_Barrel_Unforgiven,不可饶恕,暴击伤害 +300%，伤害 -40%，准心范围扩散 +200% 这可了不得...  低射速，高暴击伤害
+Part_PS_JAK_Barrel_WagonWheel,货车轮,纵向后坐力幅度 -50%，准心范围扩散 +200% 把他们打个屁滚尿流。命中会产生6个弹片溅射附近的敌人
+Part_PS_JAK_Body,雅各布斯手枪枪身,不！可！移！除！
+Part_PS_JAK_Body_A,雅各布斯手枪配件 A,伤害 +10%
+Part_PS_JAK_Body_B,雅各布斯手枪配件 B,装弹时间 -10%
+Part_PS_JAK_Body_C,雅各布斯手枪配件 C,伤害 +10%
+Part_PS_JAK_Ele_GodMother_Corrosive,女王的召唤,腐蚀
+Part_PS_JAK_Ele_GodMother_Cryo,女王的召唤,冰冻
+Part_PS_JAK_Ele_GodMother_Fire,女王的召唤,燃烧
+Part_PS_JAK_Ele_GodMother_Radiation,女王的召唤,辐射
+Part_PS_JAK_Ele_GodMother_Shock,女王的召唤,电击
+Part_PS_JAK_Grip_01,雅各布斯手枪握把 01,装弹时间 -5%
+Part_PS_JAK_Grip_02,雅各布斯手枪握把 02,"横向后坐力幅度 -15%, 伤害 +5%"
+Part_PS_JAK_Grip_03,雅各布斯手枪握把 03,"武器晃动 -30%, 准心范围 -20%"
+Part_PS_JAK_Grip_04,捣碎器,"每次射击射弹数 +4 伤害-68.5%,准心范围+87%,纵向后坐力+40%,准心范围+25%"
+Part_PS_JAK_Grip_RoboMelt,捣碎器,"每次射击射弹数 +4 伤害-68.5%,准心范围+87%,纵向后坐力+40%,准心范围+25%"
+Part_PS_JAK_Hammer_01,雅各布斯手枪配件 01,装弹时间-5% 准心范围-10%
+Part_PS_JAK_Hammer_02,雅各布斯手枪配件 02,武器晃动-30% 暴击伤害+10%
+Part_PS_JAK_Hammer_02_Trickshot,恶意花式射击,花式射击专属击锤配件，武器晃动-30%，暴击伤害+10%
+Part_PS_JAK_Hammer_03,雅各布斯手枪配件 03,纵向后坐力幅度-30% 伤害+5%
+Part_PS_JAK_Hammer_03_Trickshot,血腥花式射击,花式射击专属击锤配件，纵向后坐力-30%，装弹时间-25%，伤害+26%
+Part_PS_JAK_Mag_01,雅各布斯手枪弹匣 01,5 弹匣
+Part_PS_JAK_Mag_02,雅各布斯手枪弹匣 02,6 弹匣
+Part_PS_JAK_Mag_03,雅各布斯手枪弹匣 03,4 弹匣. 伤害 +10%
+Part_PS_JAK_Material_01_Common,雅各布斯手枪外观（普通）,皮肤 白装 武器皮肤
+Part_PS_JAK_Material_02_UnCommon,雅各布斯手枪外观（罕见）,皮肤 绿装 武器皮肤
+Part_PS_JAK_Material_03_Rare,雅各布斯手枪外观（稀有）,皮肤 蓝装 武器皮肤
+Part_PS_JAK_Material_04_Epic,雅各布斯手枪外观（史诗）,皮肤 紫装 武器皮肤
+Part_PS_JAK_Material_AmazingGrace,奇异恩典,皮肤 武器皮肤
+Part_PS_JAK_Material_BiteSize,一口大小,外观
+Part_PS_JAK_Material_Buttplug,肛门塞,皮肤 武器皮肤
+Part_PS_JAK_Material_Clay,,皮肤 武器皮肤
+Part_PS_JAK_Material_Doc,洪水,皮肤 武器皮肤
+Part_PS_JAK_Material_FirstGunB,,皮肤 武器皮肤
+Part_PS_JAK_Material_GodMother,女王的召唤,皮肤 武器皮肤
+Part_PS_JAK_Material_LittleYeeti,小雪怪,外观
+Part_PS_JAK_Material_LoveDrill_Legendary,爱情演练,外观
+Part_PS_JAK_Material_Lucky7,幸运7,外观
+Part_PS_JAK_Material_Maggie,玛吉,皮肤 武器皮肤
+Part_PS_JAK_Material_Malevolent,死亡室,皮肤 武器皮肤
+Part_PS_JAK_Material_MelsCompanion,同伴,皮肤 武器皮肤
+Part_PS_JAK_Material_Peashooter,豌豆射手,外观
+Part_PS_JAK_Material_QuickDraw,快枪手,外观
+Part_PS_JAK_Material_RoboMasher,熔铁者,外观
+Part_PS_JAK_Material_Rose,绽放,外观
+Part_PS_JAK_Material_SeventhSense,第七感,外观
+Part_PS_JAK_Material_Sheriff,警长,外观
+Part_PS_JAK_Material_SpyRevolver,侠盗视线,皮肤 武器皮肤
+Part_PS_JAK_Material_TheDuc,毁灭公爵,皮肤 武器皮肤
+Part_PS_JAK_Material_TheSeventhSense,第七感,外观
+Part_PS_JAK_Material_Trickshot,花式射击,外观
+Part_PS_JAK_Material_Unforgiven,不可饶恕,皮肤 武器皮肤
+Part_PS_JAK_Material_WagonWheel,货车轮,皮肤 武器皮肤
+Part_PS_JAK_NoScope,雅各布斯手枪导轨,伤害 +35%
+Part_PS_JAK_Rail_01,雅各布斯手枪导轨（仅外观）,仅外观
+Part_PS_JAK_Scope_01,雅各布斯手枪瞄准镜 01,1.5倍镜  （眼罩式）
+Part_PS_JAK_Scope_02,雅各布斯手枪瞄准镜 02,5倍镜   (偏左置长筒式)
+Part_PS_JAK_Scope_03,雅各布斯手枪瞄准镜 03,2.2倍  （双红点镜片）
+Part_PS_JAK_Scope_SeventhSense,雅各布斯手枪瞄准镜：第七感,3.3x倍 （偏左置长筒式）看到了吗？红字 透过瞄准镜看到隐藏的世界（侠盗视界）
+Part_PS_JAK_Scope_SpyRevolver,雅各布斯手枪瞄准镜,3.3x倍 （偏左置长筒式）看到了吗？红字 透过瞄准镜看到隐藏的世界（侠盗视界）
+part_ps_jak_scope_ss_l,,3.3x倍 （偏左置长筒式）看到了吗？红字 透过瞄准镜看到隐藏的世界（侠盗视界）
+part_ps_jak_scope_theseventhsense,,3.3x倍 （偏左置长筒式） 透过瞄准镜看到隐藏的世界（侠盗视界）
+Part_PS_JAK_Speedloader,雅各布斯手枪枪身,快速装填器（容易崩溃）
+Part_PS_MAL_Barrel_01,马里旺手枪枪管 01,
+Part_PS_MAL_Barrel_01_A,马里旺手枪枪管附件 01 A,射速 +10%
+Part_PS_MAL_Barrel_01_B,马里旺手枪枪管附件 01 B,弹匣容量 +10%
+Part_PS_MAL_Barrel_01_C,马里旺手枪枪管附件 01 C,"准心范围扩散 -25%, 准心范围 -15%"
+Part_PS_MAL_Barrel_02,溶解器,溅射伤害半径 +60
+Part_PS_MAL_Barrel_02_A,马里旺手枪枪管附件 02 A,充能时间 -20%
+Part_PS_MAL_Barrel_02_B,马里旺手枪枪管附件 02 B,伤害 +10%
+Part_PS_MAL_Barrel_02_C,马里旺手枪枪管附件 02 C,伤害 +10%
+Part_PS_MAL_Barrel_03,马里旺手枪枪管 03,
+Part_PS_MAL_Barrel_03_A,马里旺手枪枪管附件 03 A,元素触发几率+15%
+Part_PS_MAL_Barrel_03_B,马里旺手枪枪管附件 03 B,"武器晃动 -20%, 充能时间 -20%"
+Part_PS_MAL_Barrel_03_C,马里旺手枪枪管附件 03 C,元素伤害 +10%，伤害 -15%
+Part_PS_MAL_Barrel_AI_TrooperBadass,喷雾器,弹匣容量 +5 蓄能，全自动
+Part_PS_MAL_Barrel_BubbleBlaster,泡沫爆破者  紫,溅射伤害半径 +50 每日皆假日。  泡泡型子弹，飞行速度较慢，向上弧线弹道，命中产生爆炸。
+Part_PS_MAL_Barrel_Deatomizer2,自由激进,
+Part_PS_MAL_Barrel_Decoupler,信标,我这小小的光芒。  装弹会产生当前元素星爆，换弹前剩余子弹越少，星爆伤害越高
+Part_PS_MAL_Barrel_ETech,马里旺手枪外星枪管外星科技,
+Part_PS_MAL_Barrel_ETech_A,马里旺手枪枪管附件外星科技 A,"元素触发几率+15%, 弹匣容量 +10%, 近战伤害 +60%"
+Part_PS_MAL_Barrel_FrozenDevil,冰封恶魔,元素伤害 +300% 伤害-75% 不必抱歉 不必抱歉  不必抱歉 激光 超高冰冻几率
+Part_PS_MAL_Barrel_GreaseTrap,油脂陷阱,"溅射伤害半径 +100, 伤害 +25% “极度易燃！”   免充能，点火器和热油脂，热油脂撒上后用点火器射击造成高爆炸伤害"
+Part_PS_MAL_Barrel_HellShock,地狱震荡,弹匣容量 +20，伤害+25% 我没有料到死亡毁灭了这么多东西  子弹可以弹射，弹射后的子弹是另一种属性
+Part_PS_MAL_Barrel_HyperHydrator,超能电水枪,溅射伤害半径 +60 越湿越爽 免充能 锁定水枪和电枪功能 水枪造成无属性伤害 并可使目标进入潮湿状态 电枪对潮湿目标攻击可提升元素概率和伤害
+Part_PS_MAL_Barrel_IcePick,冰镐,溅射伤害半径 +60 单发，充能提升射弹伤害、速度和溅射半径（充满提升100%）
+Part_PS_MAL_Barrel_Plumber,弹力球,"溅射伤害半径 +100, 伤害 +50% 花的力量  免充能，射出去的子弹会像弹力球一样不断反弹"
+Part_PS_MAL_Barrel_Starkiller,弑星者,弹匣容量 +7，伤害 -70% 必须得找到一些热能振荡器那样的玩意儿 发射燃烧属性的激光射线
+Part_PS_MAL_Barrel_SuckerPunch,背叛,元素触发几率+75% 溅射伤害半径+100 准心范围+125% 伤害-40% 准心范围扩散+300% 你好，铁杆粉丝 有自伤，持枪的时候能听到泰芮和你说话。
+Part_PS_MAL_Barrel_ThunderballFists,闪电球之拳,伤害 +125% 这样的好东西，给我？ 命中点生成元素球，一段时间后爆炸，电属性会对周围造成持续伤害。
+Part_PS_MAL_Body,马里旺手枪枪身,不！可！移！除！
+Part_PS_MAL_Body_01,马里旺手枪枪身 2 01,
+Part_PS_MAL_Body_02,马里旺手枪枪身 2 02,
+Part_PS_MAL_Body_03,马里旺手枪枪身 2 03,
+Part_PS_MAL_Elemental_Primary_Corr,马里旺手枪元素,腐蚀
+Part_PS_MAL_Elemental_Primary_Cryo,马里旺手枪元素：冰冻,冰冻
+Part_PS_MAL_Elemental_Primary_Fire,马里旺手枪元素：燃烧,燃烧
+Part_PS_MAL_Elemental_Primary_Radiation,马里旺手枪元素：辐射,辐射
+Part_PS_MAL_Elemental_Primary_Shock,马里旺手枪元素：电击,电击
+Part_PS_MAL_Elemental_Secondary_Corr,马里旺手枪配件,腐蚀
+Part_PS_MAL_Elemental_Secondary_Cryo,马里旺手枪配件,冰冻
+Part_PS_MAL_Elemental_Secondary_Fire,马里旺手枪配件,燃烧
+Part_PS_MAL_Elemental_Secondary_Radiation,马里旺手枪配件,辐射
+Part_PS_MAL_Elemental_Secondary_Shock,马里旺手枪配件,电击
+Part_PS_MAL_Grip_01,马里旺手枪握把 01,"充能时间 -10%, 准心范围扩散 -20% （带镂空小枪托）"
+Part_PS_MAL_Grip_02,马里旺手枪握把 02,"纵向后坐力 -15%, 装弹时间 -5%  （带支架式枪托）"
+Part_PS_MAL_Grip_03,马里旺手枪握把 03,"武器晃动 -30%, 弹匣容量 +10%   （带方块大枪托） 伤害 -5%, 准心范围 +10%"
+Part_PS_MAL_Grip_04,马里旺手枪握把 04,"武器晃动 -30%, 伤害 +5%        （普通握把不带枪托）"
+Part_PS_MAL_Grip_05,马里旺手枪握把 05,"准心范围 -20%, 射速 +5%          （小握把不带枪托）"
+Part_PS_MAL_Hammer_01,马里旺手枪配件 01,射速 +10%
+Part_PS_MAL_Hammer_02,马里旺手枪配件 02,伤害 +10%
+Part_PS_MAL_Hammer_03,马里旺手枪配件 03,"溅射伤害半径 +20%, 准心范围 -15%"
+Part_PS_MAL_Hammer_04,马里旺手枪配件 04,"元素伤害 +10%, 元素触发几率+15%"
+Part_PS_MAL_Hammer_05,马里旺手枪配件 05,伤害-30%，精准度扩散+25%，准星范围+10%
+Part_PS_MAL_Mag_01,马里旺手枪弹匣 01,"10 弹匣, 伤害 +10%"
+Part_PS_MAL_Mag_01_A,马里旺手枪配件 01 A,纵向后坐力幅度 -25%
+Part_PS_MAL_Mag_02,马里旺手枪弹匣 02,14 弹匣
+Part_PS_MAL_Mag_02_A,马里旺手枪配件 02 A,元素伤害 +10%
+Part_PS_MAL_Mag_03,马里旺手枪弹匣 03,"20 弹匣, 伤害 -10%"
+Part_PS_MAL_Mag_03_A,马里旺手枪配件 03 A,装弹时间 -10%
+Part_PS_MAL_Material_01_Common,马里旺手枪外观（普通）,皮肤 白装 武器皮肤
+Part_PS_MAL_Material_02_UnCommon,马里旺手枪外观（罕见）,皮肤 绿装 武器皮肤
+Part_PS_MAL_Material_03_Rare,马里旺手枪外观（稀有）,皮肤 蓝装 武器皮肤
+Part_PS_MAL_Material_04_VeryRare,马里旺手枪外观（史诗）,皮肤 紫装 武器皮肤
+Part_PS_MAL_Material_BubbleBlaster,泡沫爆破者,外观
+Part_PS_MAL_Material_Deatomizer,自由激进,外观
+Part_PS_MAL_Material_Decoupler,信标,外观
+Part_PS_MAL_Material_FrozenDevil,冰封恶魔,外观
+Part_PS_MAL_Material_GreaseTrap,油脂陷阱,外观
+Part_PS_MAL_Material_Hellshock,地狱震荡,皮肤 武器皮肤
+Part_PS_MAL_Material_HyperHydrator,超能电水枪,皮肤 武器皮肤
+Part_PS_MAL_Material_IcePick,冰镐,外观
+Part_PS_MAL_Material_Plumber,弹力球,皮肤 武器皮肤
+Part_PS_MAL_Material_Starkiller,弑星者,皮肤 武器皮肤
+Part_PS_MAL_Material_SuckerPunch,背叛,皮肤 武器皮肤
+Part_PS_MAL_Material_ThunderballFists,闪电球之拳,皮肤 武器皮肤
+Part_PS_MAL_Scope_01,马里旺手枪瞄准镜 01,1.5倍 倍镜 （投影式内红圈）
+Part_PS_MAL_Scope_02,马里旺手枪瞄准镜 02,2.9倍 倍镜 （小圆形内红圈）
+Part_PS_MAL_Scope_03,马里旺手枪瞄准镜 03,2.2倍 倍镜 （扁方形内红点）
+Part_PS_TED_Barrel_01,泰迪尔手枪枪管 01,
+Part_PS_TED_Barrel_01_A,泰迪尔手枪枪管附件 01 A,伤害 +10%
+Part_PS_TED_Barrel_01_B,泰迪尔手枪枪管附件 01 B,"溅射伤害半径 +20%, Dmg +10% 投掷武器后，对射击目标造成2倍伤害"
+Part_PS_TED_Barrel_01_C,泰迪尔手枪枪管附件 01 C,"射速 +10%, 弹匣容量 +10% 伤害 -5%, 准心范围 +10%"
+Part_PS_TED_Barrel_02,泰迪尔手枪枪管 02,
+Part_PS_TED_Barrel_02_A,泰迪尔手枪枪管附件 02 A,"纵向后坐力幅度 -25%, 射速 +10%"
+Part_PS_TED_Barrel_02_B,泰迪尔手枪枪管附件 02 B,射速 +10% 投掷武器后，武器将疯狂射击，直到弹药用尽
+Part_PS_TED_Barrel_02_C,泰迪尔手枪枪管附件 02 C,准心范围 -15%
+Part_PS_TED_Barrel_03,神射手,
+Part_PS_TED_Barrel_03_A,泰迪尔手枪枪管附件 03 A,准心范围 -15%
+Part_PS_TED_Barrel_03_B,泰迪尔手枪枪管附件 03 B,"弹匣容量 +7, 伤害 +4.5%，准心范围 +10% 爆炸后分裂出三个短时间推进炸弹"
+Part_PS_TED_Barrel_03_C,泰迪尔手枪枪管附件 03 C,准心范围 -15%
+Part_PS_TED_Barrel_BabyMaker,宝贝制造者,伤害 +20% 安全  扔出后爆炸造成大量伤害，并生成4炮塔，但一次消耗4个弹夹。
+Part_PS_TED_Barrel_ETech,潜伏射手,弹匣容量 +10% 子弹会反弹
+Part_PS_TED_Barrel_ETech_A,泰迪尔手枪枪管附件外星科技 A,"装弹时间 -10%, 弹匣容量 +10%, 近战伤害 +60%"
+Part_PS_TED_Barrel_Execute,S3RV-80S-EXECUTE,弹匣容量+2 装弹时间-35% 只有掌握了组合连击之后才能解锁死亡之触。换弹时扔出 被命中的敌人在20秒内承受额外50%的伤害 可以叠加伤害
+Part_PS_TED_Barrel_Gunerang,回旋枪XL,"弹匣容量 +18, 装弹时间 -17.5% 试一试  装填时会将枪扔出去围绕角色旋转，撞到敌人爆炸"
+Part_PS_TED_Barrel_Sabre,毒刺XL,"弹匣容量 +30，准心范围 +25%, 伤害 -50% 花费便宜的移动压制  扔出武器可生成一个带有护盾的固定炮塔"
+Part_PS_TED_Body,泰迪尔手枪枪身,不！可！移！除！
+Part_PS_TED_Body_A,泰迪尔手枪配件 A,"弹匣容量 +10% 准心范围 +10%, 伤害 -5%"
+Part_PS_TED_Body_B,泰迪尔手枪配件 B,溅射伤害半径 +20%
+Part_PS_TED_Body_C,泰迪尔手枪配件 C,伤害 +10%
+Part_PS_TED_Elemental_Corrosive,泰迪尔手枪元素：腐蚀,腐蚀
+Part_PS_TED_Elemental_Cryo,泰迪尔手枪元素：冰冻,冰冻
+Part_PS_TED_Elemental_Fire,泰迪尔手枪元素：燃烧,燃烧
+Part_PS_TED_Elemental_Radiation,泰迪尔手枪元素：辐射,辐射
+Part_PS_TED_Elemental_Shock,泰迪尔手枪元素：电击,电击
+Part_PS_TED_Grip_01,泰迪尔手枪握把 01,"武器晃动 -30%, 伤害 +5%"
+Part_PS_TED_Grip_02,泰迪尔手枪握把 02,"准心范围 -12%, 弹匣容量 +3 伤害 -5%"
+Part_PS_TED_Grip_03,泰迪尔手枪握把 03,"溅射伤害半径 +20%, 纵向后坐力幅度 -30%"
+Part_PS_TED_Grip_04,泰迪尔手枪握把 04,"纵向后坐力幅度 -15%, 射速 +5"
+Part_PS_TED_Grip_05,泰迪尔手枪握把 05,"每次射击射弹数 +1 （双发部件） 准心范围扩散 +25%, 准心范围 +10%, 伤害 -30%"
+Part_PS_TED_Material_01_Common,泰迪尔手枪外观（普通）,皮肤 白装 武器皮肤
+Part_PS_TED_Material_02_UnCommon,泰迪尔手枪外观（罕见）,皮肤 绿装 武器皮肤
+Part_PS_TED_Material_03_Rare,泰迪尔手枪外观（稀有）,皮肤 蓝装 武器皮肤
+Part_PS_TED_Material_04_Epic,泰迪尔手枪外观（史诗）,皮肤 紫装 武器皮肤
+Part_PS_TED_Material_Ava,,皮肤 武器皮肤
+Part_PS_TED_Material_BabyMaker,宝贝制造者,皮肤 武器皮肤
+Part_PS_TED_Material_Bangerang,死神射手,皮肤 武器皮肤
+Part_PS_TED_Material_Execute,泰迪尔手枪外观,皮肤 武器皮肤
+Part_PS_TED_Material_Gunerang,回旋枪,皮肤 武器皮肤
+Part_PS_TED_Material_Sabre,毒刺,皮肤 武器皮肤
+Part_PS_TED_Scope_01,泰迪尔手枪瞄准镜 01,1.5倍 倍镜
+Part_PS_TED_Scope_02,泰迪尔手枪瞄准镜 02,"小倍镜, 2.2倍"
+Part_PS_TED_Scope_03,泰迪尔手枪瞄准镜 03,4.5倍 倍镜
+Part_PS_TED_TypeMod_01,泰迪尔手枪配件 01,溅射伤害半径 +20% 投掷武器后 碰撞敌人造成爆炸伤害
+Part_PS_TED_TypeMod_02,泰迪尔手枪配件 02,"准心范围扩散 -30%, 伤害 +5% 投掷武器后 瞄准附近的敌人"
+Part_PS_TED_TypeMod_03,泰迪尔手枪配件 03,"纵向后坐力幅度 -30%, 射速 +5% 投掷武器后 武器分裂成一座炮塔"
+Part_PS_TED_TypeMod_04,泰迪尔手枪配件 04,"武器晃动 -30%, 准心范围 -5% 投掷武器后 武器将在引爆前弹跳多次"
+Part_PS_TED_TypeMod_BabyMaker_Homing,泰迪尔手枪配件：宝贝制造者,"准心范围扩散 -30%, 伤害 +5% 投掷武器后 武器将瞄准附近的敌人"
+Part_PS_TED_TypeMod_BabyMaker_Spider,泰迪尔手枪配件：宝贝制造者,"纵向后坐力幅度 -30%, 射速 +5% 投掷武器后 武器将用其腿部站在表面上，当敌人进入射程时它将进行攻击"
+Part_PS_TOR_Barrel_01,托格手枪枪管 01,
+Part_PS_TOR_Barrel_01_A,托格手枪枪管附件 01 A,射速 +10% 枪管套
+Part_PS_TOR_Barrel_01_B,托格手枪枪管附件 01 B,弹道速度 +30%
+Part_PS_TOR_Barrel_01_B_Sight,托格手枪枪管附件 01 B,
+Part_PS_TOR_Barrel_01_C,托格手枪枪管附件 01 C,弹道速度 +30% 枪管下装饰（发动机）
+Part_PS_TOR_Barrel_02,托格手枪枪管 02,
+Part_PS_TOR_Barrel_02_A,托格手枪枪管附件 02 A,伤害 +10% 枪口制退器
+Part_PS_TOR_Barrel_02_B,托格手枪枪管附件 02 B,弹道速度 +30%
+Part_PS_TOR_Barrel_02_C,托格手枪枪管附件 02 C,伤害 +10% 枪管套（流线型）
+Part_PS_TOR_Barrel_03,托格手枪枪管 03,
+Part_PS_TOR_Barrel_03_A,托格手枪枪管附件 03 A,伤害 +10% 枪管套（短款）
+Part_PS_TOR_Barrel_03_B,托格手枪枪管附件 03 B,溅射伤害半径 +20%
+Part_PS_TOR_Barrel_03_C,托格手枪枪管附件 03 C,溅射伤害半径 +20%
+Part_PS_TOR_Barrel_4SUM,魔鬼四人组,"溅射伤害半径 +200, 伤害 +32.5% 我就喜欢计划圆满达成的那一刻   射出3发爆炸子弹，呈半圆状弹道，在一定距离后合在一起"
+Part_PS_TOR_Barrel_Craps,花旗骰,准心范围+80% 哦，天呐。随机发射5颗子弹，弹耗为1，托格粘弹。
+Part_PS_TOR_Barrel_Devestator,外壳破坏者,"纵向后坐力幅度 -55%,横向后坐力幅度 -55%，准心范围 +450% 万岁  发射火箭弹，爆炸范围增加。"
+Part_PS_TOR_Barrel_Echo,ECHO,伤害 -25% 别逼我说第二遍  粘弹；粘住敌人一秒左右之后会爆炸三次，溅射伤害
+Part_PS_TOR_Barrel_ETech,托格手枪外星枪管外星科技,"装弹时间 -40%,每次射击射弹数 +8, 准心范围 +600%"
+Part_PS_TOR_Barrel_ETech_A,托格手枪枪管附件外星科技 A,"弹道速度 +30%, 装弹时间 -10%, 近战伤害 +60%"
+Part_PS_TOR_Barrel_HandCannon,月火,准星范围-30%，暴击伤害+70%，伤害+75%，精准度扩散+100%，溅射伤害半径-100%，纵向后坐力+100% 接受命运的安排…  第三发子弹增加125%伤害。
+Part_PS_TOR_Barrel_Heckle,海客,"伤害 -25%, 准心范围 +50% 我邪恶吗？ 发射出2发火属性竖排子弹（x2），击中目标后爆炸。"
+Part_PS_TOR_Barrel_Hyde,海德,"伤害 -25%, 准心范围 +50% 是的，没错。 发射出2发腐蚀属性横排子弹（x2），击中目标后爆炸。"
+Part_PS_TOR_Barrel_Mod_Breeder,增值装置,人类只会互相传递痛苦  粘弹；开枪后在子弹处会额外生成两发爆炸子弹弹向其他位置，延迟爆炸
+Part_PS_TOR_Barrel_Nurf,格思暴能精英,"纵向后坐力幅度 -90%, 弹匣容量 +5，伤害 -70% 别为难我"
+Part_PS_TOR_Barrel_RoisensThorns,罗森的刺,纵向后坐力幅度 -50%，弹道速度 -75% 快乐总是伴随着痛苦  必定腐蚀属性，冲击模式射击时会在弹丸周围附带数枚围绕其旋转的燃烧属性弹片
+Part_PS_TOR_Barrel_Scoville,斯科维尔,弹匣容量+2 伤害+175% 溅射伤害半径+350 装弹时间-30% 最后撒点胡椒。射击出辣酱瓶子呈抛物线，高伤害，射速快。
+Part_PS_TOR_Barrel_Sight_4SUM,魔鬼四人组,
+Part_PS_TOR_Barrel_TinyTinaGun,缇恩缇娜,
+Part_PS_TOR_Barrel_Troy,神秘术士,"伤害 -20%, 准心范围 +450% 撒谎是唯一能够控制别人的方法  发射五发围绕主弹道旋转的小炮弹"
+Part_PS_TOR_Barrel_UnkemptHarold,蓬乱的哈罗德,弹匣容量 +16 我也没数。 3弹耗横排7弹片，命中产生爆炸，有溅射伤害。
+Part_PS_TOR_Barrel_Voice,瞬发临界,"纵向后坐力幅度 -50%,横向后坐力幅度 -50%，伤害 +30% 爆炸大师，大师级爆炸。打出小火箭，命中爆炸，后续粘性火箭弹组获得伤害及爆炸范围加成。"
+Part_PS_TOR_Barrel_Voice_Epic,临界质量（紫）,"纵向后坐力幅度 -50%,横向后坐力幅度 -50%，伤害 +95% 把你的能量借给我！打出小火箭，命中爆炸，后续粘性火箭弹组获得伤害及爆炸范围加成。"
+Part_PS_TOR_Body,托格手枪枪身,不！可！移！除！
+Part_PS_TOR_Body_A,托格手枪配件 A,伤害 +10%
+Part_PS_TOR_Body_B,托格手枪配件 B,伤害 +10%
+Part_PS_TOR_Body_C,托格手枪配件 C,溅射伤害半径 +20%
+Part_PS_TOR_Body_D,托格手枪配件,装弹时间 -10%
+Part_PS_TOR_Body_SpeedLoader,托格手枪枪身,
+Part_PS_TOR_Body_TinyTinaGun,缇恩缇娜,
+Part_PS_TOR_Ele_Corrosive,托格手枪元素：腐蚀,腐蚀
+Part_PS_TOR_Ele_Cryo,托格手枪元素：冰冻,冰冻
+Part_PS_TOR_Ele_Fire,托格手枪元素：燃烧,燃烧
+Part_PS_TOR_Ele_Radiation,托格手枪元素：辐射,辐射
+Part_PS_TOR_Ele_Shock,托格手枪元素：电击,电击
+Part_PS_TOR_Grip_01,托格手枪握把 01,"纵向后坐力幅度 -15%, 射速 +5%"
+Part_PS_TOR_Grip_02,托格手枪握把 02,"横向后坐力幅度 -30%, 伤害 +5%"
+Part_PS_TOR_Grip_03,托格手枪握把 03,"弹道速度 +15%, 溅射伤害半径 +20%"
+Part_PS_TOR_Hammer_01,托格手枪配件 01,准心范围 -15%
+Part_PS_TOR_Hammer_02,托格手枪配件 02,射速 +10%
+Part_PS_TOR_Hammer_03,托格手枪配件 03,伤害 +10%
+Part_PS_TOR_IronSight,托格手枪配件,机瞄
+Part_PS_TOR_Mag_01,托格手枪弹匣 01,8 弹匣
+Part_PS_TOR_Mag_02,托格手枪弹匣 02,6 弹匣
+Part_PS_TOR_Mag_03,托格手枪弹匣 03,"5 弹匣, 溅射伤害半径 +20%"
+Part_PS_TOR_Mag_TinyTinaGun_5,缇恩缇娜,
+Part_PS_TOR_Mag_TinyTinaGun_6,缇恩缇娜,
+Part_PS_TOR_Mag_TinyTinaGun_8,缇恩缇娜,
+Part_PS_TOR_Material_01_Common,托格手枪外观（普通）,皮肤 白装 武器皮肤
+Part_PS_TOR_Material_02_Uncommon,托格手枪外观（罕见）,皮肤 绿装 武器皮肤
+Part_PS_TOR_Material_03_Rare,托格手枪外观（稀有）,皮肤 蓝装 武器皮肤
+Part_PS_TOR_Material_04_VeryRare,托格手枪外观（史诗）,皮肤 紫装 武器皮肤
+Part_PS_TOR_Material_4SUM,魔鬼四人组,皮肤 武器皮肤
+Part_PS_TOR_Material_Craps,花旗骰,外观
+Part_PS_TOR_Material_Devestator,破坏者,皮肤 武器皮肤
+Part_PS_TOR_Material_Echo,托格手枪外观,皮肤 武器皮肤
+Part_PS_TOR_Material_HandCannon,月火,外观
+Part_PS_TOR_Material_Heckle,海克,皮肤 武器皮肤
+Part_PS_TOR_Material_Hyde,海德,皮肤 武器皮肤
+Part_PS_TOR_Material_Nurf,格思爆能精英,皮肤 武器皮肤
+Part_PS_TOR_Material_RoisensThorns,罗森的刺,皮肤 武器皮肤
+Part_PS_TOR_Material_Scoville,斯科维尔,外观
+Part_PS_TOR_Material_Troy,神秘术士,皮肤 武器皮肤
+Part_PS_TOR_Material_UnkemptHarold,蓬乱的哈罗德,外观
+Part_PS_TOR_Material_Voice,托格手枪外观,外观
+Part_PS_TOR_Scope_01,托格手枪瞄准镜 01,2.2倍镜
+Part_PS_TOR_Scope_02,托格手枪瞄准镜 02,4倍镜
+Part_PS_TOR_Scope_03,托格手枪瞄准镜 03,1.5倍镜
+Part_PS_TOR_Stock_01,托格手枪枪托 01,"每次射击射弹数 +1  准心范围扩散 +20%, 准心范围 +120%, 伤害 -20%"
+Part_PS_TOR_Stock_02,托格手枪枪托 02,溅射伤害半径 +20%
+Part_PS_TOR_TinyTina_Material,缇恩缇娜,皮肤 武器皮肤
+Part_PS_VLA_Barrel_01,弗拉多夫手枪枪管 01,准心范围 -30%
+Part_PS_VLA_Barrel_01_A,弗拉多夫手枪枪管附件 01 A,伤害 +10%
+Part_PS_VLA_Barrel_01_B,弗拉多夫手枪枪管附件 01 B,伤害 +10%
+Part_PS_VLA_Barrel_01_C,弗拉多夫手枪枪管附件 01 C,准心范围扩散 -25%
+Part_PS_VLA_Barrel_02,弗拉多夫手枪枪管 02,准心范围 +20%
+Part_PS_VLA_Barrel_02_A,弗拉多夫手枪枪管附件 02 A,射速 +10%
+Part_PS_VLA_Barrel_02_B,弗拉多夫手枪枪管附件 02 B,准心范围扩散 -25%
+Part_PS_VLA_Barrel_02_C,弗拉多夫手枪枪管附件 02 C,射速 +10%
+Part_PS_VLA_Barrel_03,吸血鬼,
+Part_PS_VLA_Barrel_03_A,弗拉多夫手枪枪管附件 03 A,准心范围扩散 -25%
+Part_PS_VLA_Barrel_03_B,弗拉多夫手枪枪管附件 03 B,伤害 +10%
+Part_PS_VLA_Barrel_03_C,弗拉多夫手枪枪管附件 03 C,射速 +10%
+Part_PS_VLA_Barrel_BoneShredder,碎骨机,"每次射击射弹数 +4, 弹匣容量 +40，伤害 -50%, 准心范围扩散 +35%, 准心范围 +400% 弹雨风暴！   弹片多射速快"
+Part_PS_VLA_Barrel_ETech,弗拉多夫手枪外星枪管外星科技,装弹时间 -20%
+Part_PS_VLA_Barrel_ETech_A,弗拉多夫手枪枪管附件外星科技 A,"射速 +10%, 弹匣容量 +10%, 近战伤害 +80%"
+Part_PS_VLA_Barrel_Firefly,萤火虫,准星范围-50%，伤害+250% 是受到蚊虫滋扰了吗？  发射能在敌人的血肉中孵化幼虫的萤火虫。
+Part_PS_VLA_Barrel_Infiniti,无穷,武器晃动 -100% 准心范围扩散 -100% 纵向横向后坐力幅度 -100% 伤害 -50% 其实比你想象中要窄得多！“骗你的！” 全属性无限子弹 不消耗弹药 弹道轨迹为∞。
+Part_PS_VLA_Barrel_Lasocannon,灯光展,横向后坐力-100% 准心范围扩散-100% 武器晃动-100% 纵向后坐力-100% 伤害+100% 武器晃动 -100% 灵光一现，射穿敌人！ 固定4弹片 旋转弹道
+Part_PS_VLA_Barrel_Magnificent,棒极了,"伤害 -60%, 纵向后坐力幅度 +25%, 准心范围 +250%, 横向后坐力幅度 +25% 出行虽一日，需带七日粮  弹容量大高射速 下挂式火箭可以装填弹药 装填速度奇慢"
+Part_PS_VLA_Barrel_Miscreant,异端,伤害+130%  准心范围+20%  （疾速火箭弹匣） 两三枪就能搞定的事情何必弄得枪林弹雨？  打出小火箭，爆炸范围伤害
+Part_PS_VLA_Body,弗拉多夫手枪枪身,不！可！移！除！
+Part_PS_VLA_Ele_Corr,弗拉多夫手枪元素,腐蚀
+Part_PS_VLA_Ele_Cryo,弗拉多夫手枪元素：冰冻,冰冻
+Part_PS_VLA_Ele_Fire,弗拉多夫手枪元素：燃烧,燃烧
+Part_PS_VLA_Ele_Radiation,弗拉多夫手枪元素：辐射,辐射
+Part_PS_VLA_Ele_Shock,弗拉多夫手枪元素：电击,电击
+Part_PS_VLA_Grip_01,弗拉多夫手枪握把 01,"武器晃动 -30%, 弹匣容量 +10%"
+Part_PS_VLA_Grip_02,弗拉多夫手枪握把 02,"准心范围扩散 -30%, 伤害 +5%"
+Part_PS_VLA_Grip_03,弗拉多夫手枪握把 03,"横向后坐力幅度 -30%, 射速 +5%"
+Part_PS_VLA_GripMod_A,弗拉多夫手枪枪托 A,
+Part_PS_VLA_Mag_01_A,弗拉多夫手枪弹匣 01 A,"15 弹匣, 伤害 +10%"
+Part_PS_VLA_Mag_01_B,弗拉多夫手枪弹匣 01 B,18 弹匣
+Part_PS_VLA_Mag_02_A,弗拉多夫手枪弹匣 02 A,18 弹匣
+Part_PS_VLA_Mag_02_A_Infiniti,弗拉多夫手枪弹匣 02 A,无限弹匣
+Part_PS_VLA_Mag_02_B,弗拉多夫手枪弹匣 02 B,18 弹匣
+Part_PS_VLA_Mag_03_A,弗拉多夫手枪弹匣 03 A,伤害 -10%
+Part_PS_VLA_Mag_03_B,弗拉多夫手枪弹匣 03 B,"35 弹匣 伤害 -20%, 纵向后坐力幅度 +25%, 准心范围扩散 +15%, 横向后坐力幅度 +20%"
+Part_PS_VLA_Mag_Firefly,弗拉多夫手枪弹匣：萤火虫,萤火虫专属弹匣配件，15发弹匣，伤害+10%
+Part_PS_VLA_Mag_Magnificent,弗拉多夫手枪弹匣：棒极了,159 弹匣 （有3个弹匣，换弹慢）
+Part_PS_VLA_MagType_01,弗拉多夫手枪配件 01,伤害 +10%
+Part_PS_VLA_MagType_02,弗拉多夫手枪配件 02,准心范围扩散 -25%
+Part_PS_VLA_MagType_03,弗拉多夫手枪配件 03,横向后坐力幅度 -25%
+Part_PS_VLA_Material_01_Common,弗拉多夫手枪外观（普通）,皮肤 白装 武器皮肤
+Part_PS_VLA_Material_02_Uncommon,弗拉多夫手枪外观（罕见）,皮肤 绿装 武器皮肤
+Part_PS_VLA_Material_03_Rare,弗拉多夫手枪外观（稀有）,皮肤 蓝装 武器皮肤
+Part_PS_VLA_Material_04_VeryRare,弗拉多夫手枪外观（史诗）,皮肤 紫装 武器皮肤
+Part_PS_VLA_Material_BoneShredder,碎骨机,皮肤 武器皮肤
+Part_PS_VLA_Material_Firefly,萤火虫,外观
+Part_PS_VLA_Material_Infiniti,无穷,皮肤 武器皮肤
+Part_PS_VLA_Material_Lasocannon,灯光展,外观
+Part_PS_VLA_Material_Magnificent,棒极了,皮肤 武器皮肤
+Part_PS_VLA_Material_Miscreant,异端,外观
+Part_PS_VLA_Material_TheLeech,吸血鬼,皮肤 武器皮肤
+Part_PS_VLA_Rail_01,弗拉多夫手枪导轨 01,准心范围扩散 -25%
+Part_PS_VLA_Rail_02,弗拉多夫手枪导轨 02,射速 +10%
+Part_PS_VLA_Rail_03,弗拉多夫手枪导轨 03,准心范围 -15%
+Part_PS_VLA_Rail_04,弗拉多夫手枪导轨 04,"每次射击射弹数 +1 准心范围扩散 +20%, 准心范围 +10%, 伤害 -20%"
+Part_PS_VLA_Rail_04_Firefly,弗拉多夫手枪导轨：萤火虫,萤火虫专属滑轨配件，每击射弹数+1，准心范围+10%，伤害-20%，精准度扩散+20%
+Part_PS_VLA_Scope_01,弗拉多夫手枪瞄准镜 01,机瞄
+Part_PS_VLA_Scope_02,弗拉多夫手枪瞄准镜 02,1.5倍 倍镜
+Part_PS_VLA_Scope_03,弗拉多夫手枪瞄准镜 03,2.2倍镜
+Part_PS_VLA_Scope_04,弗拉多夫手枪瞄准镜 04,4.0倍 倍镜
+Part_PS_VLA_Slide_01,弗拉多夫手枪配件 01,伤害 +10%
+Part_PS_VLA_Slide_02,弗拉多夫手枪配件 02,射速 +10%
+Part_PS_VLA_Slide_03,弗拉多夫手枪配件 03,"弹匣容量 +10% 准心范围 +10%, 伤害 -5%"
+Part_PS_VLA_SlideCap_01,弗拉多夫手枪滑套盖 01,
+Part_PS_VLA_SlideCap_03,弗拉多夫手枪滑套盖 03,
+Part_PS_VLA_Underbarrel_01,弗拉多夫手枪配件 01,"伤害 +5%, 额外射速 +25% 下挂枪管"
+Part_PS_VLA_Underbarrel_01_A,弗拉多夫手枪下挂 01 A,射速 +10%
+Part_PS_VLA_Underbarrel_02,弗拉多夫手枪下挂 02,射速 +5% 速射火箭弹
+Part_PS_VLA_Underbarrel_02_A,弗拉多夫手枪配件 02 A,疾速火箭弹匣 5发 速射火箭弹 弹匣
+Part_PS_VLA_Underbarrel_02_B,弗拉多夫手枪配件 02 B,疾速火箭弹匣 10发 速射火箭弹 弹匣
+Part_PS_VLA_Underbarrel_03,弗拉多夫手枪下挂 03,"弹匣容量 +10% 装有下挂式泰瑟枪，泰瑟枪将会每秒对敌人造成一定的伤害, 最多2个敌人"
+Part_PS_VLA_Underbarrel_TheLeech,吸血鬼,"弹匣容量 +10% 今天，一位新皇将会夺取王位。 装有下挂式泰瑟枪，泰瑟枪将会每秒对敌人造成一定的伤害, 最多4个敌人"
+Part_SG_Barrel_SpeakEasy,罗宾的召唤,每次射击弹丸数 +9，弹匣容量 +12
+Part_SG_Hyp_Barrel_01,通敌者,
+Part_SG_Hyp_Barrel_01_A,霰弹枪枪管附件 01 A,"每次射击射弹数 +35% 准心范围扩散 +15%, 准心范围 +10%, 伤害 -5%"
+Part_SG_Hyp_Barrel_01_B,霰弹枪枪管附件 01 B,射速 +10%
+Part_SG_Hyp_Barrel_01_C,霰弹枪枪管附件 01 C,射速 +10%
+Part_SG_Hyp_Barrel_02,极简者,
+Part_SG_Hyp_Barrel_02_A,霰弹枪枪管附件 02 A,伤害 +10%
+Part_SG_Hyp_Barrel_02_B,霰弹枪枪管附件 02 B,"每次射击射弹数 +35% 准心范围扩散 +15%, 准心范围 +10%, 伤害 -5%"
+Part_SG_Hyp_Barrel_02_C,霰弹枪枪管附件 02 C,"伤害 +10%,近战伤害 +60%"
+Part_SG_Hyp_Barrel_03,外包商,
+Part_SG_Hyp_Barrel_03_A,霰弹枪枪管附件 03 A,伤害 +10%
+Part_SG_Hyp_Barrel_03_A_Iceburger,霰弹枪枪管附件：冰堡包,伤害 +10% 冰堡包专用枪管配件
+Part_SG_Hyp_Barrel_03_B,霰弹枪枪管附件 03 B,准心范围 -7.5%
+Part_SG_Hyp_Barrel_03_C,霰弹枪枪管附件 03 C,准心范围 -7.5%
+Part_SG_Hyp_Barrel_Brick,面部穿孔机,伤害 -50% 管好你的铁臂杰克  射击的子弹视为近战伤害，受近战属性加成。
+Part_SG_Hyp_Barrel_ConferenceCall,电话会议,准心范围 +25% 干脆一次性呼叫所有人算了  弹片为5块，命中敌人后向两边散射
+Part_SG_Hyp_Barrel_Convergence,收敛,装弹时间-23.1% ，伤害+80% 到达峰顶之时，你会发现你们是无比的团结。1弹耗3弹片，弹道速度极快
+Part_SG_Hyp_Barrel_Convergence_Epic,重聚（紫）,装弹时间-23.1% ，伤害+80% 嗨，伙计们！我回来了！ 1弹耗3弹片，弹道速度极快
+Part_SG_Hyp_Barrel_ETECH,宿主,"溅射伤害半径 +300, 弹匣容量 +20% 异形枪管"
+Part_SG_Hyp_Barrel_ETECH_A,霰弹枪枪管附件 A,"溅射伤害半径 +20%, 装弹时间 -10% 异形枪管专属枪管配件"
+Part_SG_Hyp_Barrel_ETECH_Fearmonger,恐惧散布者,溅射伤害半径+100 弹匣容量+40% 伤害-45% 我只能控制自己的恐惧，无法掌控他人的恐惧。异形枪管，一次发射4颗小型飞弹，呈星形扩散聚拢前进，每次射击消耗2弹药
+Part_SG_Hyp_Barrel_ETECH_Fearmonger_A,霰弹枪枪管附件：恐惧散布者,元素伤害+10% 弹匣容量+10% 恐惧散布者专用枪管配件
+Part_SG_Hyp_Barrel_Firecracker,爆竹,伤害+300% 噢…啊 高散射 弹片爆炸形态为爱心
+Part_SG_Hyp_Barrel_Guardian,护卫者4N631,装填时间 -25%，每次射击弹丸数 +9，射速 -67%
+part_sg_hyp_barrel_hearbreaker,负心汉,准心范围-25% 伤害+30%  准心范围扩散+100% 我的热情，好像一把火… 8弹片，打出呈心形的子弹，四属性【二代碎心者】
+Part_SG_Hyp_Barrel_HeartBreaker,负心汉,精准度 -25%，伤害 +200%，准心扩散 +100%
+Part_SG_Hyp_Barrel_IceBurger,冰堡包,溅射伤害半径+200，准心范围-25%，伤害+100%，横向、纵向后坐力-35% 90%的味道在面包下面。发出火焰激光线弹道，分裂出冰冻汉堡炸弹
+Part_SG_Hyp_Barrel_MeltFacer,熔脸者,纵向后坐力 -10%，准心范围 +15% 融化掉了   子弹附带冰属性，暴击可以冰冻敌人
+Part_SG_Hyp_Barrel_Phebert,费博特,"准心范围 -75%, 伤害 +600%, 弹匣容量 +40% 快得离谱。  高额伤害加成。"
+Part_SG_Hyp_Barrel_Redistributor,头脑风暴者,"准心范围 +35%, 纵向后坐力幅度 +10% 让我们集思广益。  攻击敌人会使附近其他敌人与其形成链接造成持续高频电属性伤害"
+Part_SG_Hyp_Barrel_Reflux,逆流,伤害+75%，纵向后坐力 +10%，准心范围 +25% 烧起来吧。  攻击敌人会使附近其他敌人与其形成链接造成持续高频腐蚀属性伤害
+Part_SG_Hyp_Barrel_SlowHand,慢手,溅射伤害半径+280元素几率+25% 纵向后坐力-15% 弹匣容量+25% 伤害-18% （异形枪管）慢慢来，甜心… 水平弹道，击中敌人后短时间会爆炸【二代同名武器】
+Part_SG_Hyp_Barrel_TheButcher,屠夫,"纵向后坐力幅度 -60%, 精准度扩散 -50%, 伤害 +50%，准心范围 +30% 小鲜肉  高射速，低散布，弹片只有3块，攻击有几率回复子弹到弹匣"
+Part_SG_Hyp_Body_01,霰弹枪枪身 01,不！可！移！除！
+Part_SG_Hyp_Body_01_A,霰弹枪配件 01 A,"武器护盾值 +25%, 暴击伤害 +10%"
+Part_SG_Hyp_Body_01_B,霰弹枪配件 01 B,准心范围 -7.5%
+Part_SG_Hyp_Body_01_C,霰弹枪配件 01 C,装弹时间 -10%
+Part_SG_Hyp_Ele_Corr,霰弹枪元素,腐蚀
+Part_SG_Hyp_Ele_Cryo,霰弹枪元素：冰冻,冰冻
+Part_SG_Hyp_Ele_Fire,霰弹枪元素：燃烧,燃烧
+Part_SG_Hyp_Ele_Radiation,霰弹枪元素：辐射,辐射
+Part_SG_Hyp_Ele_Shock,霰弹枪元素：电击,电击
+Part_SG_Hyp_Foregrip_01,霰弹枪前握把 01,"武器晃动 -30%, 伤害 +5%"
+Part_SG_Hyp_Foregrip_02,霰弹枪前握把 02,"射速 +5%, 弹匣容量 +35% 伤害 -5%, 准心范围 +10%"
+Part_SG_Hyp_Foregrip_03,霰弹枪前握把 03,"武器护盾值 +15%, 伤害 +5%"
+Part_SG_Hyp_Foregrip_04,霰弹枪前握把 04,"纵向后坐力幅度 -30%, 准心范围 -5%"
+Part_SG_Hyp_Grip_01,霰弹枪握把 01,"射击弹耗+1 准心范围 -1%, 伤害 -30%, 准心范围扩散 +25%"
+Part_SG_Hyp_Grip_02,霰弹枪握把 02,"暴击伤害 +10%, 伤害 +5%"
+Part_SG_Hyp_Grip_03,霰弹枪握把 03,"纵向后坐力幅度 -15%, 装弹时间 -5%"
+Part_SG_Hyp_Grip_04,霰弹枪握把 04,"武器晃动 -30%, 射速 +5%"
+Part_SG_Hyp_Mag_01,霰弹枪弹匣 01,8 弹匣
+Part_SG_Hyp_Mag_02,霰弹枪弹匣 02,10 弹匣 伤害 -10%
+Part_SG_Hyp_Mag_03,霰弹枪弹匣 03,6 弹匣 伤害+10%
+Part_SG_Hyp_Material_01_Common,霰弹枪外观（普通）,皮肤 白装 武器皮肤
+Part_SG_Hyp_Material_02_UnCommon,霰弹枪外观（罕见）,皮肤 绿装 武器皮肤
+Part_SG_Hyp_Material_03_Rare,霰弹枪外观（稀有）,皮肤 蓝装 武器皮肤
+Part_SG_Hyp_Material_04_Epic,烟火,皮肤 紫装 武器皮肤
+Part_SG_Hyp_Material_Brick,面部穿孔机,皮肤 武器皮肤
+Part_SG_Hyp_Material_ConferenceCall,电话会议,皮肤 武器皮肤
+Part_SG_Hyp_Material_Convergence,收敛,外观
+Part_SG_Hyp_Material_Fearmonger,恐惧散布者,外观
+Part_SG_Hyp_Material_Guardian,护卫者4N631,外观
+Part_SG_Hyp_Material_HeartBreaker,负心汉,外观
+Part_SG_Hyp_Material_IceBurger,冰堡包,外观
+Part_SG_Hyp_Material_MeltFacer,熔脸者,外观
+Part_SG_Hyp_Material_Phebert,费博特,皮肤 武器皮肤
+Part_SG_Hyp_Material_Redistributor,头脑风暴者,皮肤 武器皮肤
+Part_SG_Hyp_Material_Reflux,逆流,外观
+Part_SG_Hyp_Material_SlowHand,慢手,外观
+Part_SG_Hyp_Material_TheButcher,屠夫,皮肤 武器皮肤
+Part_SG_Hyp_Scope_01,霰弹枪瞄准镜 01,2.7倍 倍镜
+Part_SG_Hyp_Scope_02,霰弹枪瞄准镜 02,2.2倍 倍镜 隐藏式，开镜弹出，两侧挡板三角准心
+Part_SG_Hyp_Scope_03,霰弹枪瞄准镜 03,1.5倍 倍镜 圆圈
+Part_SG_Hyp_Shield_01,霰弹枪配件 01,基础护盾，瞄准时自动打开 武器生成护盾吸收伤害
+Part_SG_Hyp_Shield_02,霰弹枪配件 02,创世护盾，瞄准时自动打开 护盾吸收所有伤害全部转化为武器弹匣中的子弹
+Part_SG_Hyp_Shield_03,霰弹枪配件 03,增伤护盾 ，瞄准时自动打开 护盾吸收所有伤害短时间内提升武器伤害
+Part_SG_Hyp_Shield_04,霰弹枪配件 04,重定向护盾 ，瞄准时自动打开 护盾吸收所有伤害并将其反弹给攻击者
+Part_SG_Hyp_Slowhand_ETECH_A,霰弹枪枪管附件：慢手,"溅射伤害半径 +20%, 装弹时间 -10% （异形枪管配件）慢手专用枪管配件"
+Part_SG_JAK_Barrel_01,猎枪,每次射击射弹数 +7 细管
+Part_SG_JAK_Barrel_01_A,雅各布斯霰弹枪枪管附件 01 A,每次射击射弹数 +35% 准心范围扩散+15% 准心范围+10% 伤害-5%
+Part_SG_JAK_Barrel_01_B,雅各布斯霰弹枪枪管附件 01 B,
+Part_SG_JAK_Barrel_01_B_Stat,雅各布斯霰弹枪枪管附件 01 B,"射速 +10%, 近战伤害 +60%"
+Part_SG_JAK_Barrel_01_C,雅各布斯霰弹枪枪管附件 01 C,"射速 +10%, 近战伤害 +60%"
+Part_SG_JAK_Barrel_02,马车,每次射击射弹数 +8 双管
+Part_SG_JAK_Barrel_02_A,雅各布斯霰弹枪枪管附件 02 A,装弹时间 -10%
+Part_SG_JAK_Barrel_02_B,雅各布斯霰弹枪枪管附件 02 B,伤害 +10%
+Part_SG_JAK_Barrel_02_C,雅各布斯霰弹枪枪管附件 02 C,"装弹时间 -10%, 每次射击射弹数 +50% 准心范围 +10%, 伤害 -20%, 准心范围扩散 +20%"
+Part_SG_JAK_Barrel_03,长途骑手,每次射击射弹数 +7 单粗管
+Part_SG_JAK_Barrel_03_A,雅各布斯霰弹枪枪管附件 03 A,准心范围 -7.5%
+Part_SG_JAK_Barrel_03_B,雅各布斯霰弹枪枪管附件 03 B,"伤害 +10%, 近战伤害 +60%"
+Part_SG_JAK_Barrel_03_C,雅各布斯霰弹枪枪管附件 03 C,准心范围 -7.5%
+Part_SG_JAK_Barrel_Dakota,达科他,每次射击的射弹数+7 弹匣容量 +1 法网恢恢。 连发，无属性，随机打出电、火属性超高伤害
+Part_SG_JAK_Barrel_Garcia,加西亚家族,每次射击射弹数 +9 木仓木仓   多弹片
+Part_SG_JAK_Barrel_Hellwalker,地狱行者,每次射弹数+10 装弹时间-20% 伤害+20% 准心范围扩散+75% 纵向后坐力+22% 每击热量+900% 我们的恶魔们，你们时辰已到  必带极速前缀 面板和配件固定 必为火属性 打出组成五角星状的弹片 开枪时有特殊音效
+Part_SG_JAK_Barrel_JabberBeefcake,,"准心范围 -20%, 每次射击射弹数 +4，伤害 -10%"
+Part_SG_JAK_Barrel_Mod_Sledge,超级斯莱奇,纵向后坐力幅度-15% 射速-15%
+Part_SG_JAK_Barrel_Nimble,敏捷杰克,每次射击射弹数 +7 暴击伤害+100% 伤害+45% 准心范围 +30% 杰克小子，灵敏无比，杰克小子，脚下生风，杰克小子，轻轻一跃，消灭疯子  在空中准心范围提高到100%。
+Part_SG_JAK_Barrel_OnePunch,单泵笨蛋,"装弹时间 -20%, 每次射击射弹数 + 1, 准心范围 -75%, 伤害 +1100% 我发誓以前从没发生过那样的情况。  50%几率开火时不消耗子弹，伤害极高，主弹夹只有一发子弹。"
+Part_SG_JAK_Barrel_Sledge,斯莱奇散弹枪,"伤害 +60%, 弹匣容量 +12，准心范围 +75%, 纵向后坐力幅度 +22% 传说（依然）活着。  4发快速连射"
+part_sg_jak_barrel_speakeasy,罗宾的召唤,每次射击的射弹数+9 弹匣容量 +12 你不是他吗？  多弹片，每个弹片暴击时会返还1颗子弹到弹匣，并生成1颗跳弹
+Part_SG_JAK_Barrel_Splinter,分裂者,每次射击的射弹数+7 通常来说第一个是最难的。 多弹片，每个弹片暴击时会生成1颗跳弹
+Part_SG_JAK_Barrel_TheCure,治愈,每次射击的射弹数+9 伤害 +40% 接种疫苗可以拯救生命 抱歉 我不是开玩笑 这是事实  两连发 射弹随元素加成
+Part_SG_JAK_Barrel_TidalWave,潮汐波,"暴击伤害 +65%, 伤害 +30% 躲避浪潮吧，兄弟！  12个弹片，弹道为2×6的矩形，子弹是紫色的能量球，呈波浪型前进且可以反弹，至多3次。"
+Part_SG_JAK_Barrel_TKWave,T.K波动,"暴击伤害 +45%, 伤害 +50% 与浪潮同行吧，兄弟！  打出六个蓝色大球，并排波浪型前进，遇到墙壁反弹，电属性。"
+Part_SG_JAK_Body,雅各布斯霰弹枪枪身,不！可！移！除！
+Part_SG_JAK_Bolt_01,雅各布斯霰弹枪枪机 01,装弹时间 -10%
+Part_SG_JAK_Bolt_02,雅各布斯霰弹枪枪机 02,伤害 +10%
+Part_SG_JAK_Bolt_03,雅各布斯霰弹枪枪机 03,准心范围 -7.5%
+Part_SG_JAK_Bolt_04,雅各布斯霰弹枪枪机 04,暴击伤害 +10%
+Part_SG_JAK_Bolt_05,雅各布斯霰弹枪枪机 05,"每次射击射弹数 +35% 准心范围扩散 +15%, 准心范围 +10%, 伤害 -5%"
+Part_SG_JAK_Foregrip_01,雅各布斯霰弹枪前握把 01,"武器晃动 -30%, 纵向后坐力幅度 -30%"
+Part_SG_JAK_Foregrip_02,雅各布斯霰弹枪前握把 02,"横向后坐力幅度 -15%, 射速 +5%"
+Part_SG_JAK_Foregrip_03,雅各布斯霰弹枪前握把 03,"纵向后坐力幅度 -30%, 暴击伤害 +10%"
+Part_SG_JAK_Foregrip_04,雅各布斯霰弹枪前握把 04,"每次射击射弹数 +15% 准心范围扩散 +15%, 准心范围 +4.5%, 伤害 -5%"
+Part_SG_JAK_Foregrip_05,雅各布斯霰弹枪前握把 05,"武器晃动 -30%, 伤害 +5%"
+Part_SG_JAK_Heat_Wave,火属性,
+Part_SG_JAK_IronSight,雅各布斯霰弹枪配件,机械瞄具
+Part_SG_JAK_Mag_01,雅各布斯霰弹枪弹匣 01,无弹匣
+Part_SG_JAK_Mag_02,雅各布斯霰弹枪弹匣 02,"12 弹匣, 伤害 -10%"
+Part_SG_JAK_Mag_03,雅各布斯霰弹枪弹匣 03,8 弹匣
+Part_SG_JAK_Mag_04,雅各布斯霰弹枪弹匣 04,"6 弹匣, 伤害 +10%"
+Part_SG_JAK_Mag_HellWalker,雅各布斯霰弹枪弹匣：地狱行者,"弹匣容量 +3, 伤害 +10%"
+Part_SG_JAK_Material_01_Common,雅各布斯霰弹枪外观（普通）,皮肤 白装 武器皮肤
+Part_SG_JAK_Material_02_UnCommon,雅各布斯霰弹枪外观（罕见）,皮肤 绿装 武器皮肤
+Part_SG_JAK_Material_03_Rare,雅各布斯霰弹枪外观（稀有）,皮肤 蓝装 武器皮肤
+Part_SG_JAK_Material_04_VeryRare,雅各布斯霰弹枪外观（史诗）,皮肤 紫装 武器皮肤
+Part_SG_JAK_Material_Dakota,达科他,外观
+Part_SG_JAK_Material_Fakobs,次品,外观
+Part_SG_JAK_Material_Fingerbiter,咬指者,皮肤 武器皮肤
+Part_SG_JAK_Material_Garcia,加西亚家族,皮肤 武器皮肤
+Part_SG_JAK_Material_Hellwalker,地狱行者,皮肤 武器皮肤
+Part_SG_JAK_Material_LGD_Sledge,斯莱奇（超级）霰弹枪,皮肤 武器皮肤
+Part_SG_JAK_Material_Nimble,敏捷杰克,皮肤 武器皮肤
+Part_SG_JAK_Material_OnePunch,单泵笨蛋,皮肤 武器皮肤
+Part_SG_JAK_Material_SpeakEasy,罗宾的召唤,外观
+Part_SG_JAK_Material_Splinter,分裂者,外观
+Part_SG_JAK_Material_TheCure,治愈,外观
+Part_SG_JAK_Material_Typhon,,皮肤 武器皮肤
+Part_SG_JAK_Normal_Wave,无属性,
+Part_SG_JAK_Scope_01,雅各布斯霰弹枪瞄准镜 01,
+Part_SG_JAK_Scope_02,雅各布斯霰弹枪瞄准镜 02,1.5x
+Part_SG_JAK_Scope_03,雅各布斯霰弹枪瞄准镜 03,3.5x
+Part_SG_JAK_Shock_Wave,电属性,
+Part_SG_JAK_Stock_01,雅各布斯霰弹枪枪托 01,"武器晃动-30%, 装弹时间 -5%"
+Part_SG_JAK_Stock_01_A,雅各布斯霰弹枪枪托附件 01 A,准心范围 -7.5%
+Part_SG_JAK_Stock_02,雅各布斯霰弹枪枪托 02,"横向后坐力幅度 -30%, 准心范围 -10%"
+Part_SG_JAK_Stock_02_A,雅各布斯霰弹枪枪托附件 02 A,纵向后坐力幅度 -25%
+Part_SG_JAK_Stock_03,雅各布斯霰弹枪枪托 03,"横向后坐力幅度 -30%, 纵向后坐力幅度 -15%"
+Part_SG_JAK_Stock_03_A,雅各布斯霰弹枪枪托附件 03 A,装弹时间 -10%
+Part_SG_JAK_Stock_04,雅各布斯霰弹枪枪托 04,"武器晃动-30%, 伤害 +5%"
+Part_SG_JAK_Stock_04_A,雅各布斯霰弹枪枪托附件 04 A,"每次射击射弹数 +35% 准心范围扩散 +15%, 准心范围 +10%, 伤害 -5%"
+Part_SG_JAK_Stock_05,雅各布斯霰弹枪枪托 05,"后坐力 -30%, 暴击伤害 +10%"
+Part_SG_JAK_Stock_05_A,雅各布斯霰弹枪枪托附件 05 A,伤害 +10%
+Part_SG_JAK_Trigger_01,雅各布斯霰弹枪扳机 01,装弹时间 -10%
+Part_SG_JAK_Trigger_02,雅各布斯霰弹枪扳机 02,伤害 +10%
+Part_SG_JAK_Trigger_03,雅各布斯霰弹枪扳机 03,暴击伤害 +10%
+Part_SG_JAK_Trigger_Dakota,达科他,暴击伤害 +10% 伤害 +50%
+Part_SG_JAK_Trigger_Fakobs,杂毛   白,"装弹时间 -25%, 伤害 +43%  准心范围 +70% 100%正宗法克布斯。 子弹出膛就像下掉落（砸脚面），暴击时会生成1颗跳弹"
+Part_SG_JAK_Trigger_Fingerbiter,咬指者,"装弹时间 -25%, 每次射击射弹数 +50%, 伤害 +43%  准心范围 +70% 我猜你肯定对我的绷带感到好奇。 多弹片，子弹带弹射，射弹速度较慢，跳跃加精准"
+Part_SG_JAK_Trigger_Hellwalker,地狱行者,装弹时间 -10%
+Part_SG_JAK_Trigger_SpeakEasy,罗宾的召唤,"装弹时间 -10%, 伤害 +25%"
+Part_SG_JAK_Trigger_Splinter,分裂者,暴击伤害 +10%
+Part_SG_MAL_Barrel_01,回旋加速器,
+Part_SG_MAL_Barrel_01_A,马里旺霰弹枪枪管附件 01 A,射速+10%
+Part_SG_MAL_Barrel_01_B,马里旺霰弹枪枪管附件 01 B,射速+10%
+Part_SG_MAL_Barrel_01_C,马里旺霰弹枪枪管附件 01 C,充能时间 -20%
+Part_SG_MAL_Barrel_02,冲击波,武器晃动 -20%
+Part_SG_MAL_Barrel_02_A,马里旺霰弹枪枪管附件 02 A,弹道速度 +30%
+Part_SG_MAL_Barrel_02_B,马里旺霰弹枪枪管附件 02 B,伤害 +10%
+Part_SG_MAL_Barrel_02_C,马里旺霰弹枪枪管附件 02 C,伤害 +10%
+Part_SG_MAL_Barrel_03,终结者,
+Part_SG_MAL_Barrel_03_A,马里旺霰弹枪枪管附件 03 A,元素伤害 +10%
+Part_SG_MAL_Barrel_03_B,马里旺霰弹枪枪管附件 03 B,元素伤害 +10%
+Part_SG_MAL_Barrel_03_C,马里旺霰弹枪枪管附件 03 C,准心范围 -7.5%
+Part_SG_MAL_Barrel_Antler,吊灯,溅射伤害半径+210  弹匣容量+50%   准心范围+50%   (异形枪管) 撑不过今晚。  蓄能，4弹片，可弹射一次，命中产生爆炸
+Part_SG_MAL_Barrel_Antler_A,马里旺霰弹枪枪管附件 A,"弹道速度 +30%, 元素几率 +15%   (异形枪管配件) 吊灯专属枪管配件"
+Part_SG_MAL_Barrel_BlindBandit,盲眼贤者,武器晃动-20% 伤害 +125% 武器晃动-20% 监狱的种类可不止一种。对敌人造成伤害时，会对其施加8秒的回音减益效果。击杀受回音效果影响的敌人后，会朝附近敌人射出一发炮弹。
+Part_SG_MAL_Barrel_BlindBandit_Epic,盲眼强盗（紫）,武器晃动-20% 伤害 +125% 武器晃动-20% 我已经看透你了。对敌人造成伤害时，会对其施加8秒的回音减益效果。击杀受回音效果影响的敌人后，会朝附近敌人射出一发炮弹。
+Part_SG_MAL_Barrel_DeathGrip,沃斯克的死亡之握,弹匣容量+6，伤害+150%， 死亡对于它而言是一种归宿。主要攻击发射6颗能量球持续攻击中心区域的敌人 次要攻击发射一个飞盘 产生一个奇点将敌人拉向中心 射程较短
+Part_SG_MAL_Barrel_ETech,入侵者,"溅射伤害半径 +210, 弹匣容量 +50%"
+Part_SG_MAL_Barrel_ETech_A,马里旺霰弹枪枪管附件外星科技 A,"弹道速度 +30%, 元素几率 +15%"
+Part_SG_MAL_Barrel_Frequency,频率,武器晃动-20% 纵向后坐力幅度 -50% 武器晃动-20% 赫兹太棒了。  蓄能，打出冲击波，可穿透，有距离限制。造成击杀短时间内增加射击次数
+Part_SG_MAL_Barrel_Insider,内部人士,溅射伤害半径+210 伤害+25% 弹匣容量+50%   (异形枪管) 跑得过初一 躲不过十五。免充能，一次射出5发光球状子弹2发弹耗，射弹速度较慢弹道，子弹可穿透射击（有自伤）
+Part_SG_MAL_Barrel_Insider_A,马里旺霰弹枪枪管附件：内部人士,"每次射击射弹数 +1, 弹道速度 +30%，溅射伤害半径 +20%  (异形枪管配件) 内部人士专属枪管配件"
+Part_SG_MAL_Barrel_Mouthpiece2,精神杀手,"武器晃动 -20%, 伤害 +17% 你不能感到恐惧。恐惧是精神杀手。  子弹呈声波状"
+Part_SG_MAL_Barrel_Recursion,弹射循环,"准心范围 -75%, 伤害 +500%, 弹匣容量 +20%   （异形枪管） 有关说明，请参见绿色说明 有关说明，请参见红色说明  一次3弹耗，子弹击中地面或墙面后向附近敌人弹射,弹射子弹自动追踪"
+Part_SG_MAL_Barrel_Shriek,咆哮恶魔,伤害 +800% 只要声音足够高，足够尖锐，足够响亮，那就算是尖叫。  蓄力造成以自身为中心的范围属性伤害，会对自己也造成伤害。
+Part_SG_MAL_Barrel_TheNothing,虚无,武器晃动-20% 伤害+400% 准心范围+25% 千疮百孔 长充能时间 发射激光后周围密集多次爆炸
+Part_SG_MAL_Barrel_Trev,特雷弗终结者,"溅射伤害半径 +75, 伤害 +110%, 弹匣容量 +3 你肯定会喜欢特雷弗的 免充能，一次瞬间射出六发子弹，均为光球状"
+Part_SG_MAL_Barrel_Wisp,鬼火,伤害 +700% 有人说它可以引领你走向你的命运  发射一个缓慢的巨大电球 移动时放出闪电伤害附近敌人 碰到敌人穿过 碰到墙体消失。
+Part_SG_MAL_Body,马里旺霰弹枪枪身,不！可！移！除！
+Part_SG_MAL_Body_A,马里旺霰弹枪配件 A,准心范围-7.5%
+Part_SG_MAL_Body_B,马里旺霰弹枪配件 B,元素伤害+10%
+Part_SG_MAL_Body_C,马里旺霰弹枪配件 C,充能持续时间-20%
+Part_SG_MAL_Elemental_Primary_Corr,马里旺霰弹枪元素,腐蚀
+Part_SG_MAL_Elemental_Primary_Cryo,马里旺霰弹枪元素：冰冻,冰冻
+Part_SG_MAL_Elemental_Primary_Fire,马里旺霰弹枪元素：燃烧,火焰
+Part_SG_MAL_Elemental_Primary_Radiation,马里旺霰弹枪元素：辐射,辐射
+Part_SG_MAL_Elemental_Primary_Shock,马里旺霰弹枪元素：电击,电击
+Part_SG_MAL_Elemental_Secondary_Corr,马里旺霰弹枪配件,腐蚀
+Part_SG_MAL_Elemental_Secondary_Cryo,马里旺霰弹枪配件,冰冻
+Part_SG_MAL_Elemental_Secondary_Fire,马里旺霰弹枪配件,火焰
+Part_SG_MAL_Elemental_Secondary_Radiation,马里旺霰弹枪配件,辐射
+Part_SG_MAL_Elemental_Secondary_Shock,马里旺霰弹枪配件,电击
+Part_SG_MAL_Grip_01,马里旺霰弹枪握把 01,"充能时间 -10%, 准心范围 -10%"
+Part_SG_MAL_Grip_02,马里旺霰弹枪握把 02,射击子弹数+1 装弹时间-5% 准心范围扩散+25% 准心范围+10% 伤害-30% 子弹消耗+1（可将枪管射弹数翻倍）
+Part_SG_MAL_Grip_03,马里旺霰弹枪握把 03,"弹道速度 +15%, 伤害 +5%"
+Part_SG_MAL_Grip_04,马里旺霰弹枪握把 04,"武器晃动 -30%, 射速 +5%"
+Part_SG_MAL_Grip_05,马里旺霰弹枪握把 05,"纵向后坐力幅度-30%, 每次射击射弹数+15% 准心范围+10% 伤害-5% 准心范围扩散+15%"
+Part_SG_MAL_Magazine_01,马里旺霰弹枪弹匣 01,6 弹匣 伤害 +10%
+Part_SG_MAL_Magazine_02,马里旺霰弹枪弹匣 02,12 弹匣 伤害 -10%
+Part_SG_MAL_Magazine_03,马里旺霰弹枪弹匣 03,9 弹匣
+Part_SG_MAL_Magazine_Deathgrip,马里旺霰弹枪弹匣,9 弹匣 沃斯克的死亡之握专用   次要攻击发射一个飞盘，产生一个奇点将敌人拉向中心，奇点弹药每6秒充能一次
+Part_SG_MAL_Material_01_Common,马里旺霰弹枪外观（普通）,皮肤 白装 武器皮肤
+Part_SG_MAL_Material_02_UnCommon,马里旺霰弹枪外观（罕见）,皮肤 绿装 武器皮肤
+Part_SG_MAL_Material_03_Rare,马里旺霰弹枪外观（稀有）,皮肤 蓝装 武器皮肤
+Part_SG_MAL_Material_04_VeryRare,马里旺霰弹枪外观（史诗）,皮肤 紫装 武器皮肤
+Part_SG_MAL_Material_Antler,吊灯,外观
+Part_SG_MAL_Material_BlindBandit,盲眼强盗,外观
+Part_SG_MAL_Material_DeathGrip,沃斯克的死亡之握,外观
+Part_SG_MAL_Material_Frequency,频率,外观
+Part_SG_MAL_Material_Insider,内部人士,外观
+Part_SG_MAL_Material_Mouthpiece2,精神杀手,皮肤 武器皮肤
+Part_SG_MAL_Material_Recursion,射弹循环,皮肤 武器皮肤
+Part_SG_MAL_Material_Shriek,咆哮恶魔,皮肤 武器皮肤
+Part_SG_MAL_Material_TheNothing,虚无,外观
+Part_SG_MAL_Material_Trev,特雷弗终结者,皮肤 武器皮肤
+Part_SG_MAL_Material_Wisp,鬼火,皮肤 武器皮肤
+Part_SG_MAL_Scope_01,马里旺霰弹枪瞄准镜 01,机瞄
+Part_SG_MAL_Scope_02,马里旺霰弹枪瞄准镜 02,1.8x
+Part_SG_MAL_Scope_03,马里旺霰弹枪瞄准镜 03,1.5x 倒三角
+Part_SG_MAL_Scope_04,马里旺霰弹枪瞄准镜 04,2.2x
+Part_SG_MAL_Stock_01,马里旺霰弹枪枪托 01,装弹时间-5% 弹匣容量+2 伤害-5% 准心范围+10%
+Part_SG_MAL_Stock_02,马里旺霰弹枪枪托 02,"武器晃动 -30%, 准心范围 -10%"
+Part_SG_MAL_Stock_03,马里旺霰弹枪枪托 03,"纵向后坐力幅度 -30%, 射速 +5%"
+Part_SG_MAL_Stock_04,马里旺霰弹枪枪托 04,"元素伤害 +10%, 充能时间 -10%"
+Part_SG_TED_Barrel_01,泰迪尔霰弹枪枪管 01,
+Part_SG_TED_Barrel_01_A,泰迪尔霰弹枪枪管附件 01 A,伤害 +10%
+Part_SG_TED_Barrel_01_B,泰迪尔霰弹枪枪管附件 01 B,"每次射击射弹数 +35% 准心范围扩散 +15%, 准心范围 +10%, 伤害 -5%"
+Part_SG_TED_Barrel_01_C,泰迪尔霰弹枪枪管附件 01 C,"溅射伤害半径 +20%, 伤害 +10% 投掷武器后，对射击目标造成2倍伤害。When Thrown project a target that double explosion"
+Part_SG_TED_Barrel_02,泰迪尔霰弹枪枪管 02,
+Part_SG_TED_Barrel_02_A,泰迪尔霰弹枪枪管附件 02 A,准心范围 -7.5%
+Part_SG_TED_Barrel_02_B,泰迪尔霰弹枪枪管附件 02 B,射速 +10% 投掷武器后，武器将疯狂射击，直到弹药用尽。When Thrown shoot wildy
+Part_SG_TED_Barrel_02_C,泰迪尔霰弹枪枪管附件 02 C,射速 +10%
+Part_SG_TED_Barrel_03,泰迪尔霰弹枪枪管 03,弹匣容量 +2
+Part_SG_TED_Barrel_03_A,泰迪尔霰弹枪枪管附件 03 A,准心范围 -7.5%
+Part_SG_TED_Barrel_03_B,泰迪尔霰弹枪枪管附件 03 B,"每次射击射弹数 +35%, 弹匣容量 +2 伤害 -5%, 准心范围扩散 +15%, 准心范围 +10%"
+Part_SG_TED_Barrel_03_C,泰迪尔霰弹枪枪管附件 03 C,准心范围 -7.5% 投掷武器后，生成多个子武器进行射击
+Part_SG_TED_Barrel_Anarchy,大混乱,叠起来...叠起来 每次自动装弹或击杀赋予30%伤害 并降低精准 可叠加10次
+Part_SG_TED_Barrel_Brightside,光明一面,伤害 +60% 我感觉要挂了。 扔出后爆炸分裂出冰腐蚀辐射火4属性漂浮的枪，打空剩余弹匣后爆炸。
+Part_SG_TED_Barrel_ETECH,上古爆破,"弹匣容量 +4, 溅射伤害半径 +300 异形枪管    抛物线弹道"
+Part_SG_TED_Barrel_ETECH_A,泰迪尔霰弹枪枪管附件 A,"溅射伤害半径 +20%, 弹匣容量 +10% 异性枪管配件"
+Part_SG_TED_Barrel_FriendZone,疯精寻梦枪,"元素伤害 +100%, 暴击伤害 +40%, 伤害 +15% 一切尽在你脑中  （保持距离。）"
+Part_SG_TED_Barrel_Horizon,地平线,伤害 +110% 你不能走，她不会让你走的 投掷后，武器将投射一个目标，可以通过射击该目标来制造一个奇点并将之引爆
+Part_SG_TED_Barrel_Omen,火焰欺诈,每次射击射弹数+8 伤害+25% VILL 永远不要对怪物置之不理 投掷后可自动追踪并射击敌人
+Part_SG_TED_Barrel_Polybius,波力比阿斯,纵向后坐力幅度 -85% 横向后坐力幅度 -85% 伤害+15% 准心范围+40% 21.11.33.14.24.42  一次四单片，前发横向排列，后4发竖向排列，然后循环
+Part_SG_TED_Barrel_SacrificialLamb,牺牲品,每次射击射弹数+6 伤害+25% Kali Ma ShaKti de 投掷武器爆炸后 回复玩家投掷武器造成伤害25%的生命值
+Part_SG_TED_Barrel_Sludge,爬行死亡,"溅射伤害半径 +300, 弹匣容量 +4 伤害+175% 祗在人间徐行。两弹耗，可以把子弹射入地面，当武器换弹扔向敌人时，地面的子弹就会朝敌人飞行击中敌人"
+Part_SG_TED_Body,泰迪尔霰弹枪枪身,不！可！移！除！
+Part_SG_TED_Body_A,泰迪尔霰弹枪配件 A,溅射伤害半径 +20%
+Part_SG_TED_Body_B,泰迪尔霰弹枪配件 B,"弹匣容量 +10%, 伤害 +5% 准心范围 +10%"
+Part_SG_TED_Body_C,泰迪尔霰弹枪配件 C,伤害 +10%
+Part_SG_TED_Ele_Corr,泰迪尔霰弹枪元素,腐蚀
+Part_SG_TED_Ele_Cryo,泰迪尔霰弹枪元素：冰冻,冰冻
+Part_SG_TED_Ele_Fire,泰迪尔霰弹枪元素：燃烧,燃烧
+Part_SG_TED_Ele_Radiation,泰迪尔霰弹枪元素：辐射,辐射
+Part_SG_TED_Ele_Shock,泰迪尔霰弹枪元素：电击,电击
+Part_SG_TED_ForeGrip_01,泰迪尔霰弹枪前握把 01,"武器晃动 -30%, 射速 +5%"
+Part_SG_TED_Foregrip_02,泰迪尔霰弹枪前握把 02,"纵向后坐力幅度 -85%, 准心范围 -5%"
+Part_SG_TED_Foregrip_03,泰迪尔霰弹枪前握把 03,"溅射伤害半径 +20%, 伤害 +5%"
+Part_SG_TED_Foregrip_04,泰迪尔霰弹枪前握把 04,"每次射击射弹数 +50%, 伤害 +5% 准心范围 +4.5%, 准心范围扩散 +25%"
+Part_SG_TED_Foregrip_05,泰迪尔霰弹枪前握把 05,"横向后坐力幅度 -15%, 弹匣容量 +2 伤害 -5%, 准心范围 +10%"
+Part_SG_TED_Grip_01,泰迪尔霰弹枪握把 01,"横向后坐力幅度 -30%, 每次射击射弹数 +15% 准心范围 +10%，伤害 -5%, 准心范围扩散 +15%"
+Part_SG_TED_Grip_02,泰迪尔霰弹枪握把 02,射速 +5% 如果武器有分裂弹，则产生更多的分裂弹。Add more child proj if weapon has MIRV
+Part_SG_TED_Grip_03,泰迪尔霰弹枪握把 03,"纵向后坐力幅度 -15%, 弹匣容量 +2 伤害 -5%, 准心范围 +10%"
+Part_SG_TED_Grip_04,泰迪尔霰弹枪握把 04,"溅射伤害半径 +20%, 准心范围 -20%"
+Part_SG_TED_Grip_05,泰迪尔霰弹枪握把 05,"武器晃动 -30%, 伤害 +5%"
+Part_SG_TED_Mat_Twitch,超级主播,外观
+Part_SG_TED_Material_01_Common,泰迪尔霰弹枪外观（普通）,皮肤 白装 武器皮肤
+Part_SG_TED_Material_02_Uncommon,泰迪尔霰弹枪外观（罕见）,皮肤 绿装 武器皮肤
+Part_SG_TED_Material_03_Rare,泰迪尔霰弹枪外观（稀有）,皮肤 蓝装 武器皮肤
+Part_SG_TED_Material_04_VeryRare,替罪羔羊,皮肤 紫装 武器皮肤
+Part_SG_TED_Material_Anarchy,大混乱,外观
+Part_SG_TED_Material_Brightside,光明一面,外观
+Part_SG_TED_Material_FriendZone,疯精寻梦枪,皮肤 武器皮肤
+Part_SG_TED_Material_Horizon,地平线,皮肤 武器皮肤
+Part_SG_TED_Material_Omen,火焰欺诈,外观
+Part_SG_TED_Material_Polybius,波力比阿斯,皮肤 武器皮肤
+Part_SG_TED_Material_Sludge,爬行死亡,皮肤 武器皮肤
+Part_SG_TED_Scope_01,泰迪尔霰弹枪瞄准镜 01,双方框低倍瞄镜
+Part_SG_TED_Scope_02,泰迪尔霰弹枪瞄准镜 02,偏方型光学倍率瞄镜
+Part_SG_TED_Scope_03,泰迪尔霰弹枪瞄准镜 03,长方形低倍单片镜
+Part_SG_TED_Scope_04,泰迪尔霰弹枪瞄准镜 04,方形光学瞄镜
+Part_SG_TED_TypeMod_01,扔出后撞击引爆,扔出后撞击引爆 When thrown detonate on impacting enemy
+Part_SG_TED_TypeMod_02,扔出后粘住,扔出后粘住 When thrown stick
+Part_SG_TED_TypeMod_03,扔出后导向追踪目标,扔出后导向追踪目标 When thrown Home in
+Part_SG_TED_TypeMod_04,扔出后弹跳,扔出后弹跳 When thrown Bounce
+Part_SG_TOR_Barrel_Boring,咀嚼者,溅射伤害半径+275 伤害+40% 霰弹枢椎。发射一排爆炸三次的射线，造成溅射的燃烧伤害。
+part_sg_tor_barrel_shoveler,铁锹,露西尔，上帝给了我一份礼物。 1弹耗5弹片，会穿透目标，在所有经过的敌人身上附着粘弹。换弹爆炸。
+Part_SG_TOR_Material_Boring,打孔枪,皮肤 武器皮肤
+Part_SG_TOR_Material_Shocker,震击者,皮肤 武器皮肤
+Part_SG_TOR_Material_TheLob,大厅,皮肤 武器皮肤
+part_sg_tor_unique,破碎,弹头数量+5 大幅度降低单发伤害，变为多弹头武器
+Part_SG_Torgue_Barrel_01,大鸟,
+Part_SG_Torgue_Barrel_01_A,托格霰弹枪枪管附件 01 A,射速 +10%
+Part_SG_Torgue_Barrel_01_B,托格霰弹枪枪管附件 01 B,溅射伤害半径 +20%
+Part_SG_Torgue_Barrel_01_C,托格霰弹枪枪管附件 01 C,溅射伤害半径 +20%
+Part_SG_Torgue_Barrel_02,大棒,
+Part_SG_Torgue_Barrel_02_A,托格霰弹枪枪管附件 02 A,"每次射击射弹数 +35% 准心范围扩散 +15%, 准心范围 +10%, 伤害 -5%"
+Part_SG_Torgue_Barrel_02_B,托格霰弹枪枪管附件 02 B,伤害 +10%
+Part_SG_Torgue_Barrel_02_C,托格霰弹枪枪管附件 02 C,伤害 +10%
+Part_SG_Torgue_Barrel_03,大香肠,
+Part_SG_Torgue_Barrel_03_A,托格霰弹枪枪管附件 03 A,射弹速度 +30% 枪口制退器造型
+Part_SG_Torgue_Barrel_03_B,托格霰弹枪枪管附件 03 B,射弹速度 +30% 枪管排气孔造型
+Part_SG_Torgue_Barrel_03_C,托格霰弹枪枪管附件 03 C,准心范围 -7.5% 枪管加粗造型
+Part_SG_Torgue_Barrel_Balrog,打孔枪,"溅射伤害半径 +30%, 准心范围 -10%，装弹时间 +25% 这超出科学范畴了。射出3个走地圆形锯片 碰到墙体会反弹 造成小范围的溅射伤害"
+Part_SG_Torgue_Barrel_Brewha,黑色火焰,"溅射伤害半径 +300, 伤害 +180%, 弹匣容量 +8 一个少女点燃了蜡烛！ 抛物线弹道"
+Part_SG_Torgue_Barrel_ETech,突起,弹匣容量 +5 异形枪管 单发消耗4弹药 榴弹 爆炸后分裂3枚炸弹。
+Part_SG_Torgue_Barrel_ETech_A,托格霰弹枪枪管附件外星科技 A,"溅射伤害半径 +20%, 装弹时间 -10% 异形枪管配件"
+Part_SG_Torgue_Barrel_ETech_Shocker,震击者,伤害+25%  （异形枪管） 一切都要顺风顺水   惊喜！一枪三发能量球 一开始聚集随射程散开
+Part_SG_Torgue_Barrel_ETech_TheLob,大厅,伤害+80% 弹匣容量+8   （异形枪管） 一切都要顺风顺水。
+Part_SG_Torgue_Barrel_Flakker,高射炮,"溅射伤害半径 +175, 伤害 +200%，准心范围 +100% 炮轰一切  短暂延迟之后打出多次爆炸伤害"
+Part_SG_Torgue_Barrel_Redline,终点线,纵向后坐力幅度 -50%，准心范围 +65% 我就靠四分之一的弹夹活着。全自动粘弹散弹枪，射速较快。
+Part_SG_Torgue_Barrel_Shoveler,铁锹,
+Part_SG_Torgue_Barrel_Thumper,桑普兔,弹匣容量 +4，准心范围 +200% 潘多拉上最美好的地方。射出2枚炮弹往前跳弹，弹跳的次数越多伤害越高。
+Part_SG_Torgue_Body,托格霰弹枪枪身,不！可！移！除！
+Part_SG_Torgue_Body_A,托格霰弹枪配件 A,"每次射击射弹数 +35% 准心范围扩散 +15%, 准心范围 +10%, 伤害 -5%"
+Part_SG_Torgue_Body_B,托格霰弹枪配件 B,伤害 +10%
+Part_SG_Torgue_Body_CriticalThug,托格霰弹枪枪身：致命暴徒,致命暴徒专属主枪身
+Part_SG_Torgue_CriticalThug,致命暴徒,禁止在派对上放枪！  暴击伤害会弹射到附近的所有敌人。
+Part_SG_Torgue_Ele_Corr,托格霰弹枪元素,腐蚀
+Part_SG_Torgue_Ele_Cryo,托格霰弹枪元素：冰冻,冰冻
+Part_SG_Torgue_Ele_Fire,托格霰弹枪元素：燃烧,燃烧
+Part_SG_Torgue_Ele_Radiation,托格霰弹枪元素：辐射,辐射
+Part_SG_Torgue_Ele_Shock,托格霰弹枪元素：电击,电击
+Part_SG_Torgue_Foregrip_01,托格霰弹枪前握把 01,"纵向后坐力幅度 -30%, 射速 +5% 垂直握把造型"
+Part_SG_Torgue_Foregrip_02,托格霰弹枪前握把 02,"弹匣容量 +10%，准心范围 +10%, 伤害 -0.3% 类直角前握把造型"
+Part_SG_Torgue_Foregrip_03,托格霰弹枪前握把 03,"溅射伤害半径 +20%, 准心范围 -5% 环形垂直握把造型"
+Part_SG_Torgue_Grip_01,托格霰弹枪握把 01,射弹数+1 武器晃动 -30% 伤害 -30% 准心范围 +10% 准心范围扩散 +25% 弹耗+1
+Part_SG_Torgue_Grip_01_CriticalThug,致命暴徒x2,致命暴徒专属握把配件，武器晃动-30%，弹匣容量+2，伤害-30%，准心范围+10%，精准度扩散+25%
+Part_SG_Torgue_Grip_02,托格霰弹枪握把 02,溅射伤害半径 +20%，横向后坐力幅度 -30%
+Part_SG_Torgue_Grip_03,托格霰弹枪握把 03,"准心范围 -10%, 伤害 +5%"
+Part_SG_Torgue_Magazine_01,托格霰弹枪弹匣 01,"3 弹容, 伤害 +10%， 直身弹匣"
+Part_SG_Torgue_Magazine_02,托格霰弹枪弹匣 02,"4 弹容,  准心范围 -50%, 溅射伤害半径 +300,  伤害 +620%， 榴弹弹链"
+Part_SG_Torgue_Magazine_03,托格霰弹枪弹匣 03,5 弹容，伤害-10% 弹鼓
+Part_SG_Torgue_Magazine_04,托格霰弹枪弹匣 04,2 弹容，伤害 +20% 猎枪式后膛装填
+Part_SG_Torgue_Magazine_Flak,托格霰弹枪弹匣,1 弹容，每次射击射弹数 +2，弹药消耗+2 直身弹匣，高射炮专属
+Part_SG_Torgue_Magazine_Redline,托格霰弹枪弹匣：终点线,12 弹容 弹鼓，终点线专属
+Part_SG_Torgue_Material_01_Common,托格霰弹枪外观（普通）,皮肤 白装 武器皮肤
+Part_SG_Torgue_Material_02_UnCommon,托格霰弹枪外观（罕见）,皮肤 绿装 武器皮肤
+Part_SG_Torgue_Material_03_Rare,托格霰弹枪外观（稀有）,皮肤 蓝装 武器皮肤
+Part_SG_Torgue_Material_04_VeryRare,托格霰弹枪外观（史诗）,皮肤 紫装 武器皮肤
+Part_SG_Torgue_Material_Balrog,咀嚼者,皮肤 武器皮肤
+Part_SG_Torgue_Material_Brewha,黑色火焰,皮肤 武器皮肤
+Part_SG_Torgue_Material_CriticalThug,致命暴徒,外观
+Part_SG_Torgue_Material_Flakker,高射炮,皮肤 武器皮肤
+Part_SG_Torgue_Material_Redline,终点线,皮肤 武器皮肤
+Part_SG_Torgue_Material_Shoveler,铁锹,外观
+Part_SG_Torgue_Material_Thumper,桑普兔,皮肤 武器皮肤
+Part_SG_Torgue_Material_TiggsBoom,狄格思爆炸,外观
+Part_SG_Torgue_Scope_01,托格霰弹枪瞄准镜 01,2倍镜 防空炮机瞄造型
+Part_SG_Torgue_Scope_02,托格霰弹枪瞄准镜 02,2.6倍镜 类似红点造型
+Part_SG_Torgue_Scope_03,托格霰弹枪瞄准镜 03,1.5倍镜 全息立板造型
+Part_SG_Torgue_TiggsBoom,狄格思爆炸,溅射伤害半径+50 伤害+40%  准心范围+75% 天空好像破了洞。子弹具有穿透效果，击中敌人时会有流星攻击敌人
+Part_Shield_ANS_Aug_Initiative,主动性,
+Part_Shield_ANS_Aug_LGD_Aesclepius,医神,蛇夫。  耗尽时，元素状态效果抗性+50%，启用时，受到伤害将恢复最大生命值的3%。
+Part_Shield_ANS_Aug_LGD_RoughRider,狂野骑士,要击杀驼鹿远没有这么简单      护盾容量0，将受到伤害减少23%并提供+35%最大生命值，可以出抗性词条
+Part_Shield_ANS_Material_Initiative,主动性,外观
+Part_Shield_ANS_Material_LGD_Aesclepius,医神,外观
+Part_Shield_ANS_Material_LGD_RoughRider2,狂野骑士,外观
+Part_Shield_Aug_Absorb,吸收,+15%的几率将敌人命中护盾的子弹化为己有。
+Part_Shield_Aug_Adaptive,元素抵抗,+8%生命值和对最后受到的伤害类型有17%抗性并持续3秒
+Part_Shield_Aug_Adrenaline,肾上腺素,当护盾耗尽时，装填速度+23%
+Part_Shield_Aug_Amp,护盾伤害加成,在护盾全满时，射击将消耗30%的护盾容量以提高+20%的武器伤害。
+Part_Shield_Aug_ANS__LGD_Aurelia,冰封之心,我感觉...冷     当护盾耗尽时，释放大范围冰冻星爆，造成伤害并冻结敌人，30%星爆伤害将返还为生命值
+Part_Shield_Aug_ANS_Clover,梭哈,再来点棉花糖。遭受伤害15%几率掉落增强幸运的增强器，25%几率掉落一个使主动技能冷却速率提升50%，持续10秒的增强器。
+part_shield_aug_ans_firewall,火墙,初始对策。投射的护盾有几率朝攻击者射出射弹。射弹造成的部分伤害会恢复护盾值。
+Part_Shield_Aug_ANS_LGD_Breakup,支离破碎,这事比较复杂。     获得一个可以自动攻击敌人的无人机，它每秒可以输出100伤害。当护盾破裂时出现一台临时无人机来帮助你
+Part_Shield_Aug_ANS_LGD_NovaBurner,伯纳星爆,尝尝伯纳的厉害。     当护盾破裂和填充时造成22307燃烧伤害
+Part_Shield_Aug_ANS_LGD_ReRouter,能量转换,当完全充能时，下次射击将消耗50%的护盾容量以造成额外120%护盾伤害加成，并将其返还为生命值。
+Part_Shield_Aug_ANS_LGD_SlideKick,红牌罚下,突突突突突。     滑铲到敌人将消耗所有护盾，并根据当前的护盾强度造成最多5205的额外伤害
+Part_Shield_Aug_ANS_LGD_VersionOmNom,版本0.m,
+Part_Shield_Aug_ANS_LGD_Wattson,威特逊,
+Part_Shield_Aug_ANS_LGD_WTF,沃特法,情况正常     受到伤害时，有25%几率会掉落炸弹，它能造成3718的伤害
+Part_Shield_Aug_BackHam,背后伤害,合成维古亚火腿。提丰·德来昂认证。     从背后受到的伤害减免56%
+Part_Shield_Aug_Beskar,贝斯卡,听我的就对了。  当受到护盾保护时，100%几率反弹射弹，获得50%伤害减免。
+Part_Shield_Aug_Brimming,蓄能恢复,当护盾全满时，每秒恢复最大生命值的+5%。
+Part_Shield_Aug_Capacity,护盾容量,+25%的最大护盾容量
+Part_Shield_Aug_FaultyStar,星运之错,有些无穷大比其他无穷大还要大。遭受伤害时，有几率在进攻的敌人周围触发星爆
+Part_Shield_Aug_FaultyStar_Epic,罪恶火花（紫）,你可以浮起来，然后溅射。遭受伤害时，有几率在进攻的敌人周围触发星爆
+Part_Shield_Aug_Fleet,迅捷,当护盾耗尽时，移动速度+10%
+Part_Shield_Aug_FortifyCharge,强效充能,遭受伤害后，有20%几率会掉落强效充能包，该强效包能提供10%伤害减
+Part_Shield_Aug_GoldenTouch,点石成金,告诉我金子在哪里。      当护盾全满时，每秒恢复最大生命值的+5%；当护盾耗尽时，移动速度+10%，增加80%的近战伤害
+Part_Shield_Aug_HealthCharge,生命充能,遭受伤害后，有20%几率会掉落生命充能包，该生命充能包能恢复15%的最大生命值
+Part_Shield_Aug_Healthy,生命加成,+10%的最大生命值。
+Part_Shield_Aug_HYP_BuriedAlive,蓄能恢复,直接给我吧     当护盾全满时，每秒恢复最大生命值的+5%。
+Part_Shield_Aug_HYP_DoubleDowner,双倍镇定剂,一杯二锅头，呛得眼泪流。  进入殊死一搏时，武器伤害+25%，精确度和操纵性+150%。殊死一搏持续时间翻倍。
+Part_Shield_Aug_HYP_LGD_Dispensary,口袋药房,医药科学为你带来更美好的生活。    受到伤害后有35%的几率掉落兴奋剂或镇定剂，这些药剂具有加成效果，但可能具有副作用
+Part_Shield_Aug_HYP_LGD_FrontLoader,生命铠甲,多买份保险准没错     60%的最大生命值转化为护盾容量。
+Part_Shield_Aug_HYP_LGD_ReCharger,充能者,再来一次带感情的那种     护盾破碎时立刻重新充能，20秒冷却时间。
+Part_Shield_Aug_HYP_LGD_Rectifier1,带电者,你的管道     护盾耗尽时，电击附近的敌人并造成每秒电击伤害。
+Part_Shield_Aug_HYP_LGD_StopGap,神佑,这一过程叫做“生活”。     当护盾破裂时，将对受到的任何伤害免疫，持续5秒。
+Part_Shield_Aug_InfernalWish,地狱希冀,
+part_shield_aug_initiative,主动性,老天只给了你一丁点...    增加武器伤害，降低受到的伤害13%，并赋予+50%的最大生命值。
+Part_Shield_Aug_Knockback,安全区,当护盾破裂时，将对周围的敌人带来击退效果。
+Part_Shield_Aug_LoopOf4N631,4N631循环,执行相位转移     护盾耗尽时降低主动技能的冷却时间
+Part_Shield_Aug_MadCap,莽夫,有时候就没有下一次了。  殊死一搏持续时间减少50%。
+Part_Shield_Aug_Manawell,神力之井,
+Part_Shield_Aug_MEAT,M.E.A.T.,必须。吃光。所有。嫩肉锤。（M.E.A.T.）   0盾
+Part_Shield_Aug_MoxxisEmbrace,莫西的拥抱,想要看魔术表演吗     当护盾耗尽时对自己和盟友使用以恢复2231生命值
+Part_Shield_Aug_MrCaffeine,咖啡因先生,我不想让咖啡洒出来！      +50%的装填速度和当护盾全满时，射速+15%。当护盾耗尽时，射速和装填速度将大幅降低。
+Part_Shield_Aug_Nova,星爆,当护盾破裂时，会触发星爆并造成5205点伤害。
+Part_Shield_Aug_OldGod,旧神,始乱于心。 +25%元素伤害抗性
+Part_Shield_Aug_PAN_Cyttorak,塞托拉克的魔带,我说：“女表-子”。     护盾破碎后，提升22%武器伤害。最大生命值+25%。护盾破裂时击退周围敌人。
+Part_Shield_Aug_PAN_Ember,安贝尔的怒火,欲在灰烬中重生，凤凰必先欲火焚身。对附近敌人造成每秒2039点火焰伤害。
+Part_Shield_Aug_PAN_LGD_BigBoomBlaster,大爆炸冲击,满足你所有的大爆炸冲击需求！     60%几率会掉落充能包，该充能包能恢复60%的护盾、一枚手雷和一发重型弹药
+Part_Shield_Aug_PAN_LGD_BlackHole,黑洞,他从弱鸡升级为弱爆了      破盾后吸附周围的敌人
+Part_Shield_Aug_PAN_LGD_Impaler,穿刺公,出去走走，狗娘养的     遭受子弹伤害时，向攻击者发射追踪尖刺
+Part_Shield_Aug_PAN_LGD_Radiate,赤甲,警告，隔离失败     免疫辐射伤害。每秒对附近敌人造成伤害。
+Part_Shield_Aug_PAN_LGD_Revengenader,复仇者,要开火，不要发火。     护盾耗尽时，恢复一颗手雷，有较短的内置CD。
+Part_Shield_Aug_PAN_LGD_ShootingStar,流星,别抬头。         护盾耗尽时，近战击中一名敌人将召唤一发射弹，造成5949伤害。
+Part_Shield_Aug_PAN_LGD_Unpaler,反穿刺公,有点痒。  护盾耗尽时，增加180%近战伤害
+Part_Shield_Aug_PAN_LGD_VoidRift,虚空裂隙,小心溜出来的东西。  遭受子弹伤害时，向攻击者发射追踪尖刺。
+Part_Shield_Aug_PlusUltra,超极致,别忘了你为什么走上这条路。25%几率吸收子弹，增加主动技能冷却30%，持续数秒
+Part_Shield_Aug_PlusUltra_Epic,突破极限（紫）,拥有一辆红色的赛车是件很危险的事。20%几率吸收子弹，增加主动技能冷却20%，持续数秒
+Part_Shield_Aug_PowerCharge,能量充能,遭受伤害后，有20%几率会掉落能量充能，该能量充能能将武器伤害增加10%
+Part_Shield_Aug_Projected,蹲伏防御,蹲伏时将向前投射护盾，并+20%的伤害减免。
+Part_Shield_Aug_RechargeDelay,充能延迟缩短,-25%的充能延迟
+Part_Shield_Aug_ReCharger_Berner,充能星爆,尝尝星爆的厉害。     护盾破裂和充能时造成30584点伤害。破裂时立即开始充能，冷却20秒。
+Part_Shield_Aug_RechargeRate,加速充能,+15%的充能速度
+Part_Shield_Aug_Reflect,反弹,护盾激活时，有15%的几率会反弹子弹
+Part_Shield_Aug_Resistance,抗性,随机27%的抗性加成。
+Part_Shield_Aug_Revolter,反抗者,
+Part_Shield_Aug_Rico,弹射,想要长生不死吗？   有护盾时50%几率反弹子弹，无护盾时变为80%
+Part_Shield_Aug_Roid,嗑药,当护盾耗尽时，增加+80%的近战伤害
+Part_Shield_Aug_ScreamOfTerror,恐惧惨叫,好好见证它承载的血肉与力量吧。  护盾破裂时发出凄惨叫声，对周围的敌人造成14872伤害。
+Part_Shield_Aug_ShieldCharge,增强器,遭受伤害后，有20%几率会掉落增强器，该增强器能恢复15%的护盾容量
+Part_Shield_Aug_SlideKick_FrozenHeart,冰冻雪鞋,请他们吃瘪。  滑铲到敌人中将消耗所有护盾，并根据当前护盾强度造成冰冻伤害，30%星爆伤害将返还为生命值。
+Part_Shield_Aug_SlideKickRecharger,红牌补充者,带些感情，再试一次。破裂时立即充能，冷却20秒，滑铲到敌人消耗所有护盾，并根据当前护盾强度造成额外伤害。
+Part_Shield_Aug_Spike,反伤,护盾激活时，如果受到近战攻击，则反弹1487伤害。
+Part_Shield_Aug_Stinger,毒刺,他们不允许你再用那东西了。  全满时，近战伤害增加50%.
+Part_Shield_Aug_SuperSoldier,超级士兵,
+Part_Shield_Aug_Torch,火把,易燃意味着可燃？！ 护盾产生损耗时朝周围玩家射出火球，造成伤害。
+Part_Shield_Aug_TriggerHappy,扳机狂人,当护盾耗尽时，射速+10%。
+Part_Shield_Aug_Turtle,龟盾,+40%的护盾容量，-10%的最大生命值。
+Part_Shield_Aug_Vagabond,远行者,当护盾全满时，移动速度+10%
+Part_Shield_Aug_Ventilator,毒气面罩,战斗到最后，一直到你咽气为止。  殊死一搏持续时间增加50%。
+part_shield_aug_version0mnom,版本0.m,起立，鼓掌。   护盾全满时射击，消耗25%护盾使武器造成125%伤害
+Part_Shield_Aug_Ward,守卫者,让我自由，让我颤抖     护盾耗尽，增加25%武器伤害和300%近战伤害 护盾启用时 每秒恢复2%最大生命值 护盾耗尽恢复效果加倍
+part_shield_aug_wattson,威特逊,这也太随意了吧，小宝贝。受到伤害时生成相同元素的手雷
+Part_Shield_Aug_XPLootBooster,资深恶棍,突破极限！     经验值+10%；战利品稀有度加成；经验值和战利品的效果在10级以前持续生效。
+Part_Shield_Firewall,火墙,
+Part_Shield_Mat_ANS_Clover,梭哈,外观
+Part_Shield_Mat_ANS_LGD_Aurelia,冰封之心,外观
+Part_Shield_Mat_ANS_LGD_Breakup,支离破碎,外观
+Part_Shield_Mat_ANS_LGD_NovaBurner,伯纳星爆,外观
+Part_Shield_Mat_ANS_LGD_ReRouter,能量转向器,外观
+Part_Shield_Mat_ANS_LGD_SlideKick,冰冻雪鞋,外观
+Part_Shield_Mat_ANS_LGD_VersionOmNom,版本0.m,外观
+Part_Shield_Mat_ANS_LGD_Wattson,威特逊,外观
+Part_Shield_Mat_ANS_LGD_WTF,沃特法,外观
+Part_Shield_Mat_BackHam,背后伤害,外观
+Part_Shield_Mat_FaultyStar,星运之错,外观
+Part_Shield_Mat_Firewall,火墙,外观
+Part_Shield_Mat_GoldenTouch,点石成金,外观
+Part_Shield_Mat_HYP_BuriedAlive,门德尔,外观
+Part_Shield_Mat_HYP_DoubleDowner,双倍镇定剂,外观
+Part_Shield_Mat_HYP_LGD_Dispensary,口袋药房,外观
+Part_Shield_Mat_HYP_LGD_FrontLoader,生命铠甲,外观
+Part_Shield_Mat_HYP_LGD_ReCharger,充能者,外观
+Part_Shield_Mat_HYP_LGD_Rectifier1,带电者,外观
+Part_Shield_Mat_HYP_LGD_StopGap,神佑,外观
+Part_Shield_Mat_MEAT,M.E.A.T.护盾,外观
+Part_Shield_Mat_MoxxisEmbrace,莫西的拥抱,外观
+Part_Shield_Mat_PAN_Cyttorak,赛托拉克的魔带,外观
+Part_Shield_Mat_PAN_Ember,安贝尔的怒火,外观
+Part_Shield_Mat_PAN_LGD_BigBoomBlaster,大爆炸冲击,外观
+Part_Shield_Mat_PAN_LGD_BlackHole,黑洞,外观
+Part_Shield_Mat_PAN_LGD_Impaler,穿刺公,外观
+Part_Shield_Mat_PAN_LGD_Radiate,赤甲,外观
+Part_Shield_Mat_PAN_LGD_Revengenader,复仇者,外观
+Part_Shield_Mat_PAN_LGD_ShootingStar,流星,外观
+Part_Shield_Mat_PAN_LGD_Stinger,毒刺,外观
+Part_Shield_Mat_PAN_LGD_Unpaler,反穿刺公,外观
+Part_Shield_Mat_PAN_LGD_VoidRift,虚空裂隙,外观
+Part_Shield_Mat_PlusUltra,超极致,外观
+Part_Shield_Mat_Rico,跳弹,外观
+Part_Shield_Mat_ScreamOfTerror,恐惧惨叫,外观
+Part_Shield_Mat_Torch,火把,外观
+Part_Shield_Mat_Ward,守卫者,外观
+Part_Shield_Mat_XPLootBooster,资深恶棍,外观
+Part_SM_DAL_Auto_Burst,达尔冲锋枪射击模式,全自动/连发 FireModeToggleAuto/Burst
+Part_SM_DAL_Auto_Single,达尔冲锋枪射击模式,全自动/点射 FireModeToggleAuto/Single
+Part_SM_DAL_Barrel_01,达尔冲锋枪枪管 01,
+Part_SM_DAL_Barrel_01_A,达尔冲锋枪枪管附件 01 A,射速+10%
+Part_SM_DAL_Barrel_01_B,达尔冲锋枪枪管附件 01 B,准心范围扩散-25%，近战伤害+40%
+Part_SM_DAL_Barrel_01_C,达尔冲锋枪枪管附件 01 C,射速+10%
+Part_SM_DAL_Barrel_02,达尔冲锋枪枪管 02,
+Part_SM_DAL_Barrel_02_A,达尔冲锋枪枪管附件 02 A,准心范围扩散-25% 侧瞄准镜
+Part_SM_DAL_Barrel_02_B,达尔冲锋枪枪管附件 02 B,射速+10% 战术激光（方形）
+Part_SM_DAL_Barrel_02_C,达尔冲锋枪枪管附件 02 C,准心范围-5%，射速+5%，纵向后坐力幅度-25%，伤害+5% 消音器
+Part_SM_DAL_Barrel_03,达尔冲锋枪枪管 03,
+Part_SM_DAL_Barrel_03_A,达尔冲锋枪枪管附件 03 A,准心范围-15% 消音器
+Part_SM_DAL_Barrel_03_B,达尔冲锋枪枪管附件 03 B,准心范围-15% 战术激光（小型）
+Part_SM_DAL_Barrel_03_C,达尔冲锋枪枪管附件 03 C,伤害+10%
+Part_SM_DAL_Barrel_AshenBeast,嗜血野兽,"伤害+75%,弹匣容量+50% 混乱，又有人称之混乱主义。打出元素球，高射速"
+Part_SM_DAL_Barrel_AshenBeast_Epic,苍白巨兽(紫）,"伤害+75%,弹匣容量+50% 我们的眼睛还没睁开。在4连发和半自动之间切换，打出3颗火球"
+Part_SM_DAL_Barrel_Boomer,轰爆者,溅射伤害半径+75 伤害+33% 热情似火。
+Part_SM_DAL_Barrel_CraderMP5,克拉德的EM-P5,拂去Beta EMP5上的尘埃。当你拿着时会有移速加成 跳起时精度也会增加
+Part_SM_DAL_Barrel_Demoskag,夜鹰,出奇的诡异。  白天为2弹片低伤冰属性，夜晚为3弹片高伤火属性。
+Part_SM_DAL_Barrel_ETech,达尔冲锋枪外星枪管外星科技,弹匣容量+20%
+Part_SM_DAL_Barrel_ETech_A,达尔冲锋枪枪管附件外星科技 A,弹道速度+30%，装弹时间-10%
+Part_SM_DAL_Barrel_HellFire,地狱火,溅射伤害半径+60 元素几率+200% 元素伤害+275% 伤害+10% 我们什么都不需要.....才怪呢..   必带火属性 小范围溅射伤害。
+Part_SM_DAL_Barrel_JabberWeaponGunslinger,,伤害-50%
+Part_SM_DAL_Barrel_Kaoson,考桑,溅射伤害半径+90 伤害+60%   暴击伤害-30% 准心扩散+200% 小而有力。   子弹击中目标会附着一颗黏弹，一段时间后爆炸（不会自伤）
+Part_SM_DAL_Barrel_NineVolt,惊雷9福特,纵向横向后坐力-75% 元素几率+150% 伤害+50% 准心范围+70% 联系。强制3连发 发射倒三角形分布的9发独立伤害判定的弹丸
+Part_SM_DAL_Barrel_Ripper,开膛手,伤害-25%，准心范围扩散+35% 他们现在又说我是个医生了 对被枪近战的目标造成更高伤害限当前弹匣
+Part_SM_DAL_Barrel_RockNRoll,,武器晃动-75% 伤害+75% 横向、纵向后坐力幅度-50% 暴击伤害+200% 弹匣容量+10 装弹时间-50%
+Part_SM_DAL_Barrel_SleepingGiant,沉睡巨人,伤害+10% 用无与伦比的技能筑造的无边道路 换弹匣有几率加快射速和装填速度
+Part_SM_DAL_Barrel_Torrent,激流,后坐力高度 -75%，伤害 +270%，后坐力宽度 -50%
+Part_SM_DAL_Barrel_Vanquisher,征服者,伤害+40% 发掘最真实的自己。 滑铲速度+20％，滑铲时射速翻倍
+Part_SM_DAL_Body,达尔冲锋枪枪身,不！可！移！除！
+Part_SM_DAL_Body_A,达尔冲锋枪配件 A,准心范围扩散-25%
+Part_SM_DAL_Body_B,达尔冲锋枪配件 B,装弹时间-10%
+Part_SM_DAL_Body_C,达尔冲锋枪配件 C,准心范围-15%
+Part_SM_DAL_Bolt_01,达尔冲锋枪枪机 01,伤害+5%
+Part_SM_DAL_Bolt_02,达尔冲锋枪枪机 02,射速+5%
+Part_SM_DAL_Burst_Single,达尔冲锋枪射击模式,连发/点射 FireModeToggleBurst/Single
+Part_SM_DAL_Ele_Corr,达尔冲锋枪元素,腐蚀
+Part_SM_DAL_Ele_Cryo,达尔冲锋枪元素：冰冻,冰冻
+Part_SM_DAL_Ele_Fire,达尔冲锋枪元素：燃烧,燃烧
+Part_SM_DAL_Ele_Radiation,达尔冲锋枪元素：辐射,辐射
+Part_SM_DAL_Ele_Shock,达尔冲锋枪元素：电击,电击
+Part_SM_DAL_Foregrip_01,达尔冲锋枪前握把 01,武器晃动-30%，射速+5%
+Part_SM_DAL_Foregrip_02,达尔冲锋枪前握把 02,武器晃动-30%，暴击伤害+10%
+Part_SM_DAL_Foregrip_03,达尔冲锋枪前握把 03,纵向后坐力幅度-30%，准心范围-10%
+Part_SM_DAL_Foregrip_04,达尔冲锋枪前握把 04,纵向后坐力幅度-30%，伤害+5%
+Part_SM_DAL_Foregrip_05,达尔冲锋枪前握把 05,装弹时间-5%，准心范围扩散-30%
+Part_SM_DAL_Grip_01,达尔冲锋枪握把 01,射击射弹数+1 准心范围扩散+20% 准心范围+10% 伤害-20%
+Part_SM_DAL_Grip_02,达尔冲锋枪握把 02,射速+5%
+Part_SM_DAL_Grip_03,达尔冲锋枪握把 03,弹匣容量+10%，准心范围+10%，伤害-5%
+Part_SM_DAL_Mag_01,达尔冲锋枪弹匣 01,18弹匣，伤害+10%
+Part_SM_DAL_Mag_02,达尔冲锋枪弹匣 02,25弹匣
+Part_SM_DAL_Mag_03,达尔冲锋枪弹匣 03,32弹匣，伤害-10%
+Part_SM_DAL_Mag_NineVolt,达尔冲锋枪弹匣,9弹匣
+Part_SM_DAL_Mat_AshenBeast,苍白巨兽,外观
+Part_SM_DAL_Material_01_Common,达尔冲锋枪外观（普通）,皮肤 白装 武器皮肤
+Part_SM_DAL_Material_02_UnCommon,达尔冲锋枪外观（罕见）,皮肤 绿装 武器皮肤
+Part_SM_DAL_Material_03_Rare,达尔冲锋枪外观（稀有）,皮肤 蓝装 武器皮肤
+Part_SM_DAL_Material_04_Epic,达尔冲锋枪外观（史诗）,皮肤 紫装 武器皮肤
+Part_SM_DAL_Material_Boomer,轰爆者,外观
+Part_SM_DAL_Material_CraderMP5,克拉德的EM-P5,外观
+Part_SM_DAL_Material_Demoskag,夜鹰,皮肤 武器皮肤
+Part_SM_DAL_Material_HellFire,地狱火,皮肤 武器皮肤
+Part_SM_DAL_Material_Kaoson,考桑,外观
+Part_SM_DAL_Material_NineVolt,9伏特,皮肤 武器皮肤
+Part_SM_DAL_Material_Ripper,开膛手,皮肤 武器皮肤
+Part_SM_DAL_Material_SleepingGiant,沉睡巨人,皮肤 武器皮肤
+Part_SM_DAL_Material_Torrent,激流,外观
+Part_SM_DAL_Material_Vanquisher,绝对征服,皮肤 武器皮肤
+Part_SM_DAL_Rail_01,达尔冲锋枪导轨 01,桥式
+Part_SM_DAL_Rail_02,达尔冲锋枪导轨 02,T型
+Part_SM_DAL_Rail_03,达尔冲锋枪导轨 03,侧边悬空
+Part_SM_DAL_Rail_04,达尔冲锋枪导轨 04,ironSights 机械瞄准
+Part_SM_DAL_Scope_01,达尔冲锋枪瞄准镜 01,1.5x & 2.2x
+Part_SM_DAL_Scope_02,达尔冲锋枪瞄准镜 02,
+Part_SM_DAL_Scope_03,达尔冲锋枪瞄准镜 03,2.2x & 5x
+Part_SM_DAL_Stock_01,达尔冲锋枪枪托 01,横向后坐力幅度-30%，准心范围扩散-20%
+Part_SM_DAL_Stock_02,达尔冲锋枪枪托 02,武器晃动-30%，射速+5%
+Part_SM_DAL_Stock_03,达尔冲锋枪枪托 03,准心范围-20%，暴击伤害+10%
+Part_SM_HYP_Barrel_01,亥伯龙冲锋枪枪管 01,
+Part_SM_HYP_Barrel_01_A,亥伯龙冲锋枪枪管附件 01 A,伤害 +10%
+Part_SM_HYP_Barrel_01_B,亥伯龙冲锋枪枪管附件 01 B,准心范围 -15%
+Part_SM_HYP_Barrel_01_C,亥伯龙冲锋枪枪管附件 01 C,伤害 +10%
+Part_SM_HYP_Barrel_02,亥伯龙冲锋枪枪管 02,
+Part_SM_HYP_Barrel_02_A,亥伯龙冲锋枪枪管附件 02 A,准心范围 -15%
+Part_SM_HYP_Barrel_02_B,亥伯龙冲锋枪枪管附件 02 B,暴击伤害 +10%
+Part_SM_HYP_Barrel_02_C,亥伯龙冲锋枪枪管附件 02 C,准心范围 -15%
+Part_SM_HYP_Barrel_02_Pricker,刺头,装弹时间 -25% 现在他们有什么话可说？  着弹点会有元素停留几秒时间后消失
+Part_SM_HYP_Barrel_03,亥伯龙冲锋枪枪管 03,
+Part_SM_HYP_Barrel_03_A,亥伯龙冲锋枪枪管附件 03 A,"射速 +10%, 近战伤害 +60%"
+Part_SM_HYP_Barrel_03_B,亥伯龙冲锋枪枪管附件 03 B,射速 +10%
+Part_SM_HYP_Barrel_03_C,亥伯龙冲锋枪枪管附件 03 C,准心范围 -15%
+Part_SM_HYP_Barrel_Bitch,贱人,"暴击伤害+50%, 弹匣容量+5 近战伤害+60% 伤害-35% 准心范围扩散+150% 如果你这都不能干掉我...  固定的近战伤害词缀，增加射速和准心范围"
+Part_SM_HYP_Barrel_CheapTips,廉价小费,办完正事之后，我会早点回家的。 对敌人造成伤害后有几率掉落赌场筹码，拾起筹码可以在12秒内提升武器伤害。
+Part_SM_HYP_Barrel_Copybeast,专利执照,伤害 +80% A列来一点，B列来一点。 固定5连发，暴击时子弹产生弹射，非暴击时产生粘弹效果
+Part_SM_HYP_Barrel_Crossroad,十字枪,"每次射击射弹数 +4，准心范围扩散 +15%, 准心范围 +70%, 伤害 -20% 开门，收快递。  6连发，12弹耗，24弹片，弹片呈十字形"
+Part_SM_HYP_Barrel_ETech,亥伯龙冲锋枪外星枪管外星科技,弹匣容量 +25%
+Part_SM_HYP_Barrel_ETech_A,亥伯龙冲锋枪枪管附件外星科技 A,"武器护盾值 +25%, 弹道速度 +30%"
+Part_SM_HYP_Barrel_Fork,再分配器（蓝）,伤害-20% 一个人的潜力远远超乎他的想象。  每次射出的第七发弹药效果增强，同时可以攻击临近的敌人
+Part_SM_HYP_Barrel_Fork2,再分配器,一个人的潜力远远超乎他的想象。  每次射出的第七发弹药效果增强，同时可以攻击临近的敌人
+Part_SM_HYP_Barrel_GoldRush,淘金热,装填时间 -30%，伤害 +200%，弹匣容量 +37
+Part_SM_HYP_Barrel_Handsome,铁臂帅杰克,装弹速度 -50%，准心范围 +100% 每个人都觉得自己是自己故事的主角  换弹夹扔出去的武器会往四周乱射，在撞击实体时会弹跳，共5次，每次触碰实体时会爆炸。
+Part_SM_HYP_Barrel_JustCaustic,正当防卫,弹匣容量+12，元素伤害+100%，元素几率+100%，准心范围+100% 猎杀名单越短越好。   高元素几率与伤害
+Part_SM_HYP_Barrel_L0V3M4CH1N3,L0V3M4CH1N3,"纵向后坐力幅度 -75%, 伤害 +25%, 弹匣容量 +25% 爱总是破坏正义之举。 桃心形状弹道"
+Part_SM_HYP_Barrel_Oldridian,旧矿,伤害+50% 他们把知道的人绑了起来 可还有很多呢 换弹时切换元素 开镜时降低20%元素伤害
+Part_SM_HYP_Barrel_PredatoryLending,掠夺式借贷,"伤害 -20%, 准心范围 +50% 子弹是便宜,但也不是烂便宜  子弹消耗金钱"
+Part_SM_HYP_Barrel_ShortStick,短棍,暴击伤害 +7.5%，装填时间 -26%，护盾容量 -20%，伤害 -39%
+Part_SM_HYP_Barrel_Smog,烟雾,伤害 +100% Haze amaze.   当武器护盾启用并全满时，可增强伤害。
+Part_SM_HYP_Barrel_Troubleshooter,小能手,伤害 +200%
+Part_SM_HYP_Barrel_XZ,XZ41,伤害+40% 我的任务已经结束了  子弹命中敌人后向左右水平方向各发射一颗子弹 该子弹碰到障碍物后会向上弹飞 持续射击敌人时会看到四周有明显的子弹飞行线
+Part_SM_HYP_Body,亥伯龙冲锋枪枪身,不！可！移！除！
+Part_SM_HYP_Body_A,亥伯龙冲锋枪配件 A,伤害 +10%
+Part_SM_HYP_Body_B,亥伯龙冲锋枪配件 B,武器护盾值 +25%
+Part_SM_HYP_Body_C,亥伯龙冲锋枪配件 C,暴击伤害 +10%
+Part_SM_HYP_Elemental_Corr,亥伯龙冲锋枪元素,腐蚀
+Part_SM_HYP_Elemental_Cryo,亥伯龙冲锋枪元素：冰冻,冰冻
+Part_SM_HYP_Elemental_Fire,亥伯龙冲锋枪元素：燃烧,燃烧
+Part_SM_HYP_Elemental_Radiation,亥伯龙冲锋枪元素：辐射,辐射
+Part_SM_HYP_Elemental_Shock,亥伯龙冲锋枪元素：电击,电击
+Part_SM_HYP_Grip_01,亥伯龙冲锋枪握把 01,"装弹速度 -5%, 射速 +5%"
+Part_SM_HYP_Grip_02,亥伯龙冲锋枪握把 02,"纵向后坐力幅度 -30%, 准心范围 -10%"
+Part_SM_HYP_Grip_03,亥伯龙冲锋枪握把 03,"暴击伤害 +10%, 伤害 +5%"
+Part_SM_HYP_Grip_03_Troubleshooter,小能手,
+Part_SM_HYP_Mag_01,亥伯龙冲锋枪弹匣 01,"25 弹匣, 伤害 +10%"
+Part_SM_HYP_Mag_02,亥伯龙冲锋枪弹匣 02,"45 弹匣, 伤害 -10%"
+Part_SM_HYP_Mag_03,亥伯龙冲锋枪弹匣 03,35 弹匣
+Part_SM_HYP_Material_01_Common,亥伯龙冲锋枪外观（普通）,皮肤 白装 武器皮肤
+Part_SM_HYP_Material_02_UnCommon,亥伯龙冲锋枪外观（罕见）,皮肤 绿装 武器皮肤
+Part_SM_HYP_Material_03_Rare,亥伯龙冲锋枪外观（稀有）,皮肤 蓝装 武器皮肤
+Part_SM_HYP_Material_04_VeryRare,小能手,皮肤 紫装 武器皮肤
+Part_SM_HYP_Material_Bitch,贱人,皮肤 武器皮肤
+Part_SM_HYP_Material_CheapTips,廉价小费,外观
+Part_SM_HYP_Material_Copybeast,专利执照,外观
+Part_SM_HYP_Material_Crossroad,十字枪,皮肤 武器皮肤
+Part_SM_HYP_Material_Fork,再分配器,皮肤 武器皮肤
+Part_SM_HYP_Material_Fork2,再分配器,外观
+Part_SM_HYP_Material_Handsome,铁臂帅杰克,皮肤 武器皮肤
+Part_SM_HYP_Material_JustCaustic,正当防卫,外观
+Part_SM_HYP_Material_L0V3M4CH1N3,亥伯龙冲锋枪外观,皮肤 武器皮肤
+Part_SM_HYP_Material_Lilith,,皮肤 武器皮肤（白装）
+Part_SM_HYP_Material_Oldridian,旧矿,外观
+Part_SM_HYP_Material_PredatoryLending,掠夺式借贷,皮肤 武器皮肤
+Part_SM_HYP_Material_Pricker,刺头,外观
+Part_SM_HYP_Material_ShortStick_Legendary,短棍,外观
+Part_SM_HYP_Material_Smog,烟雾,外观
+Part_SM_HYP_Material_XZ,亥伯龙冲锋枪外观,皮肤 武器皮肤
+Part_SM_HYP_Rail_01,亥伯龙冲锋枪导轨 01,武器护盾值 +15%
+Part_SM_HYP_Rail_02,亥伯龙冲锋枪导轨 02,装弹速度 -5%
+Part_SM_HYP_Rail_03,亥伯龙冲锋枪导轨 03,"弹匣容量 +10% 准心范围 +10%, 伤害 -5%"
+Part_SM_HYP_Scope_01,亥伯龙冲锋枪瞄准镜 01,2.6x 倍率瞄镜
+Part_SM_HYP_Scope_02,亥伯龙冲锋枪瞄准镜 02,小镜
+Part_SM_HYP_Scope_03,亥伯龙冲锋枪瞄准镜 03,正常
+Part_SM_HYP_Shield_01,亥伯龙冲锋枪配件 01,"武器护盾值 +15%, 装弹速度 -5% 武器生成护盾吸收伤害"
+Part_SM_HYP_Shield_02,亥伯龙冲锋枪配件 02,"准心范围 -10%, 射速 +5% 护盾吸收所有伤害全部转化为武器弹匣中的子弹"
+Part_SM_HYP_Shield_03,亥伯龙冲锋枪配件 03,"武器晃动 -30%, 伤害 +5% 护盾吸收所有伤害短时间内提升武器伤害"
+Part_SM_HYP_Shield_04,亥伯龙冲锋枪配件 04,"纵向后坐力幅度 -30%, 准心范围 -10% 护盾吸收所有伤害并将其反弹给攻击者"
+Part_SM_HYP_Shield_Oldridian,亥伯龙冲锋枪配件：旧矿,"纵向后坐力幅度 -30%, 准心范围 -10%   旧矿专属护盾 开镜瞄准时投射出前置护盾，该护盾能吸收受到的伤害。"
+Part_SM_HYP_Stock_01,亥伯龙冲锋枪枪托 01,"横向后坐力幅度 -30%, 射速 +5%"
+Part_SM_HYP_Stock_02,亥伯龙冲锋枪枪托 02,准心范围 -20%
+Part_SM_HYP_Stock_03,亥伯龙冲锋枪枪托 03,"纵向后坐力幅度 -15%, 伤害 +5%"
+Part_SM_MAL_Barrel_01,密藏英雄,
+Part_SM_MAL_Barrel_01_A,马里旺冲锋枪枪管附件 01 A,准心范围扩散 -25%
+Part_SM_MAL_Barrel_01_B,马里旺冲锋枪枪管附件 01 B,射速 +10%
+Part_SM_MAL_Barrel_01_C,马里旺冲锋枪枪管附件 01 C,射速 +10%
+Part_SM_MAL_Barrel_01_PolyAim,复合爱恋,伤害 +50% 传递爱。  发射激光束
+Part_SM_MAL_Barrel_02,马里旺冲锋枪枪管 02,溅射伤害半径 +75
+Part_SM_MAL_Barrel_02_A,马里旺冲锋枪枪管附件 02 A,元素伤害 +10%
+Part_SM_MAL_Barrel_02_B,马里旺冲锋枪枪管附件 02 B,元素伤害 +10%
+Part_SM_MAL_Barrel_02_C,马里旺冲锋枪枪管附件 02 C,"弹道速度 +30%, 近战伤害 +60%"
+Part_SM_MAL_Barrel_03,凯文的寒颤,
+Part_SM_MAL_Barrel_03_A,马里旺冲锋枪枪管附件 03 A,伤害 +10%
+Part_SM_MAL_Barrel_03_B,马里旺冲锋枪枪管附件 03 B,伤害 +10%
+Part_SM_MAL_Barrel_03_C,马里旺冲锋枪枪管附件 03 C,弹匣容量 +10%
+Part_SM_MAL_Barrel_CloudKill,毒云术,现在，你会变得更加强大  必带腐蚀属性，命中敌人后生成毒雾造成腐蚀伤害
+Part_SM_MAL_Barrel_Crit,暴击,"暴击伤害 +150%, 伤害 +25% 因利乘便  换弹时受到攻击武器会掉落到地上"
+Part_SM_MAL_Barrel_Cutsman,切割者,"溅射伤害半径 +5, 伤害 +300%，准心范围 +60% 可怜的机器人，生来就是一具空壳。"
+Part_SM_MAL_Barrel_DestructoSpin,破环漩涡,我是来搞破坏的  发射2发螺旋旋转的子弹，会随机发射两种属性子弹，每次发射消耗2发子弹
+Part_SM_MAL_Barrel_Devoted,奉献,"弹匣容量 +30，准心范围 +80%, 伤害 -20%, 装弹速度 +50% 你赢了。  持续射击会增加射速，并且向右上角抬升。"
+Part_SM_MAL_Barrel_DNA,DNA,伤害+200% 溅射伤害半径+5 准星范围+60% 死亡是无法控制的  发射随机元素的双螺旋子弹
+Part_SM_MAL_Barrel_Egon,埃贡,伤害 -25% 不要过河。  必带火属性，蓄能激光枪。
+Part_SM_MAL_Barrel_EmbersPurge,安贝尔的大清洗,自有她知道怎样才能让你烈焰焚身。击中敌人时，有几率会在敌人脚下产生岩浆的特效，持续给敌人造成伤害
+Part_SM_MAL_Barrel_Emporer,皇帝的佐料,我就是食神的惩罚。  发射激光束
+Part_SM_MAL_Barrel_ETech,马里旺冲锋枪外星枪管外星科技,弹匣容量 +20%
+Part_SM_MAL_Barrel_ETech_A,马里旺冲锋枪枪管附件外星科技 A,"弹道速度 +20%, 横向后坐力幅度 -25%, 纵向后坐力幅度 -25%"
+Part_SM_MAL_Barrel_Flipper,飞鳍,溅射伤害半径+5 伤害+60% 把一只脚放在另一只脚前面。  双属性，射击时间越长，分裂弹片越多，最多分裂成9发菱形弹道。
+Part_SM_MAL_Barrel_IonLaser,离子激光,伤害-20%  近战伤害+40% 聚集粒子！激光射线，结束时会射出几发子弹，开火时间越长，松开发射的子弹越多
+Part_SM_MAL_Barrel_KybsWorth,某人的财产,溅射伤害半径+75 装弹时间-10% 元素伤害+10% 元素几率+15% 伤害+10% 都他妈给我站到圈里。  死掉的敌人每10秒可产生一个治疗光环。
+Part_SM_MAL_Barrel_KybsWorth_Shield,马里旺冲锋枪枪管附件：某人的财产,弹道速度 +30%，近战伤害 +60% （近战部件） 某人的财产专属枪管配件
+Part_SM_MAL_Barrel_Link,P2P网络人,伤害 -40% 下盗版很可耻啊。
+Part_SM_MAL_Barrel_PlasmaCoil,超导等离子线圈,装弹时间-30%，射速+150%，横向、纵向后坐力-75%，准心范围-75%，伤害+1900% 掌控第4种物质状态。
+Part_SM_MAL_Barrel_SFForce,科幻力量,横向后坐力幅度-75% 纵向后坐力幅度-75% 伤害+40% 把他们统统炸翻 发射激光时附带子弹子弹带音符，发射两种元素的穿刺弹
+Part_SM_MAL_Barrel_Tsunami,海啸,"元素伤害 +50%, 武器晃动 -20%, 元素几率 +50%, 准心范围扩散 -35% 这你也解释不了（这你可说不清）  打出随机元素属性，无属性子弹可以反弹，毒属性一发5个，还有一般电属性"
+Part_SM_MAL_Barrel_VibraPulse,莫西小姐振动枪,为什么不让我热起来呢？  将附近的目标连锁并使用生命汲取。
+Part_SM_MAL_Barrel_westergun,韦斯特枪支,溅射伤害半径 +75 我很相信你，但我的冲锋枪就不是啦  不需要充能就能直接射击。
+Part_SM_MAL_Body,马里旺冲锋枪枪身,不！可！移！除！
+Part_SM_MAL_Body_A,马里旺冲锋枪配件 A,充能时间 -20%
+Part_SM_MAL_Body_B,马里旺冲锋枪配件 B,"弹道速度 +30%, 准心范围 -15%"
+Part_SM_MAL_Body_C,马里旺冲锋枪配件 C,元素伤害 +10%
+Part_SM_Mal_ElemPrimary_01_Fire,冲锋枪元素：燃烧,燃烧
+Part_SM_Mal_ElemPrimary_02_Cryo,冲锋枪元素：冰冻,冰冻
+Part_SM_Mal_ElemPrimary_03_Shock,冲锋枪元素：电击,电击
+Part_SM_Mal_ElemPrimary_04_Radiation,冲锋枪元素：辐射,辐射
+Part_SM_Mal_ElemPrimary_05_Corrosive,冲锋枪元素：腐蚀,腐蚀
+Part_SM_Mal_ElemSecondary_01_Fire,冲锋枪配件 01,燃烧
+Part_SM_Mal_ElemSecondary_02_Cryo,冲锋枪配件 02,冰冻
+Part_SM_Mal_ElemSecondary_03_Shock,冲锋枪配件 03,电击
+Part_SM_Mal_ElemSecondary_04_Radiation,冲锋枪配件 04,辐射
+Part_SM_Mal_ElemSecondary_05_Corrosive,冲锋枪配件 05,腐蚀
+Part_SM_MAL_Grip_01,马里旺冲锋枪握把 01,"准心范围扩散 -30%, 射速 +5%"
+Part_SM_MAL_Grip_02,马里旺冲锋枪握把 02,"元素伤害 +10%, 武器晃动 -30%"
+Part_SM_MAL_Grip_03,马里旺冲锋枪握把 03,"充能时间 -10%, 准心范围 -10%"
+Part_SM_MAL_Grip_03_A,马里旺冲锋枪握把附件 03 A,"每次射击射弹数 +1, 弹匣容量 +10% 伤害 -24%, 准心范围扩散 +20%, 准心范围 +21%"
+Part_SM_MAL_Mag_01,马里旺冲锋枪弹匣 01,34 弹匣
+Part_SM_MAL_Mag_01_PlasmaCoil,马里旺冲锋枪弹匣：超导等离子线圈,"超导等离子线圈专属弹匣,34发"
+Part_SM_MAL_Mag_02,马里旺冲锋枪弹匣 02,"24 弹匣, 伤害 +10%"
+Part_SM_MAL_Mag_03,马里旺冲锋枪弹匣 03,"44 弹匣, 伤害 -10%"
+Part_SM_MAL_Mag_03_PlasmaCoil,马里旺冲锋枪弹匣：超导等离子线圈,超导等离子线圈专属弹匣
+Part_SM_MAL_Mag_Cutsman,马里旺冲锋枪弹匣：切割者,20 弹匣
+Part_SM_MAL_Mag_DNA,马里旺冲锋枪弹匣,24 弹匣，每次射击消耗2发
+Part_SM_MAL_Material_01_Common,马里旺冲锋枪外观（普通）,皮肤 白装 武器皮肤
+Part_SM_MAL_Material_02_Uncommon,马里旺冲锋枪外观（罕见）,皮肤 绿装 武器皮肤
+Part_SM_MAL_Material_03_Rare,马里旺冲锋枪外观（稀有）,皮肤 蓝装 武器皮肤
+Part_SM_MAL_Material_04_Epic,马里旺冲锋枪外观（史诗）,皮肤 紫装 武器皮肤
+Part_SM_MAL_Material_CloudKill,毒云术,皮肤 武器皮肤
+Part_SM_MAL_Material_Crit,暴击,皮肤 武器皮肤
+Part_SM_MAL_Material_Cutsman,切割者,皮肤 武器皮肤
+Part_SM_MAL_Material_DestructoSpin,破坏漩涡,皮肤 武器皮肤
+Part_SM_MAL_Material_Devoted,奉献,皮肤 武器皮肤
+Part_SM_MAL_Material_DNA,马里旺冲锋枪外观,外观
+Part_SM_MAL_Material_E3,密藏英雄,皮肤 武器皮肤
+Part_SM_MAL_Material_Egon,埃贡,皮肤 武器皮肤
+Part_SM_MAL_Material_EmbersPurge,安贝尔的大清洗,外观
+Part_SM_MAL_Material_Emporer,皇帝的佐料,皮肤 武器皮肤
+Part_SM_MAL_Material_Flipper,飞鳍,外观
+Part_SM_MAL_Material_IonLaser,离子激光,外观
+Part_SM_MAL_Material_Kevins,凯文的寒颤,皮肤 武器皮肤
+Part_SM_MAL_Material_KybsWorth,某人的财产,外观
+Part_SM_MAL_Material_Link,P2P网络人,外观
+part_sm_mal_material_maya,,皮肤 武器皮肤
+Part_SM_MAL_Material_PlasmaCoil,超导等离子线圈,外观
+Part_SM_MAL_Material_PolyAim,复合爱恋,外观
+Part_SM_MAL_Material_SFforce,科幻力量,外观
+Part_SM_MAL_Material_Tsunami,海啸,皮肤 武器皮肤
+Part_SM_MAL_Material_VibraPulse,莫西小姐的震动枪,皮肤 武器皮肤
+Part_SM_MAL_Material_westergun,韦斯特枪支,皮肤 武器皮肤
+Part_SM_MAL_Scope_01,马里旺冲锋枪瞄准镜 01,1.7x
+Part_SM_MAL_Scope_02,马里旺冲锋枪瞄准镜 02,2.2x
+Part_SM_MAL_Scope_03,马里旺冲锋枪瞄准镜 03,2.9x
+Part_SM_MAL_Scope_04,马里旺冲锋枪配件 04,1.5x
+Part_SM_MAL_Stock_01,马里旺冲锋枪枪托 01,"充能时间 -10%, 射速 +5%"
+Part_SM_MAL_Stock_02,马里旺冲锋枪枪托 02,"元素伤害 +10%, 武器晃动 -30%"
+Part_SM_MAL_Stock_03,马里旺冲锋枪枪托 03,"准心范围扩散 -20%, 伤害 +5%"
+Part_SM_TED_Barrel_01,屠戮者,
+Part_SM_TED_Barrel_01_A,泰迪尔冲锋枪枪管附件 01 A,伤害 +10%
+Part_SM_TED_Barrel_01_B,泰迪尔冲锋枪枪管附件 01 B,射速 +10% 当武器投掷后，会射击一个目标，如果被武器击中会造成双重爆炸伤害
+Part_SM_TED_Barrel_01_C,泰迪尔冲锋枪枪管附件 01 C,伤害 +10%
+Part_SM_TED_Barrel_02,加速器,
+Part_SM_TED_Barrel_02_A,泰迪尔冲锋枪枪管附件 02 A,射速 +10% 投掷后疯狂射击
+Part_SM_TED_Barrel_02_B,泰迪尔冲锋枪枪管附件 02 B,弹匣容量 +10%
+Part_SM_TED_Barrel_02_C,泰迪尔冲锋枪枪管附件 02 C,射速 +10%
+Part_SM_TED_Barrel_03,烈焰,
+Part_SM_TED_Barrel_03_A,泰迪尔冲锋枪枪管附件 03 A,准心范围 -15%
+Part_SM_TED_Barrel_03_B,泰迪尔冲锋枪枪管附件 03 B,弹匣容量 +10% 爆炸后产生三个分裂炸弹
+Part_SM_TED_Barrel_03_C,泰迪尔冲锋枪枪管附件 03 C,准心范围 -15%
+Part_SM_TED_Barrel_Beans,豆荚,看你往哪跑。  换弹以后扔出枪支，会长了腿一样跟着敌人边跑边射。
+Part_SM_TED_Barrel_DarkArmy,黑暗军队,异形枪管，纵向后坐力-67%，伤害+70% 我即是枪。召唤出一支无人机大军。换弹时，无人机提升伤害并在短时间内获得和你武器相同的元素伤害类型。
+Part_SM_TED_Barrel_Earthbound,亦为人母,伤害 +150% 感谢抽时间阅读这个风味文本，爱你哦。 激光链弹道，扔出后形成一个漂浮球，产生元素光线连接地面，追踪攻击敌人。
+Part_SM_TED_Barrel_ETech,泰迪尔冲锋枪外星枪管外星科技,弹匣容量 +20%
+Part_SM_TED_Barrel_ETech_A,泰迪尔冲锋枪枪管附件外星科技 A,"弹道速度 +30%, 弹匣容量 +10%"
+Part_SM_TED_Barrel_NeedleGun,针击枪,弹匣容量 +10，伤害 -75% 不是普通的针。 向敌人射击施加一个可叠加的弱点减益。叠至最大层时，造成的额外伤害将为针击枪重新装弹，该效果有冷却时间。
+Part_SM_TED_Barrel_NotAFlamethrower,长杆步枪,弹匣容量 +20% 说“加密货币”  必定燃烧属性，攻击方式为喷火器，极高的白字伤害（与面板不符），砸枪伤害极低
+Part_SM_TED_Barrel_PatMk3,阿端Ⅲ型,伤害 +100% 战争会再次滋生战争。满弹匣投掷武器，掷出后可粘住任何表面，成为一座炮台，射击敌人直至弹药耗尽。
+Part_SM_TED_Barrel_PatMk3_B,泰迪尔冲锋枪枪管附件 B,弹匣容量+10%  （阿端专属配件） 投掷后，武器将在爆炸时生成多发子射弹。
+Part_SM_TED_Barrel_PatMk3_Epic,阿端Ⅱ型（紫）,伤害 +100% 战争是一道算术题。满弹匣投掷武器，掷出后可粘住任何表面，成为一座炮台，射击敌人直至弹药耗尽。
+Part_SM_TED_Barrel_PatMk3_Parent,阿端Ⅰ型（紫）,伤害 +100% 战争会再次滋生战争。 可投掷武器，掷出后可粘住任何表面，成为一座炮台，射击敌人直至弹药耗尽。
+Part_SM_TED_Barrel_SpiderMind,智能枪XXL,"伤害 +225%, 弹匣容量 +40% （外星枪管） 像克朗一样思考  炮台是一个会移动的大脑(红警的恐怖机器人顶着智慧中枢的脑袋)会射击 按玩家扔出时弹夹剩余算 打光再扔出就是自爆"
+Part_SM_TED_Barrel_TenGallon,十加仑,"准心范围 -40%, 伤害 +85% 给你讲讲我的挚友  扔出的武器会悬浮在玩家周围进行射击,长久存在有限弹容,每次换弹后(不要朝着地面)为其补充子弹"
+Part_SM_TED_BarrelMod_DarkArmy1,泰迪尔冲锋枪枪管附件：黑暗军队,黑暗军队专属枪管配件
+Part_SM_TED_BarrelMod_DarkArmy2,黑暗军队+,黑暗军队专属枪管配件，伤害+10%
+Part_SM_TED_BarrelMod_DarkArmy3,黑暗军队++,黑暗军队专属枪管配件，伤害+32%
+Part_SM_TED_Body,泰迪尔冲锋枪枪身,不！可！移！除！
+Part_SM_TED_Body_A,泰迪尔冲锋枪配件 A,溅射伤害半径 +20%
+Part_SM_TED_Body_B,泰迪尔冲锋枪配件 B,弹匣容量 +10%
+Part_SM_TED_Body_C,泰迪尔冲锋枪配件 C,射速 +10%
+Part_SM_TED_Ele_Corr,泰迪尔冲锋枪元素,腐蚀
+Part_SM_TED_Ele_Cryo,泰迪尔冲锋枪元素：冰冻,冰冻
+Part_SM_TED_Ele_Fire,泰迪尔冲锋枪元素：燃烧,燃烧
+Part_SM_TED_Ele_Radiation,泰迪尔冲锋枪元素：辐射,辐射
+Part_SM_TED_Ele_Shock,泰迪尔冲锋枪元素：电击,电击
+Part_SM_TED_Foregrip_01,泰迪尔冲锋枪前握把 01,"横向后坐力幅度 -15%, 弹匣容量 +10% 伤害 -5%, 准心范围 +10%"
+Part_SM_TED_Foregrip_02,泰迪尔冲锋枪前握把 02,"溅射伤害半径 +20%, 准心范围 -10%"
+Part_SM_TED_Foregrip_03,泰迪尔冲锋枪前握把 03,"纵向后坐力幅度 -30%, 伤害 +5%"
+Part_SM_TED_Foregrip_04,泰迪尔冲锋枪前握把 04,"射速 +5%, 伤害 +5%"
+Part_SM_TED_Grip_01,泰迪尔冲锋枪枪托 01,"横向后坐力幅度 -30%, 射速 +5%"
+Part_SM_TED_Grip_02,泰迪尔冲锋枪枪托 02,"准心范围 -20%, 伤害 +5% 投掷后沿直线飞行，然后火箭助推"
+Part_SM_TED_Grip_03,泰迪尔冲锋枪枪托 03,"武器晃动 -30%, 弹匣容量 +10%，伤害 -5%, 准心范围 +10% 如果有分裂弹，则产生额外分裂弹"
+Part_SM_TED_Grip_04,泰迪尔冲锋枪枪托 04,"溅射伤害半径 +20%, 每次射击射弹数 +1 准心范围 +10%, 伤害 -20%, 准心范围扩散 +20%"
+Part_SM_TED_Grip_05,泰迪尔冲锋枪枪托 05,"纵向后坐力幅度 -15%, 准心范围 -20%"
+Part_SM_TED_Material_01_Common,泰迪尔冲锋枪外观（普通）,皮肤 白装 武器皮肤
+Part_SM_TED_Material_02_UnCommon,泰迪尔冲锋枪外观（罕见）,皮肤 绿装 武器皮肤
+Part_SM_TED_Material_03_Rare,泰迪尔冲锋枪外观（稀有）,皮肤 蓝装 武器皮肤
+Part_SM_TED_Material_04_VeryRare,泰迪尔冲锋枪外观（史诗）,皮肤 紫装 武器皮肤
+Part_SM_TED_Material_Beans,豆荚,皮肤 武器皮肤
+Part_SM_TED_Material_DarkArmy,黑暗军队,外观
+Part_SM_TED_Material_Earthbound,地球探险Ⅱ,外观
+Part_SM_TED_Material_NeedleGun,针击枪,外观
+Part_SM_TED_Material_NotAFlamethrower,长杆步枪,皮肤 武器皮肤
+Part_SM_TED_Material_PatMk3,泰迪尔冲锋枪外观,外观
+Part_SM_TED_Material_SpiderMind,智能枪,皮肤 武器皮肤
+Part_SM_TED_Material_TenGallon,十加仑,皮肤 武器皮肤
+Part_SM_TED_Scope_01,泰迪尔冲锋枪瞄准镜 01,1.5x
+Part_SM_TED_Scope_02,泰迪尔冲锋枪瞄准镜 02,3x
+Part_SM_TED_Scope_03,泰迪尔冲锋枪瞄准镜 03,3.1x
+Part_SM_TED_Scope_04,泰迪尔冲锋枪瞄准镜 04,全息机瞄
+Part_SM_TED_TypeMod_01,扔出后导向追踪目标,"扔出后导向追踪目标 When thrown, Home in"
+Part_SM_TED_TypeMod_02,扔出后粘住,"扔出后粘住 When thrown, Stick"
+Part_SM_TED_TypeMod_03,泰迪尔冲锋枪配件 03,"溅射伤害半径 +20%,扔出后撞击引爆 溅射伤害半径 +20%, When thrown Detonate when impacting enemy"
+Part_SM_TED_TypeMod_04,扔出后弹跳,"扔出后弹跳 When thrown, Bounce"
+Part_SR_DAL_01_Common,达尔狙击步枪外观 01,皮肤 白装 武器皮肤
+Part_SR_DAL_02_Uncommon,达尔狙击步枪外观 02,皮肤 绿装 武器皮肤
+Part_SR_DAL_03_Rare,达尔狙击步枪外观 03,皮肤 蓝装 武器皮肤
+Part_SR_DAL_04_VeryRare,达尔狙击步枪外观 04,皮肤 紫装 武器皮肤
+Part_SR_DAL_Auto_Burst,达尔狙击步枪射击模式,全自动/连发 Fire Mode Toggle Auto/Burst
+Part_SR_DAL_Auto_Single,沙鹰,全自动/点射 Fire Mode Toggle Auto/Single
+Part_SR_DAL_Barrel_01,达尔狙击步枪枪管 01,
+Part_SR_DAL_Barrel_01_A,达尔狙击步枪枪管附件 01 A,准心范围扩散 -25%
+Part_SR_DAL_Barrel_01_B,达尔狙击步枪枪管附件 01 B,准心范围 -15%
+Part_SR_DAL_Barrel_01_C,达尔狙击步枪枪管附件 01 C,准心范围 -15%
+Part_SR_DAL_Barrel_02,达尔狙击步枪枪管 02,
+Part_SR_DAL_Barrel_02_A,达尔狙击步枪枪管附件 02 A,纵向后坐力幅度 -25%
+Part_SR_DAL_Barrel_02_B,达尔狙击步枪枪管附件 02 B,伤害 +10%
+Part_SR_DAL_Barrel_02_C,达尔狙击步枪枪管附件 02 C,伤害 +10%
+Part_SR_DAL_Barrel_03,达尔狙击步枪枪管 03,
+Part_SR_DAL_Barrel_03_A,达尔狙击步枪枪管附件 03 A,射速 +10%
+Part_SR_DAL_Barrel_03_B,达尔狙击步枪枪管附件 03 B,"武器晃动 -20%, 横向后坐力幅度 -25%"
+Part_SR_DAL_Barrel_03_C,达尔狙击步枪枪管附件 03 C,射速 +10%
+Part_SR_DAL_Barrel_AutoAime,自动叹息,伤害+15% 手冲成瘾 双模式，连射和单发，射速快，子弹有一定的自动跟踪功能。
+Part_SR_DAL_Barrel_BrashisDedication,布拉希之奉献,纵向后坐力幅度 -50%，伤害 -50% 三个模拟比一个要好。 每次发射三发弹片，电击腐蚀双属性，切换时在2.2倍镜和8倍镜间变焦。
+Part_SR_DAL_Barrel_ETech,达尔狙击步枪外星枪管外星科技,弹匣容量 +5
+Part_SR_DAL_Barrel_ETech_A,达尔狙击步枪枪管附件外星科技 A,"弹道速度 +30%, 装弹速度 -10%"
+Part_SR_DAL_Barrel_ETech_MalaksBane,马拉克之祸,"弹匣容量 +5 欢迎来到结局。可在狙击枪和霰弹枪间切换, 其中狙击枪模式射出去的子弹接触到物体可以反弹"
+Part_SR_DAL_Barrel_FBolt,潜行者,弹匣容量+5 元素伤害+70% 剩下的只有冻僵的身躯。  每次发射6连发，固定冰属性，双模式，水平散布和垂直散布
+Part_SR_DAL_Barrel_SandHawk,沙鹰,装弹-25%，伤害+50%，射弹数+9，弹容量+10，准心范围+250% 捏个_x000D_猪。  9弹片，飞鹰形状弹道
+Part_SR_DAL_Barrel_WorldDestroyer,克努科罗斯,伤害 -15% 珍惜生命中的每一天。  每次射出2块紧凑的弹片 可在6倍和12倍间切换。
+Part_SR_DAL_Body,达尔狙击步枪枪身,不！可！移！除！
+Part_SR_DAL_Body_A,达尔狙击步枪配件 A,装弹速度 -10%
+Part_SR_DAL_Body_B,达尔狙击步枪配件 B,准心范围 -15%
+Part_SR_DAL_Body_C,达尔狙击步枪配件 C,准心范围 -15%
+Part_SR_DAL_Bolt_A,达尔狙击步枪枪机 A,装弹速度 -5%
+Part_SR_DAL_Bolt_B,达尔狙击步枪枪机 B,武器晃动 -20%
+Part_SR_DAL_Burst_Single,沙鹰,点射/连发 Fire Mode Toggle Burst/Single
+Part_SR_DAL_Ele_Corr,达尔狙击步枪元素,腐蚀 腐蚀
+Part_SR_DAL_Ele_Cryo,达尔狙击步枪元素：冰冻,冰冻 冰冻
+Part_SR_DAL_Ele_Fire,达尔狙击步枪元素：燃烧,燃烧 燃烧
+Part_SR_DAL_Ele_Radiation,沙鹰,辐射 辐射
+Part_SR_DAL_Ele_Shock,达尔狙击步枪元素：电击,电击 电击
+Part_SR_DAL_FiringMode_BrashisDedication,布拉希之奉献,
+Part_SR_DAL_FiringMode_Fbolt,潜行者,
+Part_SR_DAL_FiringMode_MalaksBane,马拉克之祸,
+Part_SR_DAL_Foregrip_01,达尔狙击步枪前握把 01,"纵向后坐力幅度 -30%, 弹匣容量 +10，伤害 -5%, 准心范围 +10%"
+Part_SR_DAL_Foregrip_02,达尔狙击步枪前握把 02,"横向后坐力幅度 -15%, 准心范围扩散 -30%"
+Part_SR_DAL_Foregrip_03,达尔狙击步枪前握把 03,"武器晃动 -30%, 伤害 +5%"
+Part_SR_DAL_Foregrip_04,达尔狙击步枪前握把 04,"准心范围 -10%, 射速 +5%"
+Part_SR_DAL_Foregrip_05,达尔狙击步枪前握把 05,"装弹速度 -5%, 暴击伤害 +10%"
+Part_SR_DAL_Grip_01,达尔狙击步枪握把 01,"横向后坐力幅度 -15%, 纵向后坐力幅度 -15%"
+Part_SR_DAL_Grip_02,达尔狙击步枪握把 02,"装弹速度 -5%, 准心范围 -20%"
+Part_SR_DAL_Grip_03,达尔狙击步枪握把 03,"横向后坐力幅度 -30%, 伤害 +5%"
+Part_SR_DAL_Grip_03_A,达尔狙击步枪握把附件 03 A,暴击伤害 +10%
+Part_SR_DAL_Grip_04,达尔狙击步枪握把 04,"武器晃动 -30%, 射速 +5%"
+Part_SR_DAL_Grip_05,达尔狙击步枪握把 05,"武器晃动 -30%, 横向后坐力幅度 -30%"
+Part_SR_DAL_Mag_01,达尔狙击步枪弹匣 01,"10 弹匣, 伤害 +10%"
+Part_SR_DAL_Mag_02,达尔狙击步枪弹匣 02,14 弹匣
+Part_SR_DAL_Mag_03,达尔狙击步枪弹匣 03,18 弹匣，伤害 -10%
+Part_SR_DAL_Mat_Fbolt,潜行者,外观
+Part_SR_DAL_Material_AutoAime,自动叹息,外观
+Part_SR_DAL_Material_BrashisDedication,布拉希之奉献,皮肤 武器皮肤
+Part_SR_DAL_Material_MalaksBane,马拉克之祸,皮肤 武器皮肤
+Part_SR_DAL_Rail_01,达尔狙击步枪导轨 01,
+Part_SR_DAL_Rail_02,达尔狙击步枪导轨 02,
+Part_SR_DAL_Rail_03,达尔狙击步枪导轨 03,
+Part_SR_DAL_SandHawk_Mat,沙鹰,
+Part_SR_DAL_Scope_01,达尔狙击步枪瞄准镜 01,"3.8x,  4x"
+Part_SR_DAL_Scope_01_A,达尔狙击步枪瞄准镜附件 01 A,武器晃动 -30%
+Part_SR_DAL_Scope_01_B,达尔狙击步枪瞄准镜附件 01 B,暴击伤害 +10%
+Part_SR_DAL_Scope_02,达尔狙击步枪瞄准镜 02,"5.2x,  6x"
+Part_SR_DAL_Scope_02_A,达尔狙击步枪瞄准镜附件 02 A,
+Part_SR_DAL_Scope_02_B,达尔狙击步枪瞄准镜附件 02 B,准心范围 -20%
+Part_SR_DAL_Scope_03,达尔狙击步枪瞄准镜 03,"2.4x,  6x"
+Part_SR_DAL_Scope_03_A,达尔狙击步枪瞄准镜附件 03 A,射速 +5%
+Part_SR_DAL_Scope_03_B,马拉克之祸,
+Part_SR_DAL_Scope_MalaksBane,达尔狙击步枪瞄准镜：马拉克之祸,"7.7x,  2x"
+Part_SR_DAL_Scope_SandHawk,达尔狙击步枪瞄准镜：沙鹰,"2.2x,  3x"
+Part_SR_DAL_WorldDestroyer,达尔狙击步枪外观,皮肤 武器皮肤
+Part_SR_HYP_01_Common,亥伯龙狙击步枪外观 01,皮肤 白装 武器皮肤
+Part_SR_HYP_02_Uncommon,亥伯龙狙击步枪外观 02,皮肤 绿装 武器皮肤
+Part_SR_HYP_03_Rare,亥伯龙狙击步枪外观 03,皮肤 蓝装 武器皮肤
+Part_SR_HYP_04_VeryRare,亥伯龙狙击步枪外观 04,皮肤 紫装 武器皮肤
+Part_SR_HYP_Barrel_01,大亨,
+Part_SR_HYP_Barrel_01_A,亥伯龙狙击步枪枪管附件 01 A,准心范围 -15%
+Part_SR_HYP_Barrel_01_B,亥伯龙狙击步枪枪管附件 01 B,准心范围 -15%
+Part_SR_HYP_Barrel_01_C,亥伯龙狙击步枪枪管附件 01 C,暴击伤害 +10% 准心范围扩散 +20%
+Part_SR_HYP_Barrel_02,亥伯龙狙击步枪枪管 02,
+Part_SR_HYP_Barrel_02_A,亥伯龙狙击步枪枪管附件 02 A,伤害 +10%
+Part_SR_HYP_Barrel_02_B,亥伯龙狙击步枪枪管附件 02 B,伤害 +10%
+Part_SR_HYP_Barrel_02_C,亥伯龙狙击步枪枪管附件 02 C,"暴击伤害 +10%, 近战伤害 +80%"
+Part_SR_HYP_Barrel_02_TwoTime,两次,"纵向后坐力幅度 -50%, 武器护盾值 +50%，伤害 -25% 背靠背冠军。 对护盾造成高额伤害，并且在护盾展开时被子弹击中有几率将子弹填充弹夹中。"
+Part_SR_HYP_Barrel_03,技术专家,
+Part_SR_HYP_Barrel_03_A,亥伯龙狙击步枪枪管附件 03 A,射速 +10%
+Part_SR_HYP_Barrel_03_B,亥伯龙狙击步枪枪管附件 03 B,射速 +10%
+Part_SR_HYP_Barrel_03_C,亥伯龙狙击步枪枪管附件 03 C,准心范围 -15%
+Part_SR_HYP_Barrel_ETech,巢穴之母,弹匣容量+8 异形枪管
+Part_SR_HYP_Barrel_ETech_A,亥伯龙狙击步枪外星科技枪管 A,武器护盾容量 +25%，暴击伤害 +10%
+part_sr_hyp_barrel_etecha,,武器护盾容量+25% 暴击伤害+10% 异形枪管配件
+Part_SR_HYP_Barrel_Masterwork,大师级十字弓,"准心范围 -50%, 暴击伤害 +50%, 装弹时间 -50%, 伤害 +250% 所有的矮人工艺都是最好的。高伤害，单发弹药，弹道呈抛物线。"
+Part_SR_HYP_Barrel_Narp,纳普,你那朵和平的小白花遭受了什么呢？ 装弹时，剩余弹药将会为下一个弹匣提供加成，1发增加20%
+Part_SR_HYP_Barrel_Tankman,坦克侠护盾,弹匣容量 +4 一日为肉盾，终生做坦克  每次击杀可以提高下个弹匣子弹的武器伤害
+Part_SR_HYP_Barrel_Woodblocks,暴恐分子,弹匣容量 +10 纵向后坐力幅度-50% 暴击伤害+100% 伤害 -20% 除非你是想找死，不然你不会想去暴恐区  高弹容，每次射击为4连发且后坐力较大
+Part_SR_HYP_Body,亥伯龙狙击步枪枪身,不！可！移！除！
+Part_SR_HYP_Body_A,亥伯龙狙击步枪配件 A,装弹时间 -10%
+Part_SR_HYP_Body_B,亥伯龙狙击步枪配件 B,武器护盾值 +25%
+Part_SR_HYP_Body_C,亥伯龙狙击步枪配件 C,伤害 +10%
+Part_SR_HYP_Ele_Corr,亥伯龙狙击步枪元素,腐蚀
+Part_SR_HYP_Ele_Cryo,亥伯龙狙击步枪元素：冰冻,冰冻
+Part_SR_HYP_Ele_Fire,亥伯龙狙击步枪元素：燃烧,燃烧
+Part_SR_HYP_Ele_Radiation,亥伯龙狙击步枪元素：辐射,辐射
+Part_SR_HYP_Ele_Shock,亥伯龙狙击步枪元素：电击,电击
+Part_SR_HYP_Grip_01,亥伯龙狙击步枪握把 01,纵向后坐力幅度 -30%
+Part_SR_HYP_Grip_02,亥伯龙狙击步枪握把 02,伤害 +5%
+Part_SR_HYP_Grip_03,亥伯龙狙击步枪握把 03,准心范围 -20%
+Part_SR_HYP_Grip_04,亥伯龙狙击步枪握把 04,"弹匣容量 +3, 准心范围 +10%, 伤害 -5%"
+Part_SR_HYP_Mag_01,亥伯龙狙击步枪弹匣 01,10 弹匣
+Part_SR_HYP_Mag_02,亥伯龙狙击步枪弹匣 02,"7 弹匣, 伤害 +10%"
+Part_SR_HYP_Mag_03,亥伯龙狙击步枪弹匣 03,14 弹匣 伤害 -10%
+Part_SR_HYP_Mag_MasterworkCrossbow,亥伯龙狙击步枪弹匣：大师级十字弓,1 弹匣，伤害 -10% 十字弓弹匣
+Part_SR_HYP_Masterwork,亥伯龙狙击步枪外观,皮肤 武器皮肤
+Part_SR_HYP_Mat_TwoTime,两次,皮肤 武器皮肤
+Part_SR_HYP_Material_Narp,纳普,外观
+Part_SR_HYP_Rail_01,亥伯龙狙击步枪导轨 01,
+Part_SR_HYP_Rail_02,亥伯龙狙击步枪导轨 02,武器护盾值 +15%
+Part_SR_HYP_Rail_03,亥伯龙狙击步枪导轨 03,
+Part_SR_HYP_Scope_01,亥伯龙狙击步枪瞄准镜 01,5.7倍镜
+Part_SR_HYP_Scope_01_A,亥伯龙狙击步枪瞄准镜附件 01 A,准心范围-20%
+Part_SR_HYP_Scope_01_B,亥伯龙狙击步枪瞄准镜附件 01 B,无属性
+Part_SR_HYP_Scope_01_TwoTime,亥伯龙狙击步枪瞄准镜 01,2.6x机瞄
+Part_SR_HYP_Scope_02,亥伯龙狙击步枪瞄准镜 02,8倍镜
+Part_SR_HYP_Scope_02_A,亥伯龙狙击步枪瞄准镜附件 02 A,武器晃动-30%
+Part_SR_HYP_Scope_02_B,亥伯龙狙击步枪瞄准镜附件 02 B,射速+5%
+Part_SR_HYP_Scope_03,亥伯龙狙击步枪瞄准镜 03,5.5倍镜
+Part_SR_HYP_Scope_03_A,亥伯龙狙击步枪瞄准镜附件 03 A,暴击伤害+10%
+Part_SR_HYP_Scope_03_B,亥伯龙狙击步枪瞄准镜附件 03 B,无属性
+Part_SR_HYP_Shield_01,亥伯龙狙击步枪配件 01,"射速 +5%, 武器生成护盾 武器生成护盾吸收伤害"
+Part_SR_HYP_Shield_02,亥伯龙狙击步枪配件 02,纵向后坐力幅度 -30% 护盾吸收所有伤害短时间内提升武器伤害
+Part_SR_HYP_Shield_03,亥伯龙狙击步枪配件 03,暴击伤害 +10% 护盾吸收所有伤害并将其反弹给攻击者
+Part_SR_HYP_Shield_04,亥伯龙狙击步枪配件 04,准心范围 -10% 护盾吸收所有伤害全部转化为武器弹匣中的子弹
+Part_SR_HYP_Stock_01,亥伯龙狙击步枪枪托 01,"准心范围 -20%, 伤害 +5%"
+Part_SR_HYP_Stock_02,亥伯龙狙击步枪枪托 02,武器晃动 -20%
+Part_SR_HYP_Stock_03,亥伯龙狙击步枪枪托 03,"纵向后坐力幅度 -30%, 暴击伤害 +10%"
+Part_SR_HYP_Stock_04,亥伯龙狙击步枪枪托 04,"装弹时间 -5%, 射速 +5%"
+Part_SR_HYP_Tankman,亥伯龙狙击步枪外观,皮肤 武器皮肤
+Part_SR_HYP_Woodblocks,亥伯龙狙击步枪外观,皮肤 武器皮肤
+Part_SR_HYP_Zero,,皮肤 武器皮肤
+Part_SR_HYP_ZeroForPlayer,空指针,射速+30% 伤害+20% :-D  弹夹子弹越少，暴击越高。 皮肤 武器皮肤
+Part_SR_JAK_01_Common,雅各布斯狙击步枪外观 01,皮肤 白装 武器皮肤
+Part_SR_JAK_02_Uncommon,雅各布斯狙击步枪外观 02,皮肤 绿装 武器皮肤
+Part_SR_JAK_03_Rare,雅各布斯狙击步枪外观 03,皮肤 蓝装 武器皮肤
+Part_SR_JAK_04_VeryRare,雅各布斯狙击步枪外观 04,皮肤 紫装 武器皮肤
+Part_SR_JAK_Barrel_01,雅各布斯狙击步枪枪管 01,
+Part_SR_JAK_Barrel_01_A,雅各布斯狙击步枪枪管附件 01 A,射速 +10%
+Part_SR_JAK_Barrel_01_B,雅各布斯狙击步枪枪管附件 01 B,"武器晃动 -20%, 横向后坐力幅度 -25%, 纵向后坐力幅度 -25% 消声器"
+Part_SR_JAK_Barrel_01_C,雅各布斯狙击步枪枪管附件 01 C,射速 +10%
+Part_SR_JAK_Barrel_02,雅各布斯狙击步枪枪管 02,
+Part_SR_JAK_Barrel_02_A,雅各布斯狙击步枪枪管附件 02 A,"伤害 +10%, 近战伤害 +80%"
+Part_SR_JAK_Barrel_02_A_Disruptor,离子分裂器,
+Part_SR_JAK_Barrel_02_B,雅各布斯狙击步枪枪管附件 02 B,准心范围 -15%
+Part_SR_JAK_Barrel_02_C,雅各布斯狙击步枪枪管附件 02 C,"武器晃动 -20%, 准心范围 -15%"
+Part_SR_JAK_Barrel_03,雅各布斯狙击步枪枪管 03,
+Part_SR_JAK_Barrel_03_A,雅各布斯狙击步枪枪管附件 03 A,伤害 +10%
+Part_SR_JAK_Barrel_03_B,雅各布斯狙击步枪枪管附件 03 B,暴击伤害 +10%
+Part_SR_JAK_Barrel_03_C,雅各布斯狙击步枪枪管附件 03 C,暴击伤害 +10%
+Part_SR_JAK_Barrel_Disruptor,离子分裂器,后坐力高度 -50%，伤害 +200%，装填时间 -25%，精准度 -30%，后坐力宽度 -50%，准心扩散 -30%，弹匣容量 +50%
+Part_SR_JAK_Barrel_Hunted,猎物,"伤害 -20%, 射速 -20% 死透了。  对机器人伤害+175%。"
+Part_SR_JAK_Barrel_Hunter,猎人,射速 -20% 真大。  对生物伤害+175%。
+Part_SR_JAK_Barrel_Huntress,女猎人,"伤害 -20%, 射速 -20% 真气人。 对人形伤害+175%"
+Part_SR_JAK_Barrel_Monocle,单片镜,"准心范围 -75%, 纵向后坐力幅度 -50%，伤害 -50% 一个就够了。 高倍率倍镜，开镜时大幅度提高暴击倍率"
+Part_SR_JAK_Body,雅各布斯狙击步枪枪身,不！可！移！除！
+Part_SR_JAK_Body_A,雅各布斯狙击步枪配件 A,伤害 +10%
+Part_SR_JAK_Body_B,雅各布斯狙击步枪配件 B,装弹速度 -10%
+Part_SR_JAK_Body_C,雅各布斯狙击步枪配件 C,射速 +10%
+Part_SR_JAK_Bolt_01,雅各布斯狙击步枪枪机 01,
+Part_SR_JAK_Bolt_02,雅各布斯狙击步枪枪机 02,伤害 +25%
+Part_SR_JAK_Bolt_03,雅各布斯狙击步枪枪机 03,伤害 +10%
+Part_SR_JAK_Bolt_BirdofPrey,猛禽,
+Part_SR_JAK_Bolt_CockyBastard,自大的混蛋,暴击伤害+25% 太好了 小子 爆头时额外增加100%电击伤害
+Part_SR_JAK_Bolt_Disruptor,离子分裂器,
+Part_SR_JAK_Bolt_Headsplosion,爆头,"溅射伤害半径 +100，伤害 -6.2%, 暴击伤害 -50% 这样的事天天都有  子弹击中造成爆炸，暴击弹射3发子弹"
+Part_SR_JAK_Bolt_IceQueen,冰雪女王,"元素伤害 +50%, 伤害 +25% 随它吧！  暴击时向最近的敌人发射2枚冰冻子弹"
+Part_SR_JAK_Bolt_Skullmasher,碎颅者,每次射击的射弹数+4 伤害-37.5% 准心范围+150% 纵向后坐力幅度+125% 准心范围扩散+700% 让你头痛欲裂 多射弹高伤害
+Part_SR_JAK_Bolt_UnseenThreat,看不见的威胁,伤害+75% 品尝恐惧 暴击时产生三个射弹追踪攻击目标
+Part_SR_JAK_Bolt_WeddingInvite,婚礼请帖,你会是那个和我共度余生的人吗？ 火属性冰弹片暴击时会造成一个新星 随额外元素加成增加新星爆炸数量
+Part_SR_JAK_Foregrip_01,雅各布斯狙击步枪前握把 01,"纵向后坐力幅度 -30%, 准心范围 -10%"
+Part_SR_JAK_Foregrip_02,雅各布斯狙击步枪前握把 02,"横向后坐力幅度 -15%, 纵向后坐力幅度 -30%"
+Part_SR_JAK_Foregrip_03,雅各布斯狙击步枪前握把 03,暴击伤害 +10%
+Part_SR_JAK_Foregrip_04,雅各布斯狙击步枪前握把 04,"武器晃动 -30%, 伤害 +5%"
+Part_SR_JAK_Foregrip_05,雅各布斯狙击步枪前握把 05,"装弹速度 -5%, 射速 +5%"
+Part_SR_JAK_IceQueen,雅各布斯狙击步枪外观,皮肤 武器皮肤
+Part_SR_JAK_Mag_01,雅各布斯狙击步枪弹匣 01,8 弹匣，伤害 -10%
+Part_SR_JAK_Mag_02,雅各布斯狙击步枪弹匣 02,8 弹匣
+Part_SR_JAK_Mag_03,雅各布斯狙击步枪弹匣 03,4 弹匣，伤害 +10%
+Part_SR_JAK_MAT_CockyBastard,自大狂,
+Part_SR_JAK_MAT_Monocle,雅各布斯狙击步枪外观：单片镜,皮肤 武器皮肤
+Part_SR_JAK_MAT_Skullmasher,碎颅者,
+Part_SR_JAK_Mat_WeddingInvite,婚礼请帖,外观
+Part_SR_JAK_Material_BirdofPrey,猛禽,外观
+Part_SR_JAK_Material_Disruptor,离子分裂器,外观
+Part_SR_JAK_Material_Hammerlock,,皮肤 武器皮肤
+Part_SR_JAK_Material_Headsplosion,爆头,皮肤 武器皮肤
+Part_SR_JAK_MAterial_Hunter,雅各布斯狙击步枪外观,皮肤 武器皮肤
+Part_SR_JAK_Material_UnseenThreat,未知威胁,外观
+Part_SR_JAK_Scope_01,雅各布斯狙击步枪瞄准镜 01,
+Part_SR_JAK_Scope_01_A,雅各布斯狙击步枪瞄准镜附件 01 A,准心范围-20%
+Part_SR_JAK_Scope_01_B,雅各布斯狙击步枪瞄准镜附件 01 B,9.7倍镜
+Part_SR_JAK_Scope_02,雅各布斯狙击步枪瞄准镜 02,装填时间 -5%，精准度 -20%
+Part_SR_JAK_Scope_02_A,雅各布斯狙击步枪瞄准镜附件 02 A,8.4倍镜
+Part_SR_JAK_Scope_02_B,雅各布斯狙击步枪瞄准镜附件 02 B,暴击伤害+10%
+Part_SR_JAK_Scope_03,雅各布斯狙击步枪瞄准镜 03,
+Part_SR_JAK_Scope_03_A,雅各布斯狙击步枪瞄准镜附件 03 A,横向后坐力幅度-25% 纵向后坐力幅度-25%
+Part_SR_JAK_Scope_03_B,雅各布斯狙击步枪瞄准镜附件 03 B,射速+5%
+Part_SR_JAK_Stock_01,雅各布斯狙击步枪枪托 01,"准心范围扩散 -20%, 暴击伤害 +10%"
+Part_SR_JAK_Stock_01_A,雅各布斯狙击步枪枪托附件 01 A,纵向后坐力幅度 -15%
+Part_SR_JAK_Stock_02,雅各布斯狙击步枪枪托 02,"装弹速度 -5%, 准心范围 -20%"
+Part_SR_JAK_Stock_02_A,雅各布斯狙击步枪枪托附件 02 A,装弹速度 -5%
+Part_SR_JAK_Stock_03,雅各布斯狙击步枪枪托 03,"横向后坐力幅度 -30%, 伤害 +5%"
+Part_SR_JAK_Stock_03_A,雅各布斯狙击步枪枪托附件 03 A,伤害 +5%
+Part_SR_JAK_Stock_04,雅各布斯狙击步枪枪托 04,"武器晃动 -30%, 纵向后坐力幅度 -15%"
+Part_SR_JAK_Stock_04_A,雅各布斯狙击步枪枪托附件 04 A,射速 +5%
+Part_SR_JAK_Stock_05,雅各布斯狙击步枪枪托 05,"准心范围扩散 -20%, 弹匣容量 +10%"
+Part_SR_JAK_Stock_05_A,雅各布斯狙击步枪枪托附件 05 A,武器晃动 -30%
+Part_SR_VLA_Barrel_01,弗拉多夫狙击步枪枪管 01,
+Part_SR_VLA_Barrel_01_A,弗拉多夫狙击步枪枪管附件 01 A,准心范围扩散 -25%
+Part_SR_VLA_Barrel_01_B,弗拉多夫狙击步枪枪管附件 01 B,射速 +10%
+Part_SR_VLA_Barrel_01_C,弗拉多夫狙击步枪枪管附件 01 C,射速 +10%
+Part_SR_VLA_Barrel_02,炮狙,
+Part_SR_VLA_Barrel_02_A,弗拉多夫狙击步枪枪管附件 02 A,"装弹时间 -10%, 准心范围扩散 -25%"
+Part_SR_VLA_Barrel_02_B,弗拉多夫狙击步枪枪管附件 02 B,"准心范围扩散 -25%, 弹匣容量 +10%"
+Part_SR_VLA_Barrel_02_C,弗拉多夫狙击步枪枪管附件 02 C,准心范围 -15%
+Part_SR_VLA_Barrel_03,罗曼史,搭配 下轨道4
+Part_SR_VLA_Barrel_03_A,弗拉多夫狙击步枪枪管附件 03 A,伤害 +10%
+Part_SR_VLA_Barrel_03_B,弗拉多夫狙击步枪枪管附件 03 B,射速 +10%
+Part_SR_VLA_Barrel_03_C,弗拉多夫狙击步枪枪管附件 03 C,伤害 +10%
+Part_SR_VLA_Barrel_Boogeyman,怪物,"异形枪管 ，准星范围-90%，横向后坐力-60%，伤害+70%，弹匣容量+12，溅射伤害半径+100,武器晃动-90%,精准度扩散-75%，纵向后坐力-75% 看你往哪里逃！  完成击杀时生成一只怪物的几率。较高几率不会消耗弹药。"
+Part_SR_VLA_Barrel_ETech,弗拉多夫狙击步枪外星枪管外星科技,弹匣容量 +12
+Part_SR_VLA_Barrel_ETech_A,弗拉多夫狙击步枪枪管附件外星科技 A,
+Part_SR_VLA_Barrel_Lyuda,莉尤达,暴击伤害 +40%，伤害 -20% 男性杀手  枪管必然为三管且射速较高，每次射击水平分裂出三发子弹
+Part_SR_VLA_Barrel_Mod_Boogeyman,弗拉多夫狙击步枪枪管附件：怪物,怪物专属枪管配件，伤害+10%
+Part_SR_VLA_Barrel_Prison,冷狱,"元素伤害 +20%, 伤害 +20% 说“别动”！  高额的冰冻效果，必然的两连发和下挂火箭弹配件"
+Part_SR_VLA_Barrel_Septimator,第七人首领,弹匣容量+21 ，伤害+100% 我常希望能在地狱享受到天堂的安逸。连发高射速，狙击和霰弹模式切换，霰弹会缓慢自动上弹
+Part_SR_VLA_Barrel_Septimator_Epic,第七人(紫),弹匣容量+21 ，伤害+100% 六发也不够啊。连发高射速，狙击和霰弹模式切换，霰弹会缓慢自动上弹
+Part_SR_VLA_Body,弗拉多夫狙击步枪枪身,不！可！移！除！
+Part_SR_VLA_Body_A,弗拉多夫狙击步枪配件 A,伤害 +10%
+Part_SR_VLA_Body_B,弗拉多夫狙击步枪配件 B,准心范围扩散 -25%
+Part_SR_VLA_Body_C,弗拉多夫狙击步枪配件 C,射速 +10%
+Part_SR_VLA_Elemental_Corr,弗拉多夫狙击步枪元素,腐蚀
+Part_SR_VLA_Elemental_Cryo,弗拉多夫狙击步枪元素：冰冻,冰冻
+Part_SR_VLA_Elemental_Fire,弗拉多夫狙击步枪元素：燃烧,燃烧
+Part_SR_VLA_Elemental_Radiation,弗拉多夫狙击步枪元素：辐射,辐射
+Part_SR_VLA_Elemental_Shock,弗拉多夫狙击步枪元素：电击,电击
+Part_SR_VLA_Foregrip_01,弗拉多夫狙击步枪前握把 01,"装弹时间 -5%, 准心范围扩散 -30%"
+Part_SR_VLA_Foregrip_02,弗拉多夫狙击步枪前握把 02,"纵向后坐力幅度 -30%, 弹匣容量 +10%"
+Part_SR_VLA_Foregrip_03,弗拉多夫狙击步枪前握把 03,"横向后坐力幅度 -15%, 伤害 +5%"
+Part_SR_VLA_Foregrip_04,弗拉多夫狙击步枪前握把 04,"武器晃动 -30%, 横向后坐力幅度 -15%"
+Part_SR_VLA_Foregrip_05,弗拉多夫狙击步枪前握把 05,"准心范围 -10%, 射速 +5%"
+Part_SR_VLA_Grip_01,弗拉多夫狙击步枪握把 01,"武器晃动 -30%, 横向后坐力幅度 -30%"
+Part_SR_VLA_Grip_02,弗拉多夫狙击步枪握把 02,"纵向后坐力幅度 -15%, 准心范围 -20%"
+Part_SR_VLA_Grip_03,弗拉多夫狙击步枪握把 03,"武器晃动 -30%, 射速 +5%"
+Part_SR_VLA_Grip_04,弗拉多夫狙击步枪握把 04,"准心范围扩散 -20%, 伤害 +5%"
+Part_SR_VLA_Grip_05,弗拉多夫狙击步枪握把 05,"每次射击射弹数 +1, 弹匣容量 +10% 伤害 -24%, 准心范围扩散 +20%, 准心范围 +21%"
+Part_SR_VLA_Mag_01,弗拉多夫狙击步枪弹匣 01,"15 弹匣, 伤害 +5%"
+Part_SR_VLA_Mag_02,弗拉多夫狙击步枪弹匣 02,20 弹匣 伤害 -10%
+Part_SR_VLA_Mag_03,弗拉多夫狙击步枪弹匣 03,"10 弹匣, 伤害 +26.5"
+Part_SR_VLA_Material_01_Common,弗拉多夫狙击步枪外观（普通）,皮肤 白装 武器皮肤
+Part_SR_VLA_Material_02_Uncommon,弗拉多夫狙击步枪外观（罕见）,皮肤 绿装 武器皮肤
+Part_SR_VLA_Material_03_Rare,弗拉多夫狙击步枪外观（稀有）,皮肤 蓝装 武器皮肤
+Part_SR_VLA_Material_04_VeryRare,弗拉多夫狙击步枪外观（史诗）,皮肤 紫装 武器皮肤
+Part_SR_VLA_Material_Boogeyman,怪物,外观
+Part_SR_VLA_Material_Lyuda,莉尤达,皮肤 武器皮肤
+Part_SR_VLA_Material_Prison,冷狱,皮肤 武器皮肤
+Part_SR_VLA_Material_Septimator,第七人,外观
+part_sr_vla_mordecai_material,,皮肤 武器皮肤
+Part_SR_VLA_Scope_01,弗拉多夫狙击步枪瞄准镜 01,"7,7x"
+Part_SR_VLA_Scope_01_A,弗拉多夫狙击步枪瞄准镜附件 01 A,武器晃动 -30%
+Part_SR_VLA_Scope_01_B,弗拉多夫狙击步枪瞄准镜附件 01 B,
+Part_SR_VLA_Scope_02,弗拉多夫狙击步枪瞄准镜 02,5.0X
+Part_SR_VLA_Scope_02_A,弗拉多夫狙击步枪瞄准镜附件 02 A,伤害 +5%
+Part_SR_VLA_Scope_02_B,弗拉多夫狙击步枪瞄准镜附件 02 B,伤害 +5%
+Part_SR_VLA_Scope_03,弗拉多夫狙击步枪瞄准镜 03,8.2x
+Part_SR_VLA_Scope_03_A,弗拉多夫狙击步枪瞄准镜附件 03 A,弹匣容量 +10%
+Part_SR_VLA_Scope_03_B,弗拉多夫狙击步枪瞄准镜附件 03 B,射速 +5%
+Part_SR_VLA_Underbarrel_01,弗拉多夫狙击步枪下挂 01,"武器下挂霰弹枪 , 4 弹匣"
+Part_SR_VLA_Underbarrel_01_A,弗拉多夫狙击步枪配件 01 A,武器下挂霰弹枪 弹匣容量 +50%
+Part_SR_VLA_Underbarrel_02,弗拉多夫狙击步枪下挂 02,击发模块（需要搭配榴弹模组）
+Part_SR_VLA_Underbarrel_02_Double,弗拉多夫狙击步枪下挂 2 02,武器下挂两发榴弹发射器
+Part_SR_VLA_Underbarrel_02_Single,弗拉多夫狙击步枪下挂 2 02,武器下挂榴弹发射器
+Part_SR_VLA_Underbarrel_03,弗拉多夫狙击步枪下挂 03,武器带有双脚架
+Part_SR_VLA_Underbarrel_04,弗拉多夫狙击步枪下挂 04,"额外枪管, 射速 +35% 罗曼史专属"
+Part_SR_VLA_Underbarrel_04_A,弗拉多夫狙击步枪配件 04 A,射速 +5%
+Part_SR_VLA_Underbarrel_04_B,弗拉多夫狙击步枪配件 04 B,充能时间 -20%
+Part_SR_VLA_Underbarrel_04_C,弗拉多夫狙击步枪配件 04 C,射速 +5%
+Part_SR_VLA_Underbarrel_Mod_Boogeyman,弗拉多夫狙击步枪下挂：怪物,怪物专属下挂配件，射速+5%
+Part_SR_VLA_Underbarrel_RPG_Septimator,第七人首领,
+Part_SR_VLA_Underbarrel_RPG_Single_Septimator,第七人首领,
+Part_SR_VLA_Underbarrel_SG_Septimator,弗拉多夫狙击步枪下挂：第七人,带4发弹匣下挂霰弹，弹匣将通过背包逐渐生成弹药 第七人首领专属
+Shield_Part_Aug_00_None,无,
+Shield_Part_Aug_HYP_LGD_Transformer,变形金刚,难以置信。     将100%电击伤害转化为护盾；40%几率会吸收子弹并将其添加到弹药中
+Shield_Part_Body_01_Anshin,安欣枪身 01,
+Shield_Part_Body_02_Pangolin,穿山甲枪身 02,
+Shield_Part_Body_03_Hyperion,亥伯龙枪身 03,
+Shield_Part_Element_Corrosive,腐蚀,元素抗性加成
+Shield_Part_Element_Corrosive_OldGod,腐蚀,"元素抗性加成, +20%对应元素伤害"
+Shield_Part_Element_Corrosive_Ventilator,毒气面罩,
+Shield_Part_Element_Cryo,冰,元素抗性加成
+Shield_Part_Element_Cryo_OldGod,冰,"元素抗性加成, +20%对应元素伤害"
+Shield_Part_Element_Fire,火,元素抗性加成
+Shield_Part_Element_Fire_OldGod,火,元素抗性加成，+20%对应元素伤害
+Shield_Part_Element_Normal,无属性,
+Shield_Part_Element_Radiation,辐射,元素抗性加成
+Shield_Part_Element_Radiation_OldGod,辐射,"元素抗性加成, +20%对应元素伤害"
+Shield_Part_Element_Shock,电,元素抗性加成
+Shield_Part_Element_Shock_OldGod,电,"元素抗性加成, +20%对应元素伤害"
+Shield_Part_Mat_HYP_LGD_Transformer,变形金刚,外观
+Shield_Part_Mat_OldGod,旧神,外观
+Shield_Part_Material_Anshin_01_Common,安欣护盾外观（普通）,外观
+Shield_Part_Material_Anshin_02_Uncommon,安欣护盾外观（罕见）,外观
+Shield_Part_Material_Anshin_03_Rare,安欣护盾外观（稀有）,外观
+Shield_Part_Material_Anshin_04_VeryRare,安欣护盾外观（史诗）,外观
+Shield_Part_Material_Hyperion_01_Common,亥伯龙护盾外观（普通）,外观
+Shield_Part_Material_Hyperion_02_Uncommon,亥伯龙护盾外观（罕见）,外观
+Shield_Part_Material_Hyperion_03_Rare,4N631循环,外观
+Shield_Part_Material_Hyperion_04_VeryRare,亥伯龙护盾外观（史诗）,外观
+Shield_Part_Material_Pangolin_01_Common,穿山甲护盾外观（普通）,外观
+Shield_Part_Material_Pangolin_02_Uncommon,穿山甲护盾外观（罕见）,外观
+Shield_Part_Material_Pangolin_03_Rare,咖啡因先生,外观
+Shield_Part_Material_Pangolin_04_VeryRare,神力之井,外观
+shield_part_rarity_01_common,普通,定义词条对属性无影响
+shield_part_rarity_02_uncommon,罕见,定义词条对属性无影响
+shield_part_rarity_03_rare,稀有,定义词条对属性无影响
+shield_part_rarity_04_veryrare,非常稀有,定义词条对属性无影响
+shield_part_rarity_05_legendary,传奇,定义词条对属性无影响
+Shield_Part_Rarity_Anshin_01_Common,护盾稀有度：普通,定义护盾稀有度（不改变属性）
+Shield_Part_Rarity_Anshin_02_Uncommon,护盾稀有度：罕见,定义护盾稀有度（不改变属性）
+Shield_Part_Rarity_Anshin_03_Rare,护盾稀有度：稀有,定义护盾稀有度（不改变属性）
+Shield_Part_Rarity_Anshin_04_VeryRare,护盾稀有度：史诗,定义护盾稀有度（不改变属性）
+Shield_Part_Rarity_Anshin_05_Legendary,护盾稀有度：传奇,定义护盾稀有度（不改变属性）
+Shield_Part_Rarity_Hyperion_01_Common,护盾稀有度：普通,定义护盾稀有度（不改变属性）
+Shield_Part_Rarity_Hyperion_02_Uncommon,护盾稀有度：罕见,定义护盾稀有度（不改变属性）
+Shield_Part_Rarity_Hyperion_03_Rare,护盾稀有度：稀有,定义护盾稀有度（不改变属性）
+Shield_Part_Rarity_Hyperion_04_VeryRare,护盾稀有度：史诗,定义护盾稀有度（不改变属性）
+Shield_Part_Rarity_Hyperion_05_Legendary,护盾稀有度：传奇,定义护盾稀有度（不改变属性）
+Shield_Part_Rarity_Pangolin_01_Common,护盾稀有度：普通,定义护盾稀有度（不改变属性）
+Shield_Part_Rarity_Pangolin_02_Uncommon,护盾稀有度：罕见,定义护盾稀有度（不改变属性）
+Shield_Part_Rarity_Pangolin_03_Rare,护盾稀有度：稀有,定义护盾稀有度（不改变属性）
+Shield_Part_Rarity_Pangolin_04_VeryRare,护盾稀有度：史诗,定义护盾稀有度（不改变属性）
+Shield_Part_Rarity_Pangolin_05_Legendary,护盾稀有度：传奇,定义护盾稀有度（不改变属性）

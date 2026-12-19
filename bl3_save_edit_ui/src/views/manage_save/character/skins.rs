@@ -12,7 +12,8 @@ use bl3_save_edit_core::game_data::{
 
 use crate::bl3_ui::{Bl3Message, InteractionMessage};
 use crate::bl3_ui_style::Bl3UiStyle;
-use crate::resources::fonts::JETBRAINS_MONO;
+use crate::i18n::{is_chinese, tr_label};
+use crate::resources::fonts::{CJK_FONT, JETBRAINS_MONO};
 use crate::views::manage_save::character::{
     CharacterSkinSelectedMessage, SaveCharacterInteractionMessage,
 };
@@ -71,7 +72,7 @@ impl SkinPickList {
         let on_selected = self.on_selected.clone();
 
         let available_skins = if let Some(player_class) = player_class {
-            let player_class_s = player_class.to_string().to_lowercase();
+            let player_class_s = player_class.ident().to_lowercase();
 
             self.available_skins
                 .iter()
@@ -88,7 +89,7 @@ impl SkinPickList {
 
         Container::new(
             LabelledElement::create(
-                &self.name,
+                tr_label(&self.name),
                 Length::Units(self.name_width),
                 PickList::new(
                     &mut self.pick_list,
@@ -102,7 +103,11 @@ impl SkinPickList {
                         )
                     },
                 )
-                .font(JETBRAINS_MONO)
+                .font(if is_chinese() {
+                    CJK_FONT
+                } else {
+                    JETBRAINS_MONO
+                })
                 .text_size(17)
                 .width(Length::Fill)
                 .padding(10)

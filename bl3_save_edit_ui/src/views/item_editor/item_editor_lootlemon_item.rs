@@ -5,7 +5,8 @@ use bl3_save_edit_core::bl3_item::Bl3Item;
 
 use crate::bl3_ui::{Bl3Message, InteractionMessage};
 use crate::bl3_ui_style::Bl3UiStyleCustomNoBorder;
-use crate::resources::fonts::JETBRAINS_MONO_BOLD;
+use crate::i18n::tr;
+use crate::resources::fonts::{font_for_text, JETBRAINS_MONO_BOLD};
 use crate::views::item_editor::item_button_style::ItemEditorListButtonStyle;
 use crate::views::item_editor::{list_item_contents, ItemEditorInteractionMessage};
 use crate::views::InteractionExt;
@@ -37,8 +38,8 @@ impl ItemEditorLootlemonItem {
             .push(
                 Button::new(
                     &mut self.import_button_state,
-                    Text::new("Import Item")
-                        .font(JETBRAINS_MONO_BOLD)
+                    Text::new(tr("Import Item", "导入物品"))
+                        .font(font_for_text(tr("Import Item", "导入物品"), JETBRAINS_MONO_BOLD))
                         .size(16)
                         .horizontal_alignment(Horizontal::Center),
                 )
@@ -52,8 +53,11 @@ impl ItemEditorLootlemonItem {
             .push(
                 Button::new(
                     &mut self.open_lootlemon_button_state,
-                    Text::new("Open on Lootlemon ➜")
-                        .font(JETBRAINS_MONO_BOLD)
+                    Text::new(tr("Open on Lootlemon ➜", "在 Lootlemon 打开 ➜"))
+                        .font(font_for_text(
+                            tr("Open on Lootlemon ➜", "在 Lootlemon 打开 ➜"),
+                            JETBRAINS_MONO_BOLD,
+                        ))
                         .size(16)
                         .horizontal_alignment(Horizontal::Center),
                 )

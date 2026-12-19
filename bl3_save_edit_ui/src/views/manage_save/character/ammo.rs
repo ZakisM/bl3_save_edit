@@ -11,7 +11,8 @@ use bl3_save_edit_core::bl3_save::ammo::AmmoPool;
 
 use crate::bl3_ui::{Bl3Message, InteractionMessage};
 use crate::bl3_ui_style::{Bl3UiStyle, Bl3UiTooltipStyle};
-use crate::resources::fonts::{JETBRAINS_MONO, JETBRAINS_MONO_BOLD};
+use crate::i18n::{is_chinese, tr, tr_label};
+use crate::resources::fonts::{font_for_text, JETBRAINS_MONO, JETBRAINS_MONO_BOLD};
 use crate::views::manage_save::character::{CharacterAmmoMessage, SaveCharacterInteractionMessage};
 use crate::views::manage_save::ManageSaveInteractionMessage;
 use crate::views::InteractionExt;
@@ -51,12 +52,14 @@ impl AmmoSetterField {
         let on_changed = self.on_changed.clone();
         let minimum = 0;
         let maximum = self.ammo_pool.maximum();
+        let name = tr_label(&self.name);
+        let name_font = font_for_text(&name, JETBRAINS_MONO);
 
         Row::new()
             .push(
-                TextMargin::new(&self.name, self.text_margin)
+                TextMargin::new(&name, self.text_margin)
                     .0
-                    .font(JETBRAINS_MONO)
+                    .font(name_font)
                     .size(17)
                     .color(Color::from_rgb8(220, 220, 220))
                     .width(Length::FillPortion(8)),
@@ -83,12 +86,16 @@ impl AmmoSetterField {
                     .size(17)
                     .style(Bl3UiStyle)
                     .into_element(),
-                    format!("Amount must be between {} and {}", minimum, maximum),
+                    if is_chinese() {
+                        format!("数值必须在 {} 到 {} 之间", minimum, maximum)
+                    } else {
+                        format!("Amount must be between {} and {}", minimum, maximum)
+                    },
                     tooltip::Position::Top,
                 )
                 .gap(10)
                 .padding(10)
-                .font(JETBRAINS_MONO)
+                .font(if is_chinese() { crate::resources::fonts::CJK_FONT } else { JETBRAINS_MONO })
                 .size(17)
                 .style(Bl3UiTooltipStyle),
             )
@@ -134,8 +141,11 @@ impl AmmoSetter {
             Column::new()
                 .push(
                     Container::new(
-                        Text::new("Ammo Amounts")
-                            .font(JETBRAINS_MONO_BOLD)
+                        Text::new(tr("Ammo Amounts", "弹药数量"))
+                            .font(font_for_text(
+                                tr("Ammo Amounts", "弹药数量"),
+                                JETBRAINS_MONO_BOLD,
+                            ))
                             .size(17)
                             .color(Color::from_rgb8(242, 203, 5)),
                     )
@@ -167,8 +177,14 @@ impl AmmoSetter {
                                 Container::new(
                                     Button::new(
                                         &mut self.max_all_button_state,
-                                        Text::new("Max All Ammo Amounts")
-                                            .font(JETBRAINS_MONO_BOLD)
+                                        Text::new(tr(
+                                            "Max All Ammo Amounts",
+                                            "全部弹药拉满",
+                                        ))
+                                        .font(font_for_text(
+                                            tr("Max All Ammo Amounts", "全部弹药拉满"),
+                                            JETBRAINS_MONO_BOLD,
+                                        ))
                                             .size(17),
                                     )
                                     .on_press(InteractionMessage::ManageSaveInteraction(

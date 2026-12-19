@@ -2,7 +2,8 @@ use iced::{button, text_input, Alignment, Button, Column, Container, Length, Row
 
 use crate::bl3_ui::{Bl3Message, InteractionMessage};
 use crate::bl3_ui_style::Bl3UiStyle;
-use crate::resources::fonts::{JETBRAINS_MONO, JETBRAINS_MONO_BOLD};
+use crate::i18n::tr;
+use crate::resources::fonts::{font_for_text, JETBRAINS_MONO, JETBRAINS_MONO_BOLD};
 use crate::views::manage_profile::ManageProfileInteractionMessage;
 use crate::views::InteractionExt;
 use crate::widgets::labelled_element::LabelledElement;
@@ -61,7 +62,7 @@ pub fn view(keys_state: &mut KeysState) -> Container<Bl3Message> {
         Row::new()
             .push(
                 LabelledElement::create(
-                    "Golden Keys",
+                    tr("Golden Keys", "金钥匙"),
                     Length::Units(170),
                     NumberInput::new(
                         &mut keys_state.golden_keys_input_state,
@@ -90,7 +91,7 @@ pub fn view(keys_state: &mut KeysState) -> Container<Bl3Message> {
             .push(
                 Button::new(
                     &mut keys_state.max_golden_keys_button_state,
-                    Text::new("Max").font(JETBRAINS_MONO_BOLD).size(17),
+                    Text::new(tr("Max", "最大")).font(font_for_text(tr("Max", "最大"), JETBRAINS_MONO_BOLD)).size(17),
                 )
                 .on_press(InteractionMessage::ManageProfileInteraction(
                     ManageProfileInteractionMessage::Keys(
@@ -111,7 +112,7 @@ pub fn view(keys_state: &mut KeysState) -> Container<Bl3Message> {
         Row::new()
             .push(
                 LabelledElement::create(
-                    "Diamond Keys",
+                    tr("Diamond Keys", "钻石钥匙"),
                     Length::Units(170),
                     NumberInput::new(
                         &mut keys_state.diamond_keys_input_state,
@@ -140,7 +141,7 @@ pub fn view(keys_state: &mut KeysState) -> Container<Bl3Message> {
             .push(
                 Button::new(
                     &mut keys_state.max_diamond_keys_button_state,
-                    Text::new("Max").font(JETBRAINS_MONO_BOLD).size(17),
+                    Text::new(tr("Max", "最大")).font(font_for_text(tr("Max", "最大"), JETBRAINS_MONO_BOLD)).size(17),
                 )
                 .on_press(InteractionMessage::ManageProfileInteraction(
                     ManageProfileInteractionMessage::Keys(
@@ -161,7 +162,7 @@ pub fn view(keys_state: &mut KeysState) -> Container<Bl3Message> {
         Row::new()
             .push(
                 LabelledElement::create(
-                    "Vault Card 1 Keys",
+                    tr("Vault Card 1 Keys", "秘藏卡片 1 钥匙"),
                     Length::Units(170),
                     NumberInput::new(
                         &mut keys_state.vault_card_1_keys_input_state,
@@ -190,7 +191,7 @@ pub fn view(keys_state: &mut KeysState) -> Container<Bl3Message> {
             .push(
                 Button::new(
                     &mut keys_state.max_vault_card_1_keys_button_state,
-                    Text::new("Max").font(JETBRAINS_MONO_BOLD).size(17),
+                    Text::new(tr("Max", "最大")).font(font_for_text(tr("Max", "最大"), JETBRAINS_MONO_BOLD)).size(17),
                 )
                 .on_press(InteractionMessage::ManageProfileInteraction(
                     ManageProfileInteractionMessage::Keys(
@@ -211,7 +212,7 @@ pub fn view(keys_state: &mut KeysState) -> Container<Bl3Message> {
         Row::new()
             .push(
                 LabelledElement::create(
-                    "Vault Card 1 Chests",
+                    tr("Vault Card 1 Chests", "秘藏卡片 1 宝箱"),
                     Length::Units(170),
                     NumberInput::new(
                         &mut keys_state.vault_card_1_chests_input_state,
@@ -240,7 +241,7 @@ pub fn view(keys_state: &mut KeysState) -> Container<Bl3Message> {
             .push(
                 Button::new(
                     &mut keys_state.max_vault_card_1_chests_button_state,
-                    Text::new("Max").font(JETBRAINS_MONO_BOLD).size(17),
+                    Text::new(tr("Max", "最大")).font(font_for_text(tr("Max", "最大"), JETBRAINS_MONO_BOLD)).size(17),
                 )
                 .on_press(InteractionMessage::ManageProfileInteraction(
                     ManageProfileInteractionMessage::Keys(
@@ -261,7 +262,7 @@ pub fn view(keys_state: &mut KeysState) -> Container<Bl3Message> {
         Row::new()
             .push(
                 LabelledElement::create(
-                    "Vault Card 2 Keys",
+                    tr("Vault Card 2 Keys", "秘藏卡片 2 钥匙"),
                     Length::Units(170),
                     NumberInput::new(
                         &mut keys_state.vault_card_2_keys_input_state,
@@ -290,7 +291,7 @@ pub fn view(keys_state: &mut KeysState) -> Container<Bl3Message> {
             .push(
                 Button::new(
                     &mut keys_state.max_vault_card_2_keys_button_state,
-                    Text::new("Max").font(JETBRAINS_MONO_BOLD).size(17),
+                    Text::new(tr("Max", "最大")).font(font_for_text(tr("Max", "最大"), JETBRAINS_MONO_BOLD)).size(17),
                 )
                 .on_press(InteractionMessage::ManageProfileInteraction(
                     ManageProfileInteractionMessage::Keys(
@@ -311,7 +312,7 @@ pub fn view(keys_state: &mut KeysState) -> Container<Bl3Message> {
         Row::new()
             .push(
                 LabelledElement::create(
-                    "Vault Card 2 Chests",
+                    tr("Vault Card 2 Chests", "秘藏卡片 2 宝箱"),
                     Length::Units(170),
                     NumberInput::new(
                         &mut keys_state.vault_card_2_chests_input_state,
@@ -340,7 +341,7 @@ pub fn view(keys_state: &mut KeysState) -> Container<Bl3Message> {
             .push(
                 Button::new(
                     &mut keys_state.max_vault_card_2_chests_button_state,
-                    Text::new("Max").font(JETBRAINS_MONO_BOLD).size(17),
+                    Text::new(tr("Max", "最大")).font(font_for_text(tr("Max", "最大"), JETBRAINS_MONO_BOLD)).size(17),
                 )
                 .on_press(InteractionMessage::ManageProfileInteraction(
                     ManageProfileInteractionMessage::Keys(
@@ -361,7 +362,7 @@ pub fn view(keys_state: &mut KeysState) -> Container<Bl3Message> {
         Row::new()
             .push(
                 LabelledElement::create(
-                    "Vault Card 3 Keys",
+                    tr("Vault Card 3 Keys", "秘藏卡片 3 钥匙"),
                     Length::Units(170),
                     NumberInput::new(
                         &mut keys_state.vault_card_3_keys_input_state,
@@ -390,7 +391,7 @@ pub fn view(keys_state: &mut KeysState) -> Container<Bl3Message> {
             .push(
                 Button::new(
                     &mut keys_state.max_vault_card_3_keys_button_state,
-                    Text::new("Max").font(JETBRAINS_MONO_BOLD).size(17),
+                    Text::new(tr("Max", "最大")).font(font_for_text(tr("Max", "最大"), JETBRAINS_MONO_BOLD)).size(17),
                 )
                 .on_press(InteractionMessage::ManageProfileInteraction(
                     ManageProfileInteractionMessage::Keys(
@@ -411,7 +412,7 @@ pub fn view(keys_state: &mut KeysState) -> Container<Bl3Message> {
         Row::new()
             .push(
                 LabelledElement::create(
-                    "Vault Card 3 Chests",
+                    tr("Vault Card 3 Chests", "秘藏卡片 3 宝箱"),
                     Length::Units(170),
                     NumberInput::new(
                         &mut keys_state.vault_card_3_chests_input_state,
@@ -440,7 +441,7 @@ pub fn view(keys_state: &mut KeysState) -> Container<Bl3Message> {
             .push(
                 Button::new(
                     &mut keys_state.max_vault_card_3_chests_button_state,
-                    Text::new("Max").font(JETBRAINS_MONO_BOLD).size(17),
+                    Text::new(tr("Max", "最大")).font(font_for_text(tr("Max", "最大"), JETBRAINS_MONO_BOLD)).size(17),
                 )
                 .on_press(InteractionMessage::ManageProfileInteraction(
                     ManageProfileInteractionMessage::Keys(

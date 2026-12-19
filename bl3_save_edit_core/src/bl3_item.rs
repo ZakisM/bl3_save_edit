@@ -16,7 +16,8 @@ use crate::game_data::{BALANCE_NAME_MAPPING, BALANCE_TO_INV_KEY};
 use crate::parser::read_be_signed_int;
 use crate::resources::{
     INVENTORY_INV_DATA_PARTS, INVENTORY_PARTS_ALL_CATEGORIZED, INVENTORY_SERIAL_DB,
-    INVENTORY_SERIAL_DB_PARTS_CATEGORIZED,
+    INVENTORY_SERIAL_DB_PARTS_CATEGORIZED, localized_balance_name,
+    localized_generic_balance_name, zh_localization_enabled,
 };
 
 pub const MAX_BL3_ITEM_PARTS: usize = 63;
@@ -85,6 +86,26 @@ pub struct BalancePart {
 
 impl std::fmt::Display for BalancePart {
     fn fmt(&self, f: &mut Formatter<'_>) -> std::fmt::Result {
+        if let Some(short_ident) = &self.short_ident {
+            if let Some(zh_name) = localized_balance_name(short_ident) {
+                write!(f, "{}", zh_name)?;
+
+                if let Some(name) = &self.name {
+                    write!(f, " ({})", name)?;
+                }
+
+                return Ok(());
+            }
+        }
+
+        if let Some(name) = &self.name {
+            if let Some(zh_name) = localized_generic_balance_name(name) {
+                write!(f, "{}", zh_name)?;
+
+                return Ok(());
+            }
+        }
+
         write!(
             f,
             "{}",
@@ -107,10 +128,20 @@ pub struct InvDataPart {
 
 impl std::fmt::Display for InvDataPart {
     fn fmt(&self, f: &mut Formatter<'_>) -> std::fmt::Result {
+        let short_ident = self.ident.rsplit('/').next().unwrap_or(&self.ident);
+
+        if zh_localization_enabled() {
+            if let Some(zh_name) = localized_inv_data_display(short_ident) {
+                write!(f, "{}", zh_name)?;
+
+                return Ok(());
+            }
+        }
+
         write!(
             f,
             "{}",
-            self.ident.rsplit('/').next().unwrap_or(&self.ident)
+            short_ident
         )?;
 
         Ok(())
@@ -126,14 +157,113 @@ pub struct ManufacturerPart {
 
 impl std::fmt::Display for ManufacturerPart {
     fn fmt(&self, f: &mut Formatter<'_>) -> std::fmt::Result {
+        let short_ident = self.ident.rsplit('/').next().unwrap_or(&self.ident);
+
+        if zh_localization_enabled() {
+            if let Some(zh_name) = localized_manufacturer_display(short_ident) {
+                write!(f, "{}", zh_name)?;
+
+                return Ok(());
+            }
+        }
+
         write!(
             f,
             "{}",
-            self.ident.rsplit('/').next().unwrap_or(&self.ident)
+            short_ident
         )?;
 
         Ok(())
     }
+}
+
+fn localized_manufacturer_display(short_ident: &str) -> Option<String> {
+    let name = short_ident.rsplit('.').next().unwrap_or(short_ident);
+
+    let zh = match name {
+        "Currency" => "货币",
+        "Dahl" => "达尔",
+        "Torgue" => "托格",
+        "Vladof" => "弗拉多夫",
+        "Maliwan" => "马里旺",
+        "Tediore" => "泰迪尔",
+        "Vehicle" => "载具",
+        "CoV" => "秘藏之子",
+        "Eridian" => "伊瑞德",
+        "Atlas" => "阿特拉斯",
+        "AI_Custom" => "AI 自定义",
+        "Jakobs" => "雅各布斯",
+        "Hyperion" => "亥伯龙",
+        "Pangolin" => "穿山甲",
+        "Anshin" => "安欣",
+        "Mission" => "任务",
+        "Health" => "生命",
+        "SDU" => "SDU",
+        "WeaponSkin" => "武器皮肤",
+        "WeaponTrinket" => "武器挂饰",
+        "EchoLog" => "ECHO 日志",
+        "PlayerHead" => "角色头部",
+        "PlayerSkin" => "角色皮肤",
+        "ClassMod" => "职业模组",
+        "Artifact" => "神器",
+        "Emote" => "表情动作",
+        "EchoSkin" => "ECHO 主题",
+        "CrewQuarters" => "船员舱",
+        "Ammo" => "弹药",
+        "NoManufacturer" => "无厂商",
+        "Eridian_NoMinGamestage" => "伊瑞德（无最低等级）",
+        _ => return None,
+    };
+
+    Some(format!("{} ({})", zh, name))
+}
+
+fn localized_inv_data_display(short_ident: &str) -> Option<String> {
+    let name = short_ident.rsplit('.').next().unwrap_or(short_ident);
+
+    let zh = match name {
+        "Artifact_Default" => "神器",
+        "Shield_Default" => "护盾",
+        "GM_Default" => "手雷",
+        "BPInv_ClassModData2_BeastMaster" => "职业模组（兽王）",
+        "BPInv_ClassModData2_Gunner" => "职业模组（枪手）",
+        "BPInv_ClassModData2_Operative" => "职业模组（特工）",
+        "BPInv_ClassModData2_Siren" => "职业模组（魔女）",
+        _ => {
+            let parts = name.split('_').collect::<Vec<_>>();
+
+            if parts.len() >= 3 && parts[0] == "WT" {
+                let weapon_type = match parts[1] {
+                    "AR" => "突击步枪",
+                    "HW" => "重型武器",
+                    "PS" => "手枪",
+                    "SG" => "霰弹枪",
+                    "SM" => "冲锋枪",
+                    "SR" => "狙击步枪",
+                    _ => return None,
+                };
+
+                let manufacturer = match parts[2] {
+                    "ATL" => "阿特拉斯",
+                    "COV" => "秘藏之子",
+                    "DAL" => "达尔",
+                    "JAK" => "雅各布斯",
+                    "MAL" => "马里旺",
+                    "TOR" => "托格",
+                    "VLA" => "弗拉多夫",
+                    "HYP" => "亥伯龙",
+                    "TED" => "泰迪尔",
+                    _ => return None,
+                };
+
+                return Some(format!("{}（{}） ({})", weapon_type, manufacturer, name));
+            }
+
+            return None;
+        }
+    };
+
+    Some(format!("{} ({})", zh, name))
 }
 
 #[derive(Debug, Clone, Default, Eq, PartialEq, Ord, PartialOrd)]
