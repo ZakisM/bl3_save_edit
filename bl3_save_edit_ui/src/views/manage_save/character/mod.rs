@@ -9,7 +9,7 @@ use bl3_save_edit_core::game_data::GameDataKv;
 
 use crate::bl3_ui::{Bl3Message, InteractionMessage};
 use crate::bl3_ui_style::{Bl3UiStyle, Bl3UiTooltipStyle};
-use crate::i18n::tr;
+use crate::i18n::{is_chinese, tr};
 use crate::resources::fonts::{font_for_text, JETBRAINS_MONO};
 use crate::views::manage_save::character::ammo::AmmoSetter;
 use crate::views::manage_save::character::gear::GearUnlocker;
@@ -162,7 +162,11 @@ pub fn view(character_state: &mut CharacterState) -> Container<Bl3Message> {
                     )
                 },
             )
-            .font(JETBRAINS_MONO)
+            .font(if is_chinese() {
+                crate::resources::fonts::CJK_FONT
+            } else {
+                JETBRAINS_MONO
+            })
             .text_size(17)
             .width(Length::Fill)
             .padding(10)

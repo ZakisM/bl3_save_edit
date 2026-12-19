@@ -4,7 +4,7 @@ use bl3_save_edit_core::bl3_profile::science_levels::BorderlandsScienceLevel;
 
 use crate::bl3_ui::{Bl3Message, InteractionMessage};
 use crate::bl3_ui_style::Bl3UiStyle;
-use crate::i18n::tr;
+use crate::i18n::{is_chinese, tr};
 use crate::resources::fonts::JETBRAINS_MONO;
 use crate::views::manage_profile::profile::guardian_rewards::GuardianRewardUnlocker;
 use crate::views::manage_profile::profile::sdu::SduUnlocker;
@@ -130,7 +130,11 @@ pub fn view(profile_state: &mut ProfileState) -> Container<Bl3Message> {
                     )
                 },
             )
-            .font(JETBRAINS_MONO)
+            .font(if is_chinese() {
+                crate::resources::fonts::CJK_FONT
+            } else {
+                JETBRAINS_MONO
+            })
             .text_size(17)
             .width(Length::Fill)
             .padding(10)

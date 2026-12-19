@@ -1611,7 +1611,11 @@ impl Application for Bl3Application {
                 Some(*self.loaded_files_selected.clone()),
                 |f| InteractionMessage::LoadedFileSelected(Box::new(f)),
             )
-            .font(JETBRAINS_MONO)
+            .font(if is_chinese() {
+                crate::resources::fonts::CJK_FONT
+            } else {
+                JETBRAINS_MONO
+            })
             .text_size(17)
             .width(Length::Fill)
             .padding(10)
