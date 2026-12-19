@@ -7,7 +7,8 @@ use bl3_save_edit_core::parser::HeaderType;
 
 use crate::bl3_ui::{Bl3Message, InteractionMessage};
 use crate::bl3_ui_style::{Bl3UiStyle, Bl3UiTooltipStyle};
-use crate::resources::fonts::{JETBRAINS_MONO, JETBRAINS_MONO_BOLD};
+use crate::i18n::tr;
+use crate::resources::fonts::{font_for_text, JETBRAINS_MONO, JETBRAINS_MONO_BOLD};
 use crate::views::manage_save::ManageSaveInteractionMessage;
 use crate::views::InteractionExt;
 use crate::widgets::labelled_element::LabelledElement;
@@ -40,7 +41,7 @@ pub fn view(general_state: &mut GeneralState) -> Container<Bl3Message> {
         Row::new()
             .push(
                 LabelledElement::create(
-                    "File",
+                    tr("File", "文件"),
                     Length::Units(90),
                     Tooltip::new(
                         TextInput::new(
@@ -54,12 +55,21 @@ pub fn view(general_state: &mut GeneralState) -> Container<Bl3Message> {
                         .size(17)
                         .style(Bl3UiStyle)
                         .into_element(),
-                        "Not editable, this is modified by changing your Save Slot below",
+                        tr(
+                            "Not editable, this is modified by changing your Save Slot below",
+                            "不可编辑，修改下方存档槽位即可",
+                        ),
                         tooltip::Position::Top,
                     )
                     .gap(10)
                     .padding(10)
-                    .font(JETBRAINS_MONO)
+                    .font(font_for_text(
+                        tr(
+                            "Not editable, this is modified by changing your Save Slot below",
+                            "不可编辑，修改下方存档槽位即可",
+                        ),
+                        JETBRAINS_MONO,
+                    ))
                     .size(17)
                     .style(Bl3UiTooltipStyle),
                 )
@@ -77,7 +87,7 @@ pub fn view(general_state: &mut GeneralState) -> Container<Bl3Message> {
         Row::new()
             .push(
                 LabelledElement::create(
-                    "Save GUID",
+                    tr("Save GUID", "存档 GUID"),
                     Length::Units(90),
                     TextInputLimited::new(
                         &mut general_state.guid_input_state,
@@ -106,7 +116,9 @@ pub fn view(general_state: &mut GeneralState) -> Container<Bl3Message> {
             .push(
                 Button::new(
                     &mut general_state.generate_guid_button_state,
-                    Text::new("Random").font(JETBRAINS_MONO_BOLD).size(17),
+                    Text::new(tr("Random", "随机"))
+                        .font(font_for_text(tr("Random", "随机"), JETBRAINS_MONO_BOLD))
+                        .size(17),
                 )
                 .on_press(InteractionMessage::ManageSaveInteraction(
                     ManageSaveInteractionMessage::General(
@@ -125,7 +137,7 @@ pub fn view(general_state: &mut GeneralState) -> Container<Bl3Message> {
 
     let save_slot = Container::new(
         LabelledElement::create(
-            "Save Slot",
+            tr("Save Slot", "存档槽位"),
             Length::Units(90),
             Tooltip::new(
                 NumberInput::new(
@@ -147,12 +159,15 @@ pub fn view(general_state: &mut GeneralState) -> Container<Bl3Message> {
                 .size(17)
                 .style(Bl3UiStyle)
                 .into_element(),
-                "Slot must be 1 or greater",
+                tr("Slot must be 1 or greater", "槽位必须大于等于 1"),
                 tooltip::Position::Top,
             )
             .gap(10)
             .padding(10)
-            .font(JETBRAINS_MONO)
+            .font(font_for_text(
+                tr("Slot must be 1 or greater", "槽位必须大于等于 1"),
+                JETBRAINS_MONO,
+            ))
             .size(17)
             .style(Bl3UiTooltipStyle),
         )
@@ -165,7 +180,7 @@ pub fn view(general_state: &mut GeneralState) -> Container<Bl3Message> {
 
     let save_type = Container::new(
         LabelledElement::create(
-            "Save Type",
+            tr("Save Type", "存档类型"),
             Length::Units(90),
             PickList::new(
                 &mut general_state.save_type_selector,

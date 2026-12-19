@@ -48,3 +48,76 @@ pub fn tr(en: &'static str, zh: &'static str) -> &'static str {
         en
     }
 }
+
+/// Translates labels that are stored in state structs (for example checkbox labels that are
+/// created once at startup). Unknown labels are returned unchanged.
+pub fn tr_label(en: &str) -> String {
+    if !is_chinese() {
+        return en.to_owned();
+    }
+
+    let zh = match en {
+        "Grenade" => "手雷",
+        "Shield" => "护盾",
+        "Artifact" => "神器",
+        "Class Mod" => "职业模组",
+        "Pistol" => "手枪",
+        "Shotgun" => "霰弹枪",
+        "SMG" => "冲锋枪",
+        "AR" => "突击步枪",
+        "Sniper" => "狙击枪",
+        "Heavy" => "重型",
+        "Backpack" => "背包",
+        "Bank" => "仓库",
+        "Lost Loot" => "失物招领",
+        "Weapon Slot 1" => "武器槽位 1",
+        "Weapon Slot 2" => "武器槽位 2",
+        "Weapon Slot 3" => "武器槽位 3",
+        "Weapon Slot 4" => "武器槽位 4",
+        "Head Skin" => "头部外观",
+        "Character Skin" => "角色皮肤",
+        "ECHO Theme" => "ECHO 主题",
+        "Accuracy" => "精准度",
+        "Action Skill Cooldown" => "主动技能冷却",
+        "Critical Damage" => "暴击伤害",
+        "Elemental Damage" => "元素伤害",
+        "FFYL Duration" => "殊死一搏持续时间",
+        "FFYL Movement Speed" => "殊死一搏移动速度",
+        "Grenade Damage" => "手雷伤害",
+        "Gun Damage" => "枪械伤害",
+        "Gun Fire Rate" => "枪械射速",
+        "Max Health" => "最大生命值",
+        "Melee Damage" => "近战伤害",
+        "Luck" => "幸运",
+        "Recoil Reduction" => "后坐力减免",
+        "Reload Speed" => "装填速度",
+        "Shield Capacity" => "护盾容量",
+        "Shield Recharge Delay" => "护盾充能延迟",
+        "Shield Recharge Rate" => "护盾充能速率",
+        "Vehicle Damage" => "载具伤害",
+        "Unlock All Outrunner Chassis (Wheels)" => "解锁所有 Outrunner 底盘（车轮）",
+        "Unlock All Outrunner Parts" => "解锁所有 Outrunner 配件",
+        "Unlock All Outrunner Skins" => "解锁所有 Outrunner 皮肤",
+        "Unlock All Jetbeast Chassis (Wheels)" => "解锁所有 Jetbeast 底盘（车轮）",
+        "Unlock All Jetbeast Parts" => "解锁所有 Jetbeast 配件",
+        "Unlock All Jetbeast Skins" => "解锁所有 Jetbeast 皮肤",
+        "Unlock All Technical Chassis (Wheels)" => "解锁所有 Technical 底盘（车轮）",
+        "Unlock All Technical Parts" => "解锁所有 Technical 配件",
+        "Unlock All Technical Skins" => "解锁所有 Technical 皮肤",
+        "Unlock All Cyclone Chassis (Wheels)" => "解锁所有 Cyclone 底盘（车轮）",
+        "Unlock All Cyclone Parts" => "解锁所有 Cyclone 配件",
+        "Unlock All Cyclone Skins" => "解锁所有 Cyclone 皮肤",
+        "Unlock All Character Skins" => "解锁全部角色皮肤",
+        "Unlock All Character Heads" => "解锁全部角色头部外观",
+        "Unlock All Echo Themes" => "解锁全部 ECHO 主题",
+        "Unlock All Emotes" => "解锁全部表情动作",
+        "Unlock All Room Decorations" => "解锁全部房间装饰",
+        "Unlock All Weapon Skins" => "解锁全部武器皮肤",
+        "Unlock All Weapon Trinkets" => "解锁全部武器挂饰",
+        "Unknown Parts" => "未知配件",
+        "Anointment" => "受福",
+        _ => return en.to_owned(),
+    };
+
+    zh.to_owned()
+}

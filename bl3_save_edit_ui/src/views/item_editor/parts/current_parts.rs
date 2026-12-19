@@ -15,7 +15,8 @@ use bl3_save_edit_core::resources::{ResourceCategorizedParts, ResourcePart, Reso
 
 use crate::bl3_ui::{Bl3Message, InteractionMessage};
 use crate::bl3_ui_style::{Bl3UiStyle, Bl3UiStyleNoBorder, Bl3UiTooltipStyle};
-use crate::resources::fonts::{JETBRAINS_MONO, JETBRAINS_MONO_BOLD};
+use crate::i18n::{is_chinese, tr, tr_label};
+use crate::resources::fonts::{font_for_text, JETBRAINS_MONO, JETBRAINS_MONO_BOLD};
 use crate::views::item_editor::extra_part_info::add_extra_part_info;
 use crate::views::item_editor::item_button_style::ItemEditorButtonStyle;
 use crate::views::item_editor::parts::filter_parts;
@@ -230,17 +231,22 @@ impl CurrentParts {
                     let mut reorder_parts_row =
                         Row::new().spacing(15).align_items(Alignment::Center);
 
-                    let reorder_parts_tooltip =
-                        "Reorder the parts of this item. The order that is shown when this checkbox is active will be the order that they get loaded in game. They will be loaded from top to bottom.\nEven if this checkbox is not active and you are viewing the categorized parts, they will still be loaded in the order that is show when this checkbox is active.";
+                    let reorder_parts_tooltip = tr(
+                        "Reorder the parts of this item. The order that is shown when this checkbox is active will be the order that they get loaded in game. They will be loaded from top to bottom.\nEven if this checkbox is not active and you are viewing the categorized parts, they will still be loaded in the order that is show when this checkbox is active.",
+                        "重排此物品的配件。勾选后显示的顺序就是游戏内加载配件的顺序，从上到下依次加载。\n即使不勾选、以分类方式查看配件，游戏内仍会按勾选时显示的顺序加载。",
+                    );
 
                     let reorder_parts_checkbox = Tooltip::new(
-                        Checkbox::new(self.reorder_parts, "Reorder Parts", move |c| {
+                        Checkbox::new(self.reorder_parts, tr("Reorder Parts", "重排配件"), move |c| {
                             interaction_message(
                                 ItemEditorInteractionMessage::ReorderCurrentPartsSelected(c),
                             )
                         })
                         .size(17)
-                        .font(JETBRAINS_MONO_BOLD)
+                        .font(font_for_text(
+                            tr("Reorder Parts", "重排配件"),
+                            JETBRAINS_MONO_BOLD,
+                        ))
                         .text_color(Color::from_rgb8(220, 220, 220))
                         .text_size(17)
                         .width(Length::Fill)
@@ -251,7 +257,7 @@ impl CurrentParts {
                     )
                     .gap(10)
                     .padding(10)
-                    .font(JETBRAINS_MONO)
+                    .font(if is_chinese() { crate::resources::fonts::CJK_FONT } else { JETBRAINS_MONO })
                     .size(17)
                     .style(Bl3UiTooltipStyle);
 
@@ -261,8 +267,8 @@ impl CurrentParts {
                     if reorder_parts {
                         let reorder_move_up_button = Button::new(
                             &mut self.reorder_parts_move_up_button_state,
-                            Text::new("Up")
-                                .font(JETBRAINS_MONO_BOLD)
+                            Text::new(tr("Up", "上移"))
+                                .font(font_for_text(tr("Up", "上移"), JETBRAINS_MONO_BOLD))
                                 .size(17)
                                 .horizontal_alignment(Horizontal::Center),
                         )
@@ -276,8 +282,8 @@ impl CurrentParts {
 
                         let reorder_move_down_button = Button::new(
                             &mut self.reorder_parts_move_down_button_state,
-                            Text::new("Down")
-                                .font(JETBRAINS_MONO_BOLD)
+                            Text::new(tr("Down", "下移"))
+                                .font(font_for_text(tr("Down", "下移"), JETBRAINS_MONO_BOLD))
                                 .size(17)
                                 .horizontal_alignment(Horizontal::Center),
                         )
@@ -291,8 +297,8 @@ impl CurrentParts {
 
                         let reorder_move_top_button = Button::new(
                             &mut self.reorder_parts_move_top_button_state,
-                            Text::new("Top")
-                                .font(JETBRAINS_MONO_BOLD)
+                            Text::new(tr("Top", "置顶"))
+                                .font(font_for_text(tr("Top", "置顶"), JETBRAINS_MONO_BOLD))
                                 .size(17)
                                 .horizontal_alignment(Horizontal::Center),
                         )
@@ -306,8 +312,8 @@ impl CurrentParts {
 
                         let reorder_move_bottom_button = Button::new(
                             &mut self.reorder_parts_move_bottom_button_state,
-                            Text::new("Bottom")
-                                .font(JETBRAINS_MONO_BOLD)
+                            Text::new(tr("Bottom", "置底"))
+                                .font(font_for_text(tr("Bottom", "置底"), JETBRAINS_MONO_BOLD))
                                 .size(17)
                                 .horizontal_alignment(Horizontal::Center),
                         )
@@ -351,9 +357,19 @@ impl CurrentParts {
             let amount: usize = parts.iter().map(|cat_p| cat_p.parts.len()).sum();
 
             let search_placeholder = match self.parts_tab_type {
-                CurrentPartType::Parts => format!("Search {} Current Parts...", amount),
+                CurrentPartType::Parts => {
+                    if is_chinese() {
+                        format!("搜索 {} 个当前配件...", amount)
+                    } else {
+                        format!("Search {} Current Parts...", amount)
+                    }
+                }
                 CurrentPartType::Anointments => {
-                    format!("Search {} Current Anointments...", amount)
+                    if is_chinese() {
+                        format!("搜索 {} 个当前受福...", amount)
+                    } else {
+                        format!("Search {} Current Anointments...", amount)
+                    }
                 }
             };
 
@@ -369,7 +385,7 @@ impl CurrentParts {
                 },
             )
             .0
-            .font(JETBRAINS_MONO)
+            .font(font_for_text(&search_placeholder, JETBRAINS_MONO))
             .padding(10)
             .size(17)
             .style(Bl3UiStyle)
@@ -390,8 +406,11 @@ impl CurrentParts {
                             {
                                 curr = curr.push(
                                     Container::new(
-                                        Text::new(&cat_parts.category)
-                                            .font(JETBRAINS_MONO_BOLD)
+                                        Text::new(tr_label(&cat_parts.category))
+                                            .font(font_for_text(
+                                                &cat_parts.category,
+                                                JETBRAINS_MONO_BOLD,
+                                            ))
                                             .size(17)
                                             .color(Color::from_rgb8(242, 203, 5)),
                                     )
@@ -428,12 +447,17 @@ impl CurrentParts {
                 );
             } else {
                 current_parts_content =
-                    current_parts_content.push(no_parts_message(NO_SEARCH_RESULTS_FOUND_MESSAGE));
+                    current_parts_content.push(no_parts_message(tr(
+                        NO_SEARCH_RESULTS_FOUND_MESSAGE,
+                        "未找到结果。",
+                    )));
             }
         } else {
             let msg = match self.parts_tab_type {
-                CurrentPartType::Parts => "This item has no parts.",
-                CurrentPartType::Anointments => "This item has no anointments.",
+                CurrentPartType::Parts => tr("This item has no parts.", "该物品没有配件。"),
+                CurrentPartType::Anointments => {
+                    tr("This item has no anointments.", "该物品没有受福。")
+                }
             };
 
             current_parts_content = current_parts_content.push(no_parts_message(msg));
@@ -625,9 +649,11 @@ fn part_contains(short_ident: Option<&String>, ident: &str, cat_part_name: &str)
 }
 
 fn no_parts_message<'a>(message: &str) -> Container<'a, Bl3Message> {
+    let font = font_for_text(message, JETBRAINS_MONO);
+
     Container::new(
         Text::new(message)
-            .font(JETBRAINS_MONO)
+            .font(font)
             .size(17)
             .color(Color::from_rgb8(220, 220, 220)),
     )

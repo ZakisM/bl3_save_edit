@@ -86,7 +86,7 @@ impl CharacterData {
         let available_head_skins = PROFILE_HEADS_DEFAULTS
             .par_iter()
             .chain(PROFILE_HEADS.par_iter())
-            .filter(|h| h.ident.contains(&player_class.to_string()))
+            .filter(|h| h.ident.contains(player_class.ident()))
             .cloned()
             .collect::<Vec<_>>();
 
@@ -104,7 +104,7 @@ impl CharacterData {
         let available_character_skins = PROFILE_SKINS_DEFAULTS
             .par_iter()
             .chain(PROFILE_SKINS.par_iter())
-            .filter(|h| h.ident.contains(&player_class.to_string()))
+            .filter(|h| h.ident.contains(player_class.ident()))
             .cloned()
             .collect::<Vec<_>>();
 
@@ -196,7 +196,7 @@ impl CharacterData {
                 let challenge_path = challenge.get_serializations()[0];
 
                 if challenge_path.contains("Character") {
-                    challenge_path.contains(&player_class.to_string())
+            challenge_path.contains(player_class.ident())
                 } else {
                     true
                 }

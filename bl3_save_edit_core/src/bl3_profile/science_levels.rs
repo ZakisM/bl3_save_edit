@@ -1,5 +1,8 @@
+use std::fmt::{Display, Formatter};
+
 use anyhow::{bail, Context, Result};
-use strum::Display;
+
+use crate::resources::zh_localization_enabled;
 
 #[derive(Debug, Clone, Default, Eq, PartialEq, Ord, PartialOrd)]
 pub struct BorderlandsScienceInfo {
@@ -8,8 +11,7 @@ pub struct BorderlandsScienceInfo {
     pub tokens: i32,
 }
 
-#[derive(Copy, Clone, Debug, Display, Eq, PartialEq, Ord, PartialOrd)]
-#[strum(serialize_all = "title_case")]
+#[derive(Copy, Clone, Debug, Eq, PartialEq, Ord, PartialOrd)]
 pub enum BorderlandsScienceLevel {
     Claptrap,
     Brick,
@@ -22,6 +24,42 @@ pub enum BorderlandsScienceLevel {
     Tannis,
     TrueTannis,
     None,
+}
+
+impl Display for BorderlandsScienceLevel {
+    fn fmt(&self, f: &mut Formatter<'_>) -> std::fmt::Result {
+        let name = if zh_localization_enabled() {
+            match self {
+                BorderlandsScienceLevel::Claptrap => "小吵闹",
+                BorderlandsScienceLevel::Brick => "布里克",
+                BorderlandsScienceLevel::Mordecai => "莫德凯",
+                BorderlandsScienceLevel::Torgue => "托格",
+                BorderlandsScienceLevel::Marcus => "马库斯",
+                BorderlandsScienceLevel::Ellie => "艾莉",
+                BorderlandsScienceLevel::Lilith => "莉莉丝",
+                BorderlandsScienceLevel::MadMoxxi => "莫西",
+                BorderlandsScienceLevel::Tannis => "坦妮丝",
+                BorderlandsScienceLevel::TrueTannis => "真·坦妮丝",
+                BorderlandsScienceLevel::None => "无",
+            }
+        } else {
+            match self {
+                BorderlandsScienceLevel::Claptrap => "Claptrap",
+                BorderlandsScienceLevel::Brick => "Brick",
+                BorderlandsScienceLevel::Mordecai => "Mordecai",
+                BorderlandsScienceLevel::Torgue => "Torgue",
+                BorderlandsScienceLevel::Marcus => "Marcus",
+                BorderlandsScienceLevel::Ellie => "Ellie",
+                BorderlandsScienceLevel::Lilith => "Lilith",
+                BorderlandsScienceLevel::MadMoxxi => "Mad Moxxi",
+                BorderlandsScienceLevel::Tannis => "Tannis",
+                BorderlandsScienceLevel::TrueTannis => "True Tannis",
+                BorderlandsScienceLevel::None => "None",
+            }
+        };
+
+        write!(f, "{}", name)
+    }
 }
 
 impl std::default::Default for BorderlandsScienceLevel {

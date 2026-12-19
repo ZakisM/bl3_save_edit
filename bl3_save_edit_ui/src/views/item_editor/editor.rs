@@ -272,7 +272,7 @@ impl Editor {
                                 )
                             },
                         )
-                        .options_empty_message(NO_SEARCH_RESULTS_FOUND_MESSAGE.to_owned())
+                        .options_empty_message(tr(NO_SEARCH_RESULTS_FOUND_MESSAGE, "未找到结果。").to_owned())
                         .font(pick_list_font)
                         .size(16)
                         .padding(10)
@@ -308,7 +308,7 @@ impl Editor {
                                 )
                             },
                         )
-                        .options_empty_message(NO_SEARCH_RESULTS_FOUND_MESSAGE.to_owned())
+                        .options_empty_message(tr(NO_SEARCH_RESULTS_FOUND_MESSAGE, "未找到结果。").to_owned())
                         .font(pick_list_font)
                         .size(16)
                         .padding(10)
@@ -344,7 +344,7 @@ impl Editor {
                                 )
                             },
                         )
-                        .options_empty_message(NO_SEARCH_RESULTS_FOUND_MESSAGE.to_owned())
+                        .options_empty_message(tr(NO_SEARCH_RESULTS_FOUND_MESSAGE, "未找到结果。").to_owned())
                         .font(pick_list_font)
                         .size(16)
                         .padding(10)
@@ -444,3 +444,4 @@ impl Editor {
         Container::new(item_editor_contents)
     }
 }
+

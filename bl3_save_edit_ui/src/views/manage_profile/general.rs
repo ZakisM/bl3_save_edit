@@ -7,7 +7,8 @@ use bl3_save_edit_core::parser::HeaderType;
 
 use crate::bl3_ui::{Bl3Message, InteractionMessage};
 use crate::bl3_ui_style::{Bl3UiStyle, Bl3UiTooltipStyle};
-use crate::resources::fonts::JETBRAINS_MONO;
+use crate::i18n::tr;
+use crate::resources::fonts::{font_for_text, JETBRAINS_MONO};
 use crate::views::manage_profile::ManageProfileInteractionMessage;
 use crate::views::InteractionExt;
 use crate::widgets::labelled_element::LabelledElement;
@@ -28,7 +29,7 @@ pub enum ProfileGeneralInteractionMessage {
 pub fn view(general_state: &mut GeneralState) -> Container<Bl3Message> {
     let file = Container::new(
         LabelledElement::create(
-            "File",
+            tr("File", "文件"),
             Length::Units(110),
             Tooltip::new(
                 TextInput::new(
@@ -42,12 +43,12 @@ pub fn view(general_state: &mut GeneralState) -> Container<Bl3Message> {
                 .size(17)
                 .style(Bl3UiStyle)
                 .into_element(),
-                "Not editable",
+                tr("Not editable", "不可编辑"),
                 tooltip::Position::Top,
             )
             .gap(10)
             .padding(10)
-            .font(JETBRAINS_MONO)
+            .font(font_for_text(tr("Not editable", "不可编辑"), JETBRAINS_MONO))
             .size(17)
             .style(Bl3UiTooltipStyle),
         )
@@ -61,7 +62,7 @@ pub fn view(general_state: &mut GeneralState) -> Container<Bl3Message> {
 
     let profile_type = Container::new(
         LabelledElement::create(
-            "Profile Type",
+            tr("Profile Type", "档案类型"),
             Length::Units(110),
             PickList::new(
                 &mut general_state.profile_type_selector,

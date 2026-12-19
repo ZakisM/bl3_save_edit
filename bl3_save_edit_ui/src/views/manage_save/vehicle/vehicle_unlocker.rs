@@ -8,7 +8,8 @@ use bl3_save_edit_core::vehicle_data::{VehicleData, VehicleSubType, VehicleType}
 
 use crate::bl3_ui::{Bl3Message, InteractionMessage};
 use crate::bl3_ui_style::Bl3UiStyle;
-use crate::resources::fonts::{JETBRAINS_MONO, JETBRAINS_MONO_BOLD};
+use crate::i18n::{tr, tr_label};
+use crate::resources::fonts::{font_for_text, JETBRAINS_MONO, JETBRAINS_MONO_BOLD};
 use crate::views::manage_save::vehicle::{SaveVehicleInteractionMessage, VehicleUnlockedMessage};
 use crate::views::manage_save::ManageSaveInteractionMessage;
 use crate::views::InteractionExt;
@@ -42,15 +43,18 @@ impl VehicleUnlockCheckbox {
 
     pub fn view(&mut self) -> Element<Bl3Message> {
         let on_checked = self.on_checked.clone();
+        let name = tr_label(&self.name);
+        let label = format!(
+            "{} [{}/{}]",
+            name,
+            self.vehicle_data.current,
+            self.vehicle_data.vehicle_type.maximum()
+        );
+        let label_font = font_for_text(&label, JETBRAINS_MONO);
 
         Checkbox::new(
             self.is_unlocked,
-            format!(
-                "{} [{}/{}]",
-                &self.name,
-                self.vehicle_data.current,
-                self.vehicle_data.vehicle_type.maximum()
-            ),
+            label,
             move |c| {
                 InteractionMessage::ManageSaveInteraction(ManageSaveInteractionMessage::Vehicle(
                     SaveVehicleInteractionMessage::UnlockMessage(on_checked(c)),
@@ -58,7 +62,7 @@ impl VehicleUnlockCheckbox {
             },
         )
         .size(20)
-        .font(JETBRAINS_MONO)
+        .font(label_font)
         .text_color(Color::from_rgb8(220, 220, 220))
         .text_size(17)
         .style(Bl3UiStyle)
@@ -155,8 +159,11 @@ impl VehicleUnlocker {
             Column::new()
                 .push(
                     Container::new(
-                        Text::new("Vehicle Unlocker")
-                            .font(JETBRAINS_MONO_BOLD)
+                        Text::new(tr("Vehicle Unlocker", "载具解锁"))
+                            .font(font_for_text(
+                                tr("Vehicle Unlocker", "载具解锁"),
+                                JETBRAINS_MONO_BOLD,
+                            ))
                             .size(17)
                             .color(Color::from_rgb8(242, 203, 5)),
                     )

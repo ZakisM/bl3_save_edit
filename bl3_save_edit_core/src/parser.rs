@@ -1,21 +1,40 @@
 use anyhow::{Context, Result};
 use byteorder::{LittleEndian, WriteBytesExt};
-use strum::Display;
+use std::fmt::{Display, Formatter};
+
+use crate::resources::zh_localization_enabled;
 
 use crate::error::BL3ParserError;
 use crate::error::ErrorExt;
 use crate::models::CustomFormatData;
 
-#[derive(Debug, Copy, Clone, Eq, PartialEq, Ord, PartialOrd, Display)]
+#[derive(Debug, Copy, Clone, Eq, PartialEq, Ord, PartialOrd)]
 pub enum HeaderType {
-    #[strum(to_string = "PC Save")]
     PcSave,
-    #[strum(to_string = "PC Profile")]
     PcProfile,
-    #[strum(to_string = "PS4 Save")]
     Ps4Save,
-    #[strum(to_string = "PS4 Profile")]
     Ps4Profile,
+}
+
+impl Display for HeaderType {
+    fn fmt(&self, f: &mut Formatter<'_>) -> std::fmt::Result {
+        let name = match self {
+            HeaderType::PcSave => {
+                if zh_localization_enabled() { "PC 存档" } else { "PC Save" }
+            }
+            HeaderType::PcProfile => {
+                if zh_localization_enabled() { "PC 档案" } else { "PC Profile" }
+            }
+            HeaderType::Ps4Save => {
+                if zh_localization_enabled() { "PS4 存档" } else { "PS4 Save" }
+            }
+            HeaderType::Ps4Profile => {
+                if zh_localization_enabled() { "PS4 档案" } else { "PS4 Profile" }
+            }
+        };
+
+        write!(f, "{}", name)
+    }
 }
 
 impl std::default::Default for HeaderType {

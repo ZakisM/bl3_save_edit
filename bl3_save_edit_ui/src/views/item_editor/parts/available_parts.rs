@@ -11,7 +11,8 @@ use bl3_save_edit_core::resources::{ResourceCategorizedParts, ResourcePart};
 
 use crate::bl3_ui::{Bl3Message, InteractionMessage};
 use crate::bl3_ui_style::{Bl3UiStyle, Bl3UiStyleNoBorder};
-use crate::resources::fonts::{JETBRAINS_MONO, JETBRAINS_MONO_BOLD};
+use crate::i18n::{is_chinese, tr, tr_label};
+use crate::resources::fonts::{font_for_text, JETBRAINS_MONO, JETBRAINS_MONO_BOLD};
 use crate::views::item_editor::extra_part_info::add_extra_part_info;
 use crate::views::item_editor::item_button_style::ItemEditorButtonStyle;
 use crate::views::item_editor::parts::filter_parts;
@@ -201,13 +202,16 @@ impl AvailableParts {
                     });
 
                     let show_all_parts_checkbox =
-                        Checkbox::new(self.show_all_available_parts, "Show All Parts", move |c| {
+                        Checkbox::new(self.show_all_available_parts, tr("Show All Parts", "显示全部配件"), move |c| {
                             interaction_message(
                                 ItemEditorInteractionMessage::ShowAllAvailablePartsSelected(c),
                             )
                         })
                         .size(17)
-                        .font(JETBRAINS_MONO_BOLD)
+                        .font(font_for_text(
+                            tr("Show All Parts", "显示全部配件"),
+                            JETBRAINS_MONO_BOLD,
+                        ))
                         .text_color(Color::from_rgb8(220, 220, 220))
                         .text_size(17)
                         .style(Bl3UiStyle)
@@ -246,9 +250,19 @@ impl AvailableParts {
             let amount: usize = available_parts.iter().map(|cat_p| cat_p.parts.len()).sum();
 
             let search_placeholder = match self.parts_tab_type {
-                AvailablePartType::Parts => format!("Search {} Available Parts...", amount),
+                AvailablePartType::Parts => {
+                    if is_chinese() {
+                        format!("搜索 {} 个可用配件...", amount)
+                    } else {
+                        format!("Search {} Available Parts...", amount)
+                    }
+                }
                 AvailablePartType::Anointments => {
-                    format!("Search {} Available Anointments...", amount)
+                    if is_chinese() {
+                        format!("搜索 {} 个可用受福...", amount)
+                    } else {
+                        format!("Search {} Available Anointments...", amount)
+                    }
                 }
             };
 
@@ -264,7 +278,7 @@ impl AvailableParts {
                 },
             )
             .0
-            .font(JETBRAINS_MONO)
+            .font(font_for_text(&search_placeholder, JETBRAINS_MONO))
             .padding(10)
             .size(17)
             .style(Bl3UiStyle)
@@ -295,8 +309,13 @@ impl AvailableParts {
                         {
                             curr = curr.push(
                                 Container::new(
-                                    Text::new(category_name.unwrap_or(&cat_parts.category))
-                                        .font(JETBRAINS_MONO_BOLD)
+                                    Text::new(category_name
+                                        .map(|c| c.to_owned())
+                                        .unwrap_or_else(|| tr_label(&cat_parts.category)))
+                                        .font(font_for_text(
+                                            &cat_parts.category,
+                                            JETBRAINS_MONO_BOLD,
+                                        ))
                                         .size(17)
                                         .color(Color::from_rgb8(242, 203, 5)),
                                 )
@@ -332,8 +351,11 @@ impl AvailableParts {
             } else {
                 available_parts_column = available_parts_column.push(
                     Container::new(
-                        Text::new(NO_SEARCH_RESULTS_FOUND_MESSAGE)
-                            .font(JETBRAINS_MONO)
+                        Text::new(tr(NO_SEARCH_RESULTS_FOUND_MESSAGE, "未找到结果。"))
+                            .font(font_for_text(
+                                tr(NO_SEARCH_RESULTS_FOUND_MESSAGE, "未找到结果。"),
+                                JETBRAINS_MONO,
+                            ))
                             .size(17)
                             .color(Color::from_rgb8(220, 220, 220)),
                     )
@@ -346,8 +368,17 @@ impl AvailableParts {
         } else {
             available_parts_column = available_parts_column.push(
                 Container::new(
-                    Text::new("No available parts or anointments found.")
-                        .font(JETBRAINS_MONO)
+                    Text::new(tr(
+                        "No available parts or anointments found.",
+                        "未找到可用配件或受福。",
+                    ))
+                    .font(font_for_text(
+                        tr(
+                            "No available parts or anointments found.",
+                            "未找到可用配件或受福。",
+                        ),
+                        JETBRAINS_MONO,
+                    ))
                         .size(17)
                         .color(Color::from_rgb8(220, 220, 220)),
                 )

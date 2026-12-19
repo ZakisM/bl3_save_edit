@@ -85,21 +85,43 @@ impl std::default::Default for Bl3FileType {
 impl std::fmt::Display for Bl3FileType {
     fn fmt(&self, f: &mut Formatter<'_>) -> std::fmt::Result {
         match self {
-            Bl3FileType::PcSave(save) | Bl3FileType::Ps4Save(save) => write!(
-                f,
-                "[{}] {} ({}) - Level {}",
-                save.header_type,
-                save.character_data.character.preferred_character_name,
-                save.character_data.player_class(),
-                save.character_data.player_level()
-            ),
+            Bl3FileType::PcSave(save) | Bl3FileType::Ps4Save(save) => {
+                if crate::resources::zh_localization_enabled() {
+                    write!(
+                        f,
+                        "[{}] {} ({}) - 等级 {}",
+                        save.header_type,
+                        save.character_data.character.preferred_character_name,
+                        save.character_data.player_class(),
+                        save.character_data.player_level()
+                    )
+                } else {
+                    write!(
+                        f,
+                        "[{}] {} ({}) - Level {}",
+                        save.header_type,
+                        save.character_data.character.preferred_character_name,
+                        save.character_data.player_class(),
+                        save.character_data.player_level()
+                    )
+                }
+            }
             Bl3FileType::PcProfile(profile) | Bl3FileType::Ps4Profile(profile) => {
-                write!(
-                    f,
-                    "[{}] Golden Keys: {}",
-                    profile.header_type,
-                    profile.profile_data.golden_keys(),
-                )
+                if crate::resources::zh_localization_enabled() {
+                    write!(
+                        f,
+                        "[{}] 金钥匙：{}",
+                        profile.header_type,
+                        profile.profile_data.golden_keys(),
+                    )
+                } else {
+                    write!(
+                        f,
+                        "[{}] Golden Keys: {}",
+                        profile.header_type,
+                        profile.profile_data.golden_keys(),
+                    )
+                }
             }
         }
     }
