@@ -406,13 +406,14 @@ impl CurrentParts {
                                     .par_iter()
                                     .any(|cat_p| filtered_parts.contains(&cat_p))
                             {
+                                let category_text = tr_label(&cat_parts.category);
+                                let category_font =
+                                    font_for_text(&category_text, JETBRAINS_MONO_BOLD);
+
                                 curr = curr.push(
                                     Container::new(
-                                        Text::new(tr_label(&cat_parts.category))
-                                            .font(font_for_text(
-                                                &cat_parts.category,
-                                                JETBRAINS_MONO_BOLD,
-                                            ))
+                                        Text::new(category_text)
+                                            .font(category_font)
                                             .size(17)
                                             .color(Color::from_rgb8(242, 203, 5)),
                                     )
