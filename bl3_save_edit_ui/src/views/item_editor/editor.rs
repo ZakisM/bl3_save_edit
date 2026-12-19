@@ -1,19 +1,20 @@
 use iced::{
-    button, searchable_pick_list, text_input, tooltip, Alignment, Column, Container, Length, Row,
-    SearchablePickList, TextInput, Tooltip,
+    button, searchable_pick_list, scrollable, text_input, tooltip, Alignment, Color, Column,
+    Container, Length, Row, Scrollable, SearchablePickList, Text, TextInput, Tooltip,
 };
 use rayon::iter::{IntoParallelRefIterator, ParallelIterator};
 
 use bl3_save_edit_core::bl3_item::{BalancePart, Bl3Item, InvDataPart, ManufacturerPart};
 use bl3_save_edit_core::bl3_save::character_data::MAX_CHARACTER_LEVEL;
 use bl3_save_edit_core::resources::{
-    INVENTORY_BALANCE_PARTS, INVENTORY_INV_DATA_PARTS, INVENTORY_MANUFACTURER_PARTS,
-    INVENTORY_PARTS_ALL_CATEGORIZED, INVENTORY_SERIAL_DB_PARTS_CATEGORIZED,
+    localized_balance_name, localized_item_for, INVENTORY_BALANCE_PARTS, INVENTORY_INV_DATA_PARTS,
+    INVENTORY_MANUFACTURER_PARTS, INVENTORY_PARTS_ALL_CATEGORIZED,
+    INVENTORY_SERIAL_DB_PARTS_CATEGORIZED,
 };
 
 use crate::bl3_ui::{Bl3Message, InteractionMessage};
 use crate::bl3_ui_style::{Bl3UiStyle, Bl3UiTooltipStyle};
-use crate::resources::fonts::JETBRAINS_MONO;
+use crate::resources::fonts::{CJK_FONT, JETBRAINS_MONO};
 use crate::views::item_editor::parts::available_parts::AvailableParts;
 use crate::views::item_editor::parts::current_parts::CurrentParts;
 use crate::views::item_editor::ItemEditorInteractionMessage;
@@ -44,6 +45,7 @@ pub struct Editor {
     pub manufacturer_input_selected: ManufacturerPart,
     pub available_parts: AvailableParts,
     pub current_parts: CurrentParts,
+    pub localization_scroll_state: scrollable::State,
 }
 
 impl Editor {
@@ -74,7 +76,7 @@ impl Editor {
         let item_level_editor = Row::new()
             .push(
                 LabelledElement::create(
-                    "Level",
+                    "等级",
                     Length::Units(60),
                     Tooltip::new(
                         NumberInput::new(
@@ -92,12 +94,12 @@ impl Editor {
                         .size(17)
                         .style(Bl3UiStyle)
                         .into_element(),
-                        format!("Level must be between 1 and {}", MAX_CHARACTER_LEVEL),
+                        format!("等级必须在 1 到 {} 之间", MAX_CHARACTER_LEVEL),
                         tooltip::Position::Top,
                     )
                     .gap(10)
                     .padding(10)
-                    .font(JETBRAINS_MONO)
+                    .font(CJK_FONT)
                     .size(17)
                     .style(Bl3UiTooltipStyle),
                 )
@@ -117,7 +119,7 @@ impl Editor {
             .push(
                 Container::new(
                     LabelledElement::create(
-                        "Serial",
+                        "序列码",
                         Length::Units(85),
                         TextInput::new(
                             &mut self.serial_input_state,
@@ -151,6 +153,11 @@ impl Editor {
                         || i.name
                             .as_ref()
                             .map(|n| n.to_lowercase().contains(balance_search_query))
+                            .unwrap_or(false)
+                        || i.short_ident
+                            .as_ref()
+                            .and_then(|short_ident| localized_balance_name(short_ident))
+                            .map(|zh_name| zh_name.to_lowercase().contains(balance_search_query))
                             .unwrap_or(false)
                 })
                 .cloned()
@@ -208,11 +215,11 @@ impl Editor {
             .push(
                 Container::new(
                     LabelledElement::create(
-                        "Balance",
+                        "物品基础",
                         Length::Units(130),
                         SearchablePickList::new(
                             &mut self.balance_input_state,
-                            &format!("Search {} Balance Parts...", self.inv_data_parts_list.len()),
+                            &format!("搜索 {} 个物品基础...", self.inv_data_parts_list.len()),
                             &self.balance_search_input,
                             Some(self.balance_input_selected.clone()),
                             &self.balance_parts_list[..],
@@ -228,7 +235,7 @@ impl Editor {
                             },
                         )
                         .options_empty_message(NO_SEARCH_RESULTS_FOUND_MESSAGE.to_owned())
-                        .font(JETBRAINS_MONO)
+                        .font(CJK_FONT)
                         .size(16)
                         .padding(10)
                         .style(Bl3UiStyle)
@@ -244,12 +251,12 @@ impl Editor {
             .push(
                 Container::new(
                     LabelledElement::create(
-                        "Inventory Data",
+                        "物品类型",
                         Length::Units(130),
                         SearchablePickList::new(
                             &mut self.inv_data_input_state,
                             &format!(
-                                "Search {} Inventory Data Parts...",
+                                "搜索 {} 个物品类型...",
                                 self.inv_data_parts_list.len()
                             ),
                             &self.inv_data_search_input,
@@ -283,12 +290,12 @@ impl Editor {
             .push(
                 Container::new(
                     LabelledElement::create(
-                        "Manufacturer",
+                        "厂商",
                         Length::Units(130),
                         SearchablePickList::new(
                             &mut self.manufacturer_input_state,
                             &format!(
-                                "Search {} Manufacturer Parts...",
+                                "搜索 {} 个厂商...",
                                 self.manufacturer_parts_list.len()
                             ),
                             &self.manufacturer_search_input,
@@ -345,6 +352,60 @@ impl Editor {
         )
         .width(Length::Fill)
         .height(Length::Fill);
+
+        let localized_info_panel = localized_item_for(item).map(|localized| {
+            let mut info_column = Column::new().spacing(4).width(Length::Fill);
+
+            let title = if localized.zh_name.trim().is_empty() {
+                localized.en_name.trim().to_owned()
+            } else {
+                format!(
+                    "{}  ({})",
+                    localized.zh_name.trim(),
+                    localized.en_name.trim()
+                )
+            };
+
+            info_column = info_column.push(
+                Text::new(format!("物品资料：{}", title))
+                    .font(CJK_FONT)
+                    .size(17)
+                    .color(Color::from_rgb8(242, 203, 5)),
+            );
+
+            for (label, value) in [
+                ("红字", localized.red_text.trim()),
+                ("效果", localized.effect.trim()),
+                ("掉落", localized.drops.trim()),
+                ("技能", localized.skills.trim()),
+                ("备注", localized.notes.trim()),
+            ] {
+                if !value.is_empty() {
+                    info_column = info_column.push(
+                        Text::new(format!("{}：{}", label, value))
+                            .font(CJK_FONT)
+                            .size(15)
+                            .width(Length::Fill)
+                            .color(Color::from_rgb8(220, 220, 220)),
+                    );
+                }
+            }
+
+            Container::new(
+                Scrollable::new(&mut self.localization_scroll_state)
+                    .push(info_column)
+                    .height(Length::Units(130)),
+            )
+            .width(Length::Fill)
+            .padding(6)
+            .style(Bl3UiStyle)
+        });
+
+        let mut item_editor_contents = item_editor_contents;
+
+        if let Some(localized_info_panel) = localized_info_panel {
+            item_editor_contents = item_editor_contents.push(localized_info_panel);
+        }
 
         let item_editor_contents = item_editor_contents.push(parts_editor_contents);
 

@@ -4,7 +4,7 @@ use iced::alignment::Horizontal;
 use iced::{button, Button, Color, Element, Length, Text};
 
 use crate::bl3_ui::{Bl3Message, InteractionMessage};
-use crate::resources::fonts::JETBRAINS_MONO_BOLD;
+use crate::resources::fonts::{font_for_text, JETBRAINS_MONO_BOLD};
 use crate::views::InteractionExt;
 
 pub fn tab_bar_button<'a, T>(
@@ -23,10 +23,12 @@ where
         tab_bar_view.to_string()
     };
 
+    let title_font = font_for_text(&title, JETBRAINS_MONO_BOLD);
+
     let button = Button::new(
         state,
         Text::new(title)
-            .font(JETBRAINS_MONO_BOLD)
+            .font(title_font)
             .size(17)
             .color(Color::from_rgb8(242, 203, 5))
             .width(Length::Fill)

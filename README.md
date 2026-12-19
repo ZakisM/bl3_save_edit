@@ -61,3 +61,21 @@ Thanks to the [iced](https://github.com/iced-rs/iced) project for allowing me to
 
 Thanks to the [Ajour](https://github.com/ajour/ajour) project for their methods of bundling Rust Apps as well as
 updating them.
+
+# Fork changes
+
+This is a personal fork of `ZakisM/bl3_save_edit` (GPL-3.0). The following changes were made on top of upstream
+v0.1.6:
+
+- Updated `bl3_save_edit_core/resources/LOOTLEMON_BL3_ITEMS.csv` to the current Lootlemon item list (535 items,
+  adding the 44 epic class mods that were missing from the 2021 list).
+- Added Chinese item localization (`bl3_save_edit_core/resources/ITEM_LOCALIZATION_ZH.csv`): Chinese item names,
+  red text, effects, drop locations, class mod skills and notes. Data comes from the community
+  "红字与装备公式详解 1.21" spreadsheet and Lootlemon.
+- The item editor now shows Chinese names (with the English name below), localizes rarity/type/manufacturer tags,
+  supports searching by Chinese name/red text/effects, shows a Chinese info panel for the selected item, and
+  localizes the main item editor controls.
+- Bundled a subset of [LXGW WenKai Mono](https://github.com/lxgw/LxgwWenKai) (SIL OFL 1.1) as the CJK font. The
+  subset was renamed to `BL3SaveEditorCJK` to respect the original Reserved Font Names; the license text is in
+  `bl3_save_edit_ui/resources/font/OFL-BL3SaveEditorCJK.txt`.
+- Updated a few locked dependencies (`tokio`, `ntapi`, ...) so the project builds with a current Rust toolchain.

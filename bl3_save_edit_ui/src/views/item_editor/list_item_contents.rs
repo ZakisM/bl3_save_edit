@@ -1,14 +1,69 @@
 use heck::TitleCase;
 use iced::{container, svg, Color, Column, Container, Length, Row, Svg, Text};
 
-use bl3_save_edit_core::bl3_item::{Bl3Item, ItemFlags, ItemRarity, ItemType};
+use bl3_save_edit_core::bl3_item::{Bl3Item, ItemFlags, ItemRarity, ItemType, WeaponType};
+use bl3_save_edit_core::resources::localized_item_for;
 
 use crate::bl3_ui::InteractionMessage;
-use crate::resources::fonts::{JETBRAINS_MONO, JETBRAINS_MONO_BOLD};
+use crate::resources::fonts::{CJK_FONT, JETBRAINS_MONO, JETBRAINS_MONO_BOLD};
 use crate::resources::svgs::{FAVORITE, JUNK};
+
+pub fn item_type_label(item_type: ItemType) -> &'static str {
+    match item_type {
+        ItemType::Artifact => "神器",
+        ItemType::ClassMod => "职业模组",
+        ItemType::GrenadeMod => "手雷",
+        ItemType::Shield => "护盾",
+        ItemType::Weapon => "武器",
+        ItemType::Other => "其他",
+    }
+}
+
+fn rarity_label(rarity: &ItemRarity) -> &'static str {
+    match rarity {
+        ItemRarity::Common => "普通",
+        ItemRarity::Uncommon => "罕见",
+        ItemRarity::Rare => "稀有",
+        ItemRarity::VeryRare => "史诗",
+        ItemRarity::Legendary => "传奇",
+        ItemRarity::NamedWeapon => "独特",
+        ItemRarity::Unknown => "未知",
+    }
+}
+
+fn weapon_type_label(weapon_type: &WeaponType) -> &'static str {
+    match weapon_type {
+        WeaponType::Pistol => "手枪",
+        WeaponType::Shotgun => "霰弹枪",
+        WeaponType::Smg => "冲锋枪",
+        WeaponType::Ar => "突击步枪",
+        WeaponType::Sniper => "狙击枪",
+        WeaponType::Heavy => "重型武器",
+    }
+}
+
+fn manufacturer_label(short_ident: &str) -> Option<&'static str> {
+    match short_ident.to_lowercase().as_str() {
+        "anshin" => Some("安欣"),
+        "atlas" => Some("阿特拉斯"),
+        "cov" => Some("秘藏之子"),
+        "dahl" => Some("达尔"),
+        "eridian" => Some("伊瑞德"),
+        "hyperion" => Some("亥伯龙"),
+        "jakobs" => Some("雅各布斯"),
+        "maliwan" => Some("马里旺"),
+        "pangolin" => Some("穿山甲"),
+        "tediore" => Some("泰迪尔"),
+        "torgue" => Some("托格"),
+        "vladof" => Some("弗拉多夫"),
+        "class mod" => Some("职业模组"),
+        _ => None,
+    }
+}
 
 pub fn view(item: &Bl3Item) -> Column<InteractionMessage> {
     let balance_part = item.balance_part();
+    let localization = localized_item_for(item);
 
     let label = balance_part.name.clone().unwrap_or_else(|| {
         balance_part
@@ -17,11 +72,39 @@ pub fn view(item: &Bl3Item) -> Column<InteractionMessage> {
             .unwrap_or_else(|| balance_part.ident.clone())
     });
 
+    let mut title = Column::new().spacing(2);
+
+    if let Some(zh_name) = localization
+        .map(|l| l.zh_name.trim())
+        .filter(|zh_name| !zh_name.is_empty())
+    {
+        title = title
+            .push(
+                Text::new(zh_name)
+                    .font(CJK_FONT)
+                    .size(20)
+                    .color(Color::from_rgb8(224, 224, 224)),
+            )
+            .push(
+                Text::new(&label)
+                    .font(JETBRAINS_MONO)
+                    .size(13)
+                    .color(Color::from_rgb8(140, 140, 140)),
+            );
+    } else {
+        title = title.push(
+            Text::new(&label)
+                .font(JETBRAINS_MONO_BOLD)
+                .size(18)
+                .color(Color::from_rgb8(224, 224, 224)),
+        );
+    }
+
     let mut tags_row = Row::new()
         .push(
             Container::new(
-                Text::new(format!("Level {}", item.level()))
-                    .font(JETBRAINS_MONO)
+                Text::new(format!("等级 {}", item.level()))
+                    .font(CJK_FONT)
                     .size(15),
             )
             .padding(5)
@@ -31,14 +114,24 @@ pub fn view(item: &Bl3Item) -> Column<InteractionMessage> {
         .spacing(10);
 
     if let Some(mut manufacturer_short) = item.manufacturer_part().short_ident.clone() {
-        if manufacturer_short != "CoV" && manufacturer_short != "Class Mod" {
-            manufacturer_short = manufacturer_short.to_title_case();
-        }
+        let (manufacturer_label, manufacturer_font) = match manufacturer_label(&manufacturer_short) {
+            Some(label) => (label.to_owned(), CJK_FONT),
+            None => {
+                if manufacturer_short != "CoV" && manufacturer_short != "Class Mod" {
+                    manufacturer_short = manufacturer_short.to_title_case();
+                }
+                (manufacturer_short, JETBRAINS_MONO)
+            }
+        };
 
         tags_row = tags_row.push(
-            Container::new(Text::new(manufacturer_short).font(JETBRAINS_MONO).size(15))
-                .padding(5)
-                .style(ItemInfoStyle),
+            Container::new(
+                Text::new(manufacturer_label)
+                    .font(manufacturer_font)
+                    .size(15),
+            )
+            .padding(5)
+            .style(ItemInfoStyle),
         )
     }
 
@@ -47,8 +140,8 @@ pub fn view(item: &Bl3Item) -> Column<InteractionMessage> {
             if let Some(weapon_type) = &item_parts.weapon_type {
                 tags_row = tags_row.push(
                     Container::new(
-                        Text::new(weapon_type.to_string())
-                            .font(JETBRAINS_MONO)
+                        Text::new(weapon_type_label(weapon_type))
+                            .font(CJK_FONT)
                             .size(15),
                     )
                     .padding(5)
@@ -60,8 +153,8 @@ pub fn view(item: &Bl3Item) -> Column<InteractionMessage> {
         if item_parts.rarity != ItemRarity::Unknown {
             tags_row = tags_row.push(
                 Container::new(
-                    Text::new(item_parts.rarity.to_string())
-                        .font(JETBRAINS_MONO)
+                    Text::new(rarity_label(&item_parts.rarity))
+                        .font(CJK_FONT)
                         .size(15),
                 )
                 .padding(5)
@@ -109,12 +202,7 @@ pub fn view(item: &Bl3Item) -> Column<InteractionMessage> {
     }
 
     Column::new()
-        .push(
-            Text::new(&label)
-                .font(JETBRAINS_MONO_BOLD)
-                .size(18)
-                .color(Color::from_rgb8(224, 224, 224)),
-        )
+        .push(title)
         .push(tags_row)
         .spacing(10)
 }

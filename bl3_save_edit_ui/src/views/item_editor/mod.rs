@@ -21,15 +21,18 @@ use bl3_save_edit_core::bl3_item::{
 use bl3_save_edit_core::bl3_profile::Bl3Profile;
 use bl3_save_edit_core::bl3_save::character_data::MAX_CHARACTER_LEVEL;
 use bl3_save_edit_core::bl3_save::Bl3Save;
-use bl3_save_edit_core::resources::{INVENTORY_SERIAL_DB, LOOTLEMON_ITEMS};
+use bl3_save_edit_core::resources::{
+    localized_item_for, INVENTORY_SERIAL_DB, LOOTLEMON_ITEMS,
+};
 use parts::available_parts;
 use parts::available_parts::AvailablePartTypeIndex;
 use parts::current_parts::CurrentPartTypeIndex;
+use list_item_contents::item_type_label;
 
 use crate::bl3_ui::{Bl3Message, InteractionMessage, MessageResult};
 use crate::bl3_ui_style::{Bl3UiStyle, Bl3UiStyleNoBorder, Bl3UiTooltipStyle};
 use crate::commands::interaction;
-use crate::resources::fonts::{JETBRAINS_MONO, JETBRAINS_MONO_BOLD};
+use crate::resources::fonts::{CJK_FONT, JETBRAINS_MONO, JETBRAINS_MONO_BOLD};
 use crate::util;
 use crate::util::ErrorExt;
 use crate::views::item_editor::item_editor_list_item::ItemEditorListItem;
@@ -241,9 +244,9 @@ impl ItemEditorStateExt for ItemEditorState {
 
 #[derive(Debug, Display, Clone, Eq, PartialEq)]
 pub enum ItemListTabType {
-    #[strum(to_string = "Items")]
+    #[strum(to_string = "物品")]
     Items,
-    #[strum(to_string = "Lootlemon Items")]
+    #[strum(to_string = "Lootlemon 物品")]
     Lootlemon,
 }
 
@@ -974,15 +977,15 @@ where
     let item_list_tab_type = &item_editor_state.item_list_tab_type;
 
     let serial_importer_tooltip_msg = if cfg!(target_os = "macos") {
-        "Paste an Item Serial here using CMD+V"
+        "在此粘贴物品序列码（CMD+V）"
     } else {
-        "Paste an Item Serial here using CTRL+V"
+        "在此粘贴物品序列码（CTRL+V）"
     };
 
     let serial_importer = Row::new()
         .push(
             LabelledElement::create(
-                "Import Serial",
+                "导入序列码",
                 Length::Units(120),
                 Tooltip::new(
                     TextInputLimited::new(
@@ -1007,7 +1010,7 @@ where
                 )
                 .gap(10)
                 .padding(10)
-                .font(JETBRAINS_MONO)
+                .font(CJK_FONT)
                 .size(17)
                 .style(Bl3UiTooltipStyle),
             )
@@ -1018,7 +1021,7 @@ where
         .push(
             Button::new(
                 &mut item_editor_state.import_serial_button_state,
-                Text::new("Import").font(JETBRAINS_MONO_BOLD).size(17),
+                Text::new("导入").font(CJK_FONT).size(17),
             )
             .on_press(interaction_message(
                 ItemEditorInteractionMessage::ImportItemFromSerialPressed,
@@ -1032,7 +1035,7 @@ where
     let create_item_button = Container::new(
         Button::new(
             &mut item_editor_state.create_item_button_state,
-            Text::new("Create Item").font(JETBRAINS_MONO_BOLD).size(17),
+            Text::new("创建物品").font(CJK_FONT).size(17),
         )
         .on_press(interaction_message(
             ItemEditorInteractionMessage::CreateItemPressed,
@@ -1046,7 +1049,7 @@ where
         Row::new()
             .push(
                 LabelledElement::create(
-                    "All Levels",
+                    "全部等级",
                     Length::Units(95),
                     Tooltip::new(
                         NumberInput::new(
@@ -1064,12 +1067,12 @@ where
                         .size(17)
                         .style(Bl3UiStyle)
                         .into_element(),
-                        format!("Level must be between 1 and {}", MAX_CHARACTER_LEVEL),
+                        format!("等级必须在 1 到 {} 之间", MAX_CHARACTER_LEVEL),
                         tooltip::Position::Top,
                     )
                     .gap(10)
                     .padding(10)
-                    .font(JETBRAINS_MONO)
+                    .font(CJK_FONT)
                     .size(17)
                     .style(Bl3UiTooltipStyle),
                 )
@@ -1080,7 +1083,7 @@ where
             .push(
                 Button::new(
                     &mut item_editor_state.all_item_levels_button_state,
-                    Text::new("Set").font(JETBRAINS_MONO_BOLD).size(17),
+                    Text::new("设置").font(CJK_FONT).size(17),
                 )
                 .on_press(interaction_message(
                     ItemEditorInteractionMessage::SetAllItemLevelsPressed,
@@ -1152,8 +1155,10 @@ where
         .width(Length::Fill);
 
     let item_list_search_input_placeholder = match item_editor_state.item_list_tab_type {
-        ItemListTabType::Items => format!("Search {} items...", number_of_items),
-        ItemListTabType::Lootlemon => format!("Search {} items...", number_of_lootlemon_items),
+        ItemListTabType::Items => format!("搜索 {} 件物品（中文名/红字/效果）...", number_of_items),
+        ItemListTabType::Lootlemon => {
+            format!("搜索 {} 件物品（中文名/红字/效果）...", number_of_lootlemon_items)
+        }
     };
 
     let item_list_search_input = match item_list_tab_type {
@@ -1181,7 +1186,7 @@ where
         .push(
             item_list_search_input
                 .0
-                .font(JETBRAINS_MONO)
+                .font(CJK_FONT)
                 .padding(10)
                 .size(18)
                 .style(Bl3UiStyle)
@@ -1208,8 +1213,8 @@ where
             {
                 curr = curr.push(
                     Container::new(
-                        Text::new(format!("{}s", item_type.to_string()))
-                            .font(JETBRAINS_MONO_BOLD)
+                        Text::new(item_type_label(item_type))
+                            .font(CJK_FONT)
                             .size(18)
                             .color(Color::from_rgb8(242, 203, 5)),
                     )
@@ -1308,8 +1313,8 @@ where
                         {
                             curr = curr.push(
                                 Container::new(
-                                    Text::new(format!("{}s", item_type.to_string()))
-                                        .font(JETBRAINS_MONO_BOLD)
+                                    Text::new(item_type_label(item_type))
+                                        .font(CJK_FONT)
                                         .size(18)
                                         .color(Color::from_rgb8(242, 203, 5)),
                                 )
@@ -1413,6 +1418,18 @@ pub fn get_filtered_items(
         balance_part_to_search
             .map(|n| n.contains(&search_items_query))
             .unwrap_or(false)
+            || localized_item_for(item)
+                .map(|localized| {
+                    let query = search_items_query;
+
+                    localized.zh_name.to_lowercase().contains(query)
+                        || localized.en_name.to_lowercase().contains(query)
+                        || localized.red_text.to_lowercase().contains(query)
+                        || localized.effect.to_lowercase().contains(query)
+                        || localized.drops.to_lowercase().contains(query)
+                        || localized.skills.to_lowercase().contains(query)
+                })
+                .unwrap_or(false)
             || item
                 .manufacturer_part()
                 .short_ident

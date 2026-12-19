@@ -16,7 +16,7 @@ use crate::game_data::{BALANCE_NAME_MAPPING, BALANCE_TO_INV_KEY};
 use crate::parser::read_be_signed_int;
 use crate::resources::{
     INVENTORY_INV_DATA_PARTS, INVENTORY_PARTS_ALL_CATEGORIZED, INVENTORY_SERIAL_DB,
-    INVENTORY_SERIAL_DB_PARTS_CATEGORIZED,
+    INVENTORY_SERIAL_DB_PARTS_CATEGORIZED, localized_balance_name,
 };
 
 pub const MAX_BL3_ITEM_PARTS: usize = 63;
@@ -85,6 +85,18 @@ pub struct BalancePart {
 
 impl std::fmt::Display for BalancePart {
     fn fmt(&self, f: &mut Formatter<'_>) -> std::fmt::Result {
+        if let Some(short_ident) = &self.short_ident {
+            if let Some(zh_name) = localized_balance_name(short_ident) {
+                write!(f, "{}", zh_name)?;
+
+                if let Some(name) = &self.name {
+                    write!(f, " ({})", name)?;
+                }
+
+                return Ok(());
+            }
+        }
+
         write!(
             f,
             "{}",

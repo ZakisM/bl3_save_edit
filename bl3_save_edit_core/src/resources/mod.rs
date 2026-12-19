@@ -1,4 +1,4 @@
-use std::collections::HashMap;
+use std::collections::{HashMap, HashSet};
 
 use once_cell::sync::Lazy;
 use rayon::iter::{IntoParallelIterator, ParallelIterator};
@@ -32,6 +32,9 @@ const INVENTORY_MANUFACTURER_PARTS_COMPRESSED: &[u8] =
     include_bytes!("../../resources/INVENTORY_MANUFACTURER_PARTS.ron.sz");
 
 const LOOTLEMON_ITEMS_COMPRESSED: &[u8] = include_bytes!("../../resources/LOOTLEMON_ITEMS.ron.sz");
+
+const ITEM_LOCALIZATION_ZH_COMPRESSED: &[u8] =
+    include_bytes!("../../resources/ITEM_LOCALIZATION_ZH.ron.sz");
 
 pub static INVENTORY_SERIAL_DB: Lazy<InventorySerialDb> =
     Lazy::new(|| InventorySerialDb::load().expect("failed to load inventory serial db"));
@@ -76,6 +79,91 @@ pub static LOOTLEMON_ITEMS: Lazy<Vec<LootlemonItem>> = Lazy::new(|| {
 
     lootlemon_items
 });
+
+pub static ITEM_LOCALIZATION_ZH: Lazy<Vec<LocalizedItem>> =
+    Lazy::new(|| load_compressed_data(ITEM_LOCALIZATION_ZH_COMPRESSED));
+
+static ITEM_LOCALIZATION_ZH_INDEX: Lazy<HashMap<String, Vec<usize>>> = Lazy::new(|| {
+    let mut index: HashMap<String, Vec<usize>> = HashMap::new();
+
+    for (idx, item) in ITEM_LOCALIZATION_ZH.iter().enumerate() {
+        index.entry(item.balance.to_lowercase()).or_default().push(idx);
+    }
+
+    index
+});
+
+/// Returns the localized entry for a balance short ident. When multiple items share the
+/// same balance (for example epic class mods), the first entry is returned.
+pub fn localized_item_for_balance_short(short_ident: &str) -> Option<&'static LocalizedItem> {
+    ITEM_LOCALIZATION_ZH_INDEX
+        .get(&short_ident.to_lowercase())
+        .and_then(|idxs| idxs.first())
+        .map(|idx| &ITEM_LOCALIZATION_ZH[*idx])
+}
+
+/// Only returns a localized name when the balance short ident maps to exactly one item.
+pub fn localized_balance_name(short_ident: &str) -> Option<String> {
+    let idxs = ITEM_LOCALIZATION_ZH_INDEX.get(&short_ident.to_lowercase())?;
+
+    if idxs.len() != 1 {
+        return None;
+    }
+
+    let name = ITEM_LOCALIZATION_ZH[idxs[0]].zh_name.trim();
+
+    if name.is_empty() {
+        None
+    } else {
+        Some(name.to_owned())
+    }
+}
+
+/// Finds the best localized entry for an item. Items sharing a balance are disambiguated
+/// by matching their distinguishing parts (signature) against the item's parts.
+pub fn localized_item_for(item: &Bl3Item) -> Option<&'static LocalizedItem> {
+    let short_ident = item.balance_part().short_ident.as_ref()?;
+
+    let idxs = ITEM_LOCALIZATION_ZH_INDEX.get(&short_ident.to_lowercase())?;
+
+    if idxs.len() == 1 {
+        return Some(&ITEM_LOCALIZATION_ZH[idxs[0]]);
+    }
+
+    let mut parts: HashSet<&str> = HashSet::new();
+
+    if let Some(item_parts) = &item.item_parts {
+        for part in item_parts.parts() {
+            if let Some(short) = &part.short_ident {
+                parts.insert(short.as_str());
+            }
+        }
+
+        for part in item_parts.generic_parts() {
+            if let Some(short) = &part.short_ident {
+                parts.insert(short.as_str());
+            }
+        }
+    }
+
+    let mut best: Option<(usize, &'static LocalizedItem)> = None;
+
+    for &idx in idxs {
+        let candidate = &ITEM_LOCALIZATION_ZH[idx];
+
+        let score = candidate
+            .signature
+            .iter()
+            .filter(|sig| parts.contains(sig.as_str()))
+            .count();
+
+        if best.map(|(best_score, _)| score > best_score).unwrap_or(true) {
+            best = Some((score, candidate));
+        }
+    }
+
+    best.map(|(_, candidate)| candidate)
+}
 
 pub fn load_compressed_data<T: DeserializeOwned>(input: &'static [u8]) -> T {
     let mut rdr = snap::read::FrameDecoder::new(input);
@@ -123,4 +211,73 @@ pub struct LootlemonItemRaw {
 pub struct LootlemonItem {
     pub item: Bl3Item,
     pub link: String,
+}
+
+#[derive(Debug, Default, Clone, Deserialize)]
+pub struct LocalizedItem {
+    pub balance: String,
+    pub signature: Vec<String>,
+    pub zh_name: String,
+    pub en_name: String,
+    pub rarity: String,
+    pub category: String,
+    pub item_type: String,
+    pub manufacturer: String,
+    pub content: String,
+    pub elements: String,
+    pub red_text: String,
+    pub effect: String,
+    pub drops: String,
+    pub skills: String,
+    pub notes: String,
+    pub link: String,
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn test_zh_localization_covers_all_lootlemon_items() {
+        assert_eq!(ITEM_LOCALIZATION_ZH.len(), 535);
+
+        let mut named = 0;
+
+        for item in LOOTLEMON_ITEMS.iter() {
+            let localized = localized_item_for(&item.item).unwrap_or_else(|| {
+                panic!(
+                    "no localization for {}",
+                    item.item.balance_part().ident
+                )
+            });
+
+            if !localized.zh_name.trim().is_empty() {
+                named += 1;
+            }
+        }
+
+        assert_eq!(named, 525, "10 items have no Chinese name in the source table");
+    }
+
+    #[test]
+    fn test_zh_localization_disambiguates_shared_balances() {
+        let mut localized_names = Vec::new();
+
+        for item in LOOTLEMON_ITEMS.iter() {
+            if item.item.balance_part().short_ident.as_deref()
+                == Some("InvBalD_ClassMod_Operative_04_VeryRare")
+            {
+                let localized = localized_item_for(&item.item).unwrap();
+
+                assert!(!localized.zh_name.trim().is_empty());
+
+                localized_names.push(localized.en_name.clone());
+            }
+        }
+
+        localized_names.sort();
+        localized_names.dedup();
+
+        assert_eq!(localized_names.len(), 10);
+    }
 }
