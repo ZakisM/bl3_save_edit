@@ -5,58 +5,61 @@ use bl3_save_edit_core::bl3_item::{Bl3Item, ItemFlags, ItemRarity, ItemType, Wea
 use bl3_save_edit_core::resources::localized_item_for;
 
 use crate::bl3_ui::InteractionMessage;
-use crate::resources::fonts::{CJK_FONT, JETBRAINS_MONO, JETBRAINS_MONO_BOLD};
+use crate::i18n::tr;
+use crate::resources::fonts::{
+    font_for_text, CJK_FONT, JETBRAINS_MONO, JETBRAINS_MONO_BOLD,
+};
 use crate::resources::svgs::{FAVORITE, JUNK};
 
 pub fn item_type_label(item_type: ItemType) -> &'static str {
     match item_type {
-        ItemType::Artifact => "神器",
-        ItemType::ClassMod => "职业模组",
-        ItemType::GrenadeMod => "手雷",
-        ItemType::Shield => "护盾",
-        ItemType::Weapon => "武器",
-        ItemType::Other => "其他",
+        ItemType::Artifact => tr("Artifacts", "神器"),
+        ItemType::ClassMod => tr("Class Mods", "职业模组"),
+        ItemType::GrenadeMod => tr("Grenade Mods", "手雷"),
+        ItemType::Shield => tr("Shields", "护盾"),
+        ItemType::Weapon => tr("Weapons", "武器"),
+        ItemType::Other => tr("Others", "其他"),
     }
 }
 
 fn rarity_label(rarity: &ItemRarity) -> &'static str {
     match rarity {
-        ItemRarity::Common => "普通",
-        ItemRarity::Uncommon => "罕见",
-        ItemRarity::Rare => "稀有",
-        ItemRarity::VeryRare => "史诗",
-        ItemRarity::Legendary => "传奇",
-        ItemRarity::NamedWeapon => "独特",
-        ItemRarity::Unknown => "未知",
+        ItemRarity::Common => tr("Common", "普通"),
+        ItemRarity::Uncommon => tr("Uncommon", "罕见"),
+        ItemRarity::Rare => tr("Rare", "稀有"),
+        ItemRarity::VeryRare => tr("Very Rare", "史诗"),
+        ItemRarity::Legendary => tr("Legendary", "传奇"),
+        ItemRarity::NamedWeapon => tr("Unique Weapon", "独特"),
+        ItemRarity::Unknown => tr("Unknown", "未知"),
     }
 }
 
 fn weapon_type_label(weapon_type: &WeaponType) -> &'static str {
     match weapon_type {
-        WeaponType::Pistol => "手枪",
-        WeaponType::Shotgun => "霰弹枪",
-        WeaponType::Smg => "冲锋枪",
-        WeaponType::Ar => "突击步枪",
-        WeaponType::Sniper => "狙击枪",
-        WeaponType::Heavy => "重型武器",
+        WeaponType::Pistol => tr("Pistol", "手枪"),
+        WeaponType::Shotgun => tr("Shotgun", "霰弹枪"),
+        WeaponType::Smg => tr("SMG", "冲锋枪"),
+        WeaponType::Ar => tr("Assault Rifle", "突击步枪"),
+        WeaponType::Sniper => tr("Sniper", "狙击枪"),
+        WeaponType::Heavy => tr("Heavy", "重型武器"),
     }
 }
 
 fn manufacturer_label(short_ident: &str) -> Option<&'static str> {
     match short_ident.to_lowercase().as_str() {
-        "anshin" => Some("安欣"),
-        "atlas" => Some("阿特拉斯"),
-        "cov" => Some("秘藏之子"),
-        "dahl" => Some("达尔"),
-        "eridian" => Some("伊瑞德"),
-        "hyperion" => Some("亥伯龙"),
-        "jakobs" => Some("雅各布斯"),
-        "maliwan" => Some("马里旺"),
-        "pangolin" => Some("穿山甲"),
-        "tediore" => Some("泰迪尔"),
-        "torgue" => Some("托格"),
-        "vladof" => Some("弗拉多夫"),
-        "class mod" => Some("职业模组"),
+        "anshin" => Some(tr("Anshin", "安欣")),
+        "atlas" => Some(tr("Atlas", "阿特拉斯")),
+        "cov" => Some(tr("CoV", "秘藏之子")),
+        "dahl" => Some(tr("Dahl", "达尔")),
+        "eridian" => Some(tr("Eridian", "伊瑞德")),
+        "hyperion" => Some(tr("Hyperion", "亥伯龙")),
+        "jakobs" => Some(tr("Jakobs", "雅各布斯")),
+        "maliwan" => Some(tr("Maliwan", "马里旺")),
+        "pangolin" => Some(tr("Pangolin", "穿山甲")),
+        "tediore" => Some(tr("Tediore", "泰迪尔")),
+        "torgue" => Some(tr("Torgue", "托格")),
+        "vladof" => Some(tr("Vladof", "弗拉多夫")),
+        "class mod" => Some(tr("Class Mod", "职业模组")),
         _ => None,
     }
 }
@@ -103,8 +106,8 @@ pub fn view(item: &Bl3Item) -> Column<InteractionMessage> {
     let mut tags_row = Row::new()
         .push(
             Container::new(
-                Text::new(format!("等级 {}", item.level()))
-                    .font(CJK_FONT)
+                Text::new(format!("{} {}", tr("Level", "等级"), item.level()))
+                    .font(font_for_text(tr("Level", "等级"), JETBRAINS_MONO))
                     .size(15),
             )
             .padding(5)
@@ -115,7 +118,7 @@ pub fn view(item: &Bl3Item) -> Column<InteractionMessage> {
 
     if let Some(mut manufacturer_short) = item.manufacturer_part().short_ident.clone() {
         let (manufacturer_label, manufacturer_font) = match manufacturer_label(&manufacturer_short) {
-            Some(label) => (label.to_owned(), CJK_FONT),
+            Some(label) => (label.to_owned(), font_for_text(label, JETBRAINS_MONO)),
             None => {
                 if manufacturer_short != "CoV" && manufacturer_short != "Class Mod" {
                     manufacturer_short = manufacturer_short.to_title_case();
@@ -141,7 +144,10 @@ pub fn view(item: &Bl3Item) -> Column<InteractionMessage> {
                 tags_row = tags_row.push(
                     Container::new(
                         Text::new(weapon_type_label(weapon_type))
-                            .font(CJK_FONT)
+                            .font(font_for_text(
+                                weapon_type_label(weapon_type),
+                                JETBRAINS_MONO,
+                            ))
                             .size(15),
                     )
                     .padding(5)
@@ -154,7 +160,10 @@ pub fn view(item: &Bl3Item) -> Column<InteractionMessage> {
             tags_row = tags_row.push(
                 Container::new(
                     Text::new(rarity_label(&item_parts.rarity))
-                        .font(CJK_FONT)
+                        .font(font_for_text(
+                            rarity_label(&item_parts.rarity),
+                            JETBRAINS_MONO,
+                        ))
                         .size(15),
                 )
                 .padding(5)

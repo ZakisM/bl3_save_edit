@@ -53,7 +53,10 @@ fn tab_bar_button<'a, V: Display + PartialEq>(
             .push(
                 Text::new(tab_bar_view.to_string())
                     .horizontal_alignment(Horizontal::Center)
-                    .font(JETBRAINS_MONO_BOLD)
+                    .font(crate::resources::fonts::font_for_text(
+                        &tab_bar_view.to_string(),
+                        JETBRAINS_MONO_BOLD,
+                    ))
                     .size(18),
             )
             .padding(5)

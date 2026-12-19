@@ -7,7 +7,8 @@ use iced::{button, Button, Container, Element, Length, Row, Text};
 use bl3_save_edit_core::bl3_item::Bl3Item;
 
 use crate::bl3_ui::{Bl3Message, InteractionMessage};
-use crate::resources::fonts::CJK_FONT;
+use crate::i18n::tr;
+use crate::resources::fonts::{font_for_text, JETBRAINS_MONO_BOLD};
 use crate::views::item_editor::editor::Editor;
 use crate::views::item_editor::item_button_style::{
     ItemEditorButtonStyle, ItemEditorListButtonStyle, ItemEditorListNegativeButtonStyle,
@@ -63,8 +64,8 @@ impl ItemEditorListItem {
             .push(
                 Button::new(
                     &mut self.duplicate_button_state,
-                    Text::new("复制")
-                        .font(CJK_FONT)
+                    Text::new(tr("Duplicate", "复制"))
+                        .font(font_for_text(tr("Duplicate", "复制"), JETBRAINS_MONO_BOLD))
                         .size(16)
                         .horizontal_alignment(Horizontal::Center),
                 )
@@ -78,8 +79,8 @@ impl ItemEditorListItem {
             .push(
                 Button::new(
                     &mut self.share_button_state,
-                    Text::new("分享")
-                        .font(CJK_FONT)
+                    Text::new(tr("Share", "分享"))
+                        .font(font_for_text(tr("Share", "分享"), JETBRAINS_MONO_BOLD))
                         .size(16)
                         .horizontal_alignment(Horizontal::Center),
                 )
@@ -93,8 +94,8 @@ impl ItemEditorListItem {
             .push(
                 Button::new(
                     &mut self.delete_button_state,
-                    Text::new("删除")
-                        .font(CJK_FONT)
+                    Text::new(tr("Delete", "删除"))
+                        .font(font_for_text(tr("Delete", "删除"), JETBRAINS_MONO_BOLD))
                         .size(16)
                         .horizontal_alignment(Horizontal::Center),
                 )

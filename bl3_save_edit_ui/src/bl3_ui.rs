@@ -22,8 +22,9 @@ use crate::bl3_ui_style::{
 };
 use crate::commands::{initialization, interaction};
 use crate::config::{Bl3Config, ConfigMessage};
+use crate::i18n::{is_chinese, set_language, tr};
 use crate::resources::fonts::{
-    JETBRAINS_MONO, JETBRAINS_MONO_BOLD, JETBRAINS_MONO_NL_EXTRA_BOLD_ITALIC,
+    font_for_text, JETBRAINS_MONO, JETBRAINS_MONO_BOLD, JETBRAINS_MONO_NL_EXTRA_BOLD_ITALIC,
 };
 use crate::resources::svgs::REFRESH;
 use crate::state_mappers::{manage_profile, manage_save};
@@ -153,6 +154,8 @@ impl Application for Bl3Application {
     type Flags = Bl3Config;
 
     fn new(config: Self::Flags) -> (Self, Command<Self::Message>) {
+        set_language(config.language());
+
         let startup_commands = [
             Command::perform(initialization::load_lazy_data(), |_| {
                 Bl3Message::Initialization(InitializationMessage::LoadSaves)
@@ -1336,6 +1339,16 @@ impl Application for Bl3Application {
                                 });
                             }
                         }
+                        SettingsInteractionMessage::SetLanguage(language) => {
+                            self.config.set_language(language);
+                            set_language(language);
+
+                            return Command::perform(self.config.clone().save(), |r| {
+                                Bl3Message::Config(ConfigMessage::SaveCompleted(
+                                    MessageResult::handle_result(r),
+                                ))
+                            });
+                        }
                     },
                     InteractionMessage::LoadedFileSelected(loaded_file) => {
                         self.loaded_files_selected = loaded_file;
@@ -1579,12 +1592,15 @@ impl Application for Bl3Application {
                 .padding(10)
                 .style(Bl3UiStyle)
                 .into_element(),
-            "Refresh saves folder",
+            tr("Refresh saves folder", "刷新存档文件夹"),
             tooltip::Position::Bottom,
         )
         .gap(10)
         .padding(10)
-        .font(JETBRAINS_MONO)
+        .font(font_for_text(
+            tr("Refresh saves folder", "刷新存档文件夹"),
+            JETBRAINS_MONO,
+        ))
         .size(17)
         .style(Bl3UiTooltipStyle);
 
@@ -1603,8 +1619,11 @@ impl Application for Bl3Application {
             .into_element()
         } else {
             Container::new(
-                Text::new("Reloading saves...")
-                    .font(JETBRAINS_MONO)
+                Text::new(tr("Reloading saves...", "正在重新加载存档..."))
+                    .font(font_for_text(
+                        tr("Reloading saves...", "正在重新加载存档..."),
+                        JETBRAINS_MONO,
+                    ))
                     .color(Color::from_rgb8(220, 220, 200))
                     .size(17),
             )
@@ -1624,7 +1643,9 @@ impl Application for Bl3Application {
 
         let mut save_button = Button::new(
             &mut self.save_file_button_state,
-            Text::new("Save").font(JETBRAINS_MONO_BOLD).size(17),
+            Text::new(tr("Save", "保存"))
+                .font(font_for_text(tr("Save", "保存"), JETBRAINS_MONO_BOLD))
+                .size(17),
         )
         .padding(10)
         .style(Bl3UiStyle);
@@ -1654,17 +1675,26 @@ impl Application for Bl3Application {
         let mut menu_bar_content = Column::new().push(menu_bar_editor_content).spacing(10);
 
         if let Some(latest_release) = &self.latest_release {
+            let update_label = match self.is_updating {
+                true => tr("Updating...", "正在更新...").to_string(),
+                false => {
+                    if is_chinese() {
+                        format!("点击更新到版本：{}", latest_release.tag_name)
+                    } else {
+                        format!(
+                            "Click here to update to version: {}",
+                            latest_release.tag_name
+                        )
+                    }
+                }
+            };
+            let update_label_font = font_for_text(&update_label, JETBRAINS_MONO_BOLD);
+
             let mut update_button = Button::new(
                 &mut self.update_button_state,
-                Text::new(match self.is_updating {
-                    true => "Updating...".to_string(),
-                    false => format!(
-                        "Click here to update to version: {}",
-                        latest_release.tag_name
-                    ),
-                })
-                .font(JETBRAINS_MONO_BOLD)
-                .size(17),
+                Text::new(update_label)
+                    .font(update_label_font)
+                    .size(17),
             )
             .padding(10)
             .style(Bl3UiPositiveButtonStyle);

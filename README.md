@@ -75,6 +75,9 @@ v0.1.6:
 - The item editor now shows Chinese names (with the English name below), localizes rarity/type/manufacturer tags,
   supports searching by Chinese name/red text/effects, shows a Chinese info panel for the selected item, and
   localizes the main item editor controls.
+- Added a language switch (简体中文 / English) in Settings. The choice is stored in `config.toml` as `language`
+  (`"zh-CN"` by default, or `"en"`) and applies immediately. It switches item names/info, the item editor, the
+  navigation tabs, the settings page and the top bar between Chinese and the original English texts.
 - Bundled a subset of [LXGW WenKai Mono](https://github.com/lxgw/LxgwWenKai) (SIL OFL 1.1) as the CJK font. The
   subset was renamed to `BL3SaveEditorCJK` to respect the original Reserved Font Names; the license text is in
   `bl3_save_edit_ui/resources/font/OFL-BL3SaveEditorCJK.txt`.

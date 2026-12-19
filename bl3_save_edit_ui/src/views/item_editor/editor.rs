@@ -14,6 +14,7 @@ use bl3_save_edit_core::resources::{
 
 use crate::bl3_ui::{Bl3Message, InteractionMessage};
 use crate::bl3_ui_style::{Bl3UiStyle, Bl3UiTooltipStyle};
+use crate::i18n::{is_chinese, tr};
 use crate::resources::fonts::{CJK_FONT, JETBRAINS_MONO};
 use crate::views::item_editor::parts::available_parts::AvailableParts;
 use crate::views::item_editor::parts::current_parts::CurrentParts;
@@ -53,6 +54,18 @@ impl Editor {
     where
         F: Fn(ItemEditorInteractionMessage) -> InteractionMessage + 'static + Copy,
     {
+        let pick_list_font = if is_chinese() {
+            CJK_FONT
+        } else {
+            JETBRAINS_MONO
+        };
+
+        let level_tooltip = if is_chinese() {
+            format!("等级必须在 1 到 {} 之间", MAX_CHARACTER_LEVEL)
+        } else {
+            format!("Level must be between 1 and {}", MAX_CHARACTER_LEVEL)
+        };
+
         let inventory_serial_db_parts_categorized = &*INVENTORY_SERIAL_DB_PARTS_CATEGORIZED;
         let inventory_parts_all_categorized = &INVENTORY_PARTS_ALL_CATEGORIZED;
 
@@ -76,7 +89,7 @@ impl Editor {
         let item_level_editor = Row::new()
             .push(
                 LabelledElement::create(
-                    "等级",
+                    tr("Level", "等级"),
                     Length::Units(60),
                     Tooltip::new(
                         NumberInput::new(
@@ -94,12 +107,12 @@ impl Editor {
                         .size(17)
                         .style(Bl3UiStyle)
                         .into_element(),
-                        format!("等级必须在 1 到 {} 之间", MAX_CHARACTER_LEVEL),
+                        level_tooltip,
                         tooltip::Position::Top,
                     )
                     .gap(10)
                     .padding(10)
-                    .font(CJK_FONT)
+                    .font(pick_list_font)
                     .size(17)
                     .style(Bl3UiTooltipStyle),
                 )
@@ -119,7 +132,7 @@ impl Editor {
             .push(
                 Container::new(
                     LabelledElement::create(
-                        "序列码",
+                        tr("Serial", "序列码"),
                         Length::Units(85),
                         TextInput::new(
                             &mut self.serial_input_state,
@@ -210,16 +223,41 @@ impl Editor {
             self.manufacturer_parts_list = INVENTORY_MANUFACTURER_PARTS.to_vec();
         }
 
+        let balance_placeholder = if is_chinese() {
+            format!("搜索 {} 个物品基础...", self.inv_data_parts_list.len())
+        } else {
+            format!(
+                "Search {} Balance Parts...",
+                self.inv_data_parts_list.len()
+            )
+        };
+        let inv_data_placeholder = if is_chinese() {
+            format!("搜索 {} 个物品类型...", self.inv_data_parts_list.len())
+        } else {
+            format!(
+                "Search {} Inventory Data Parts...",
+                self.inv_data_parts_list.len()
+            )
+        };
+        let manufacturer_placeholder = if is_chinese() {
+            format!("搜索 {} 个厂商...", self.manufacturer_parts_list.len())
+        } else {
+            format!(
+                "Search {} Manufacturer Parts...",
+                self.manufacturer_parts_list.len()
+            )
+        };
+
         let item_editor_contents = Column::new()
             .push(level_serial_delete_row)
             .push(
                 Container::new(
                     LabelledElement::create(
-                        "物品基础",
+                        tr("Balance", "物品基础"),
                         Length::Units(130),
                         SearchablePickList::new(
                             &mut self.balance_input_state,
-                            &format!("搜索 {} 个物品基础...", self.inv_data_parts_list.len()),
+                            &balance_placeholder,
                             &self.balance_search_input,
                             Some(self.balance_input_selected.clone()),
                             &self.balance_parts_list[..],
@@ -235,7 +273,7 @@ impl Editor {
                             },
                         )
                         .options_empty_message(NO_SEARCH_RESULTS_FOUND_MESSAGE.to_owned())
-                        .font(CJK_FONT)
+                        .font(pick_list_font)
                         .size(16)
                         .padding(10)
                         .style(Bl3UiStyle)
@@ -251,14 +289,11 @@ impl Editor {
             .push(
                 Container::new(
                     LabelledElement::create(
-                        "物品类型",
+                        tr("Inventory Data", "物品类型"),
                         Length::Units(130),
                         SearchablePickList::new(
                             &mut self.inv_data_input_state,
-                            &format!(
-                                "搜索 {} 个物品类型...",
-                                self.inv_data_parts_list.len()
-                            ),
+                            &inv_data_placeholder,
                             &self.inv_data_search_input,
                             Some(self.inv_data_input_selected.clone()),
                             &self.inv_data_parts_list[..],
@@ -274,7 +309,7 @@ impl Editor {
                             },
                         )
                         .options_empty_message(NO_SEARCH_RESULTS_FOUND_MESSAGE.to_owned())
-                        .font(JETBRAINS_MONO)
+                        .font(pick_list_font)
                         .size(16)
                         .padding(10)
                         .style(Bl3UiStyle)
@@ -290,14 +325,11 @@ impl Editor {
             .push(
                 Container::new(
                     LabelledElement::create(
-                        "厂商",
+                        tr("Manufacturer", "厂商"),
                         Length::Units(130),
                         SearchablePickList::new(
                             &mut self.manufacturer_input_state,
-                            &format!(
-                                "搜索 {} 个厂商...",
-                                self.manufacturer_parts_list.len()
-                            ),
+                            &manufacturer_placeholder,
                             &self.manufacturer_search_input,
                             Some(self.manufacturer_input_selected.clone()),
                             &self.manufacturer_parts_list,
@@ -313,7 +345,7 @@ impl Editor {
                             },
                         )
                         .options_empty_message(NO_SEARCH_RESULTS_FOUND_MESSAGE.to_owned())
-                        .font(JETBRAINS_MONO)
+                        .font(pick_list_font)
                         .size(16)
                         .padding(10)
                         .style(Bl3UiStyle)

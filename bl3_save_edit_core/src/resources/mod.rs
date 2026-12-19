@@ -1,4 +1,5 @@
 use std::collections::{HashMap, HashSet};
+use std::sync::atomic::{AtomicBool, Ordering};
 
 use once_cell::sync::Lazy;
 use rayon::iter::{IntoParallelIterator, ParallelIterator};
@@ -93,9 +94,24 @@ static ITEM_LOCALIZATION_ZH_INDEX: Lazy<HashMap<String, Vec<usize>>> = Lazy::new
     index
 });
 
+static ZH_LOCALIZATION_ENABLED: AtomicBool = AtomicBool::new(true);
+
+/// Enables or disables Chinese item localization. Controlled by the UI language setting.
+pub fn set_zh_localization_enabled(enabled: bool) {
+    ZH_LOCALIZATION_ENABLED.store(enabled, Ordering::Relaxed);
+}
+
+pub fn zh_localization_enabled() -> bool {
+    ZH_LOCALIZATION_ENABLED.load(Ordering::Relaxed)
+}
+
 /// Returns the localized entry for a balance short ident. When multiple items share the
 /// same balance (for example epic class mods), the first entry is returned.
 pub fn localized_item_for_balance_short(short_ident: &str) -> Option<&'static LocalizedItem> {
+    if !zh_localization_enabled() {
+        return None;
+    }
+
     ITEM_LOCALIZATION_ZH_INDEX
         .get(&short_ident.to_lowercase())
         .and_then(|idxs| idxs.first())
@@ -104,6 +120,10 @@ pub fn localized_item_for_balance_short(short_ident: &str) -> Option<&'static Lo
 
 /// Only returns a localized name when the balance short ident maps to exactly one item.
 pub fn localized_balance_name(short_ident: &str) -> Option<String> {
+    if !zh_localization_enabled() {
+        return None;
+    }
+
     let idxs = ITEM_LOCALIZATION_ZH_INDEX.get(&short_ident.to_lowercase())?;
 
     if idxs.len() != 1 {
@@ -122,6 +142,10 @@ pub fn localized_balance_name(short_ident: &str) -> Option<String> {
 /// Finds the best localized entry for an item. Items sharing a balance are disambiguated
 /// by matching their distinguishing parts (signature) against the item's parts.
 pub fn localized_item_for(item: &Bl3Item) -> Option<&'static LocalizedItem> {
+    if !zh_localization_enabled() {
+        return None;
+    }
+
     let short_ident = item.balance_part().short_ident.as_ref()?;
 
     let idxs = ITEM_LOCALIZATION_ZH_INDEX.get(&short_ident.to_lowercase())?;

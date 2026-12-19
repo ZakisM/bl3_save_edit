@@ -1,7 +1,7 @@
 use iced::{button, svg, Column, Container, Length, Row};
-use strum::Display;
 
 use crate::bl3_ui::{Bl3Message, InteractionMessage};
+use crate::i18n::tr;
 use crate::resources::svgs::{CHARACTER, CURRENCY, GENERAL, INVENTORY, SETTINGS, VEHICLE};
 use crate::views;
 use crate::views::manage_save::character::CharacterState;
@@ -45,8 +45,7 @@ pub enum SaveTabBarInteractionMessage {
     Settings,
 }
 
-#[derive(Debug, Display, PartialEq)]
-#[strum(serialize_all = "title_case")]
+#[derive(Debug, PartialEq)]
 pub enum SaveTabBarView {
     General,
     Character,
@@ -54,6 +53,23 @@ pub enum SaveTabBarView {
     Currency,
     Vehicle,
     Settings,
+}
+
+impl std::fmt::Display for SaveTabBarView {
+    fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
+        write!(
+            f,
+            "{}",
+            match self {
+                SaveTabBarView::General => tr("General", "通用"),
+                SaveTabBarView::Character => tr("Character", "角色"),
+                SaveTabBarView::Inventory => tr("Inventory", "物品"),
+                SaveTabBarView::Currency => tr("Currency", "货币"),
+                SaveTabBarView::Vehicle => tr("Vehicle", "载具"),
+                SaveTabBarView::Settings => tr("Settings", "设置"),
+            }
+        )
+    }
 }
 
 pub fn view<'a>(

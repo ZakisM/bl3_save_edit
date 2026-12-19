@@ -6,6 +6,7 @@ use tokio::io::AsyncWriteExt;
 use tracing::info;
 
 use crate::bl3_ui::MessageResult;
+use crate::i18n::Language;
 
 const CONFIG_DIR: &str = "bl3_save_editor";
 const BACKUP_DIR: &str = "backups";
@@ -24,6 +25,8 @@ pub struct Bl3Config {
     saves_dir: PathBuf,
     #[serde(default = "default_scale_factor")]
     ui_scale_factor: f64,
+    #[serde(default)]
+    language: Language,
 }
 
 fn default_scale_factor() -> f64 {
@@ -69,6 +72,7 @@ impl Bl3Config {
                 backup_dir,
                 saves_dir: Default::default(),
                 ui_scale_factor: default_scale_factor(),
+                language: Language::default(),
             }
         }
     }
@@ -122,5 +126,13 @@ impl Bl3Config {
 
     pub fn set_ui_scale_factor(&mut self, ui_scale_factor: f64) {
         self.ui_scale_factor = ui_scale_factor;
+    }
+
+    pub fn language(&self) -> Language {
+        self.language
+    }
+
+    pub fn set_language(&mut self, language: Language) {
+        self.language = language;
     }
 }

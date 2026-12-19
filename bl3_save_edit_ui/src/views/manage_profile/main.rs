@@ -1,7 +1,7 @@
 use iced::{button, svg, Column, Container, Length, Row};
-use strum::Display;
 
 use crate::bl3_ui::{Bl3Message, InteractionMessage};
+use crate::i18n::tr;
 use crate::resources::svgs::{BANK, GENERAL, KEYS, PROFILE, SETTINGS};
 use crate::views;
 use crate::views::manage_profile::bank::BankState;
@@ -41,14 +41,29 @@ pub enum ProfileTabBarInteractionMessage {
     Settings,
 }
 
-#[derive(Debug, Display, PartialEq)]
-#[strum(serialize_all = "title_case")]
+#[derive(Debug, PartialEq)]
 pub enum ProfileTabBarView {
     General,
     Profile,
     Keys,
     Bank,
     Settings,
+}
+
+impl std::fmt::Display for ProfileTabBarView {
+    fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
+        write!(
+            f,
+            "{}",
+            match self {
+                ProfileTabBarView::General => tr("General", "通用"),
+                ProfileTabBarView::Profile => tr("Profile", "档案"),
+                ProfileTabBarView::Keys => tr("Keys", "钥匙"),
+                ProfileTabBarView::Bank => tr("Bank", "仓库"),
+                ProfileTabBarView::Settings => tr("Settings", "设置"),
+            }
+        )
+    }
 }
 
 pub fn view<'a>(
