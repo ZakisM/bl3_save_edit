@@ -7,7 +7,8 @@ use rayon::iter::{IntoParallelRefIterator, ParallelIterator};
 use bl3_save_edit_core::bl3_item::{BalancePart, Bl3Item, InvDataPart, ManufacturerPart};
 use bl3_save_edit_core::bl3_save::character_data::MAX_CHARACTER_LEVEL;
 use bl3_save_edit_core::resources::{
-    localized_balance_name, localized_item_for, INVENTORY_BALANCE_PARTS, INVENTORY_INV_DATA_PARTS,
+    localized_balance_name, localized_generic_balance_name, localized_item_for,
+    INVENTORY_BALANCE_PARTS, INVENTORY_INV_DATA_PARTS,
     INVENTORY_MANUFACTURER_PARTS, INVENTORY_PARTS_ALL_CATEGORIZED,
     INVENTORY_SERIAL_DB_PARTS_CATEGORIZED,
 };
@@ -170,6 +171,11 @@ impl Editor {
                         || i.short_ident
                             .as_ref()
                             .and_then(|short_ident| localized_balance_name(short_ident))
+                            .map(|zh_name| zh_name.to_lowercase().contains(balance_search_query))
+                            .unwrap_or(false)
+                        || i.name
+                            .as_ref()
+                            .and_then(|n| localized_generic_balance_name(n))
                             .map(|zh_name| zh_name.to_lowercase().contains(balance_search_query))
                             .unwrap_or(false)
                 })
@@ -444,4 +450,3 @@ impl Editor {
         Container::new(item_editor_contents)
     }
 }
-

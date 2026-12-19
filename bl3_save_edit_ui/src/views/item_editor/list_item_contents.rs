@@ -2,7 +2,7 @@ use heck::TitleCase;
 use iced::{container, svg, Color, Column, Container, Length, Row, Svg, Text};
 
 use bl3_save_edit_core::bl3_item::{Bl3Item, ItemFlags, ItemRarity, ItemType, WeaponType};
-use bl3_save_edit_core::resources::localized_item_for;
+use bl3_save_edit_core::resources::{localized_generic_balance_name, localized_item_for};
 
 use crate::bl3_ui::InteractionMessage;
 use crate::i18n::tr;
@@ -75,12 +75,35 @@ pub fn view(item: &Bl3Item) -> Column<InteractionMessage> {
             .unwrap_or_else(|| balance_part.ident.clone())
     });
 
+    let generic_zh_name = if localization.is_none() {
+        balance_part
+            .name
+            .as_deref()
+            .and_then(localized_generic_balance_name)
+    } else {
+        None
+    };
+
     let mut title = Column::new().spacing(2);
 
     if let Some(zh_name) = localization
         .map(|l| l.zh_name.trim())
         .filter(|zh_name| !zh_name.is_empty())
     {
+        title = title
+            .push(
+                Text::new(zh_name)
+                    .font(CJK_FONT)
+                    .size(20)
+                    .color(Color::from_rgb8(224, 224, 224)),
+            )
+            .push(
+                Text::new(&label)
+                    .font(JETBRAINS_MONO)
+                    .size(13)
+                    .color(Color::from_rgb8(140, 140, 140)),
+            );
+    } else if let Some(zh_name) = generic_zh_name {
         title = title
             .push(
                 Text::new(zh_name)

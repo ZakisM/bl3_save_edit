@@ -13,7 +13,7 @@ use crate::bl3_ui::{Bl3Message, InteractionMessage};
 use crate::bl3_ui_style::{Bl3UiStyle, Bl3UiStyleNoBorder};
 use crate::i18n::{is_chinese, tr, tr_label};
 use crate::resources::fonts::{font_for_text, JETBRAINS_MONO, JETBRAINS_MONO_BOLD};
-use crate::views::item_editor::extra_part_info::add_extra_part_info;
+use crate::views::item_editor::extra_part_info::{add_extra_part_info, localized_part_name};
 use crate::views::item_editor::item_button_style::ItemEditorButtonStyle;
 use crate::views::item_editor::parts::filter_parts;
 use crate::views::item_editor::parts_tab_bar::AvailablePartType;
@@ -99,11 +99,17 @@ impl AvailableResourcePart {
     where
         F: Fn(ItemEditorInteractionMessage) -> InteractionMessage + 'static + Copy,
     {
-        let part_contents_col = Column::new()
-            .push(Text::new(&self.part.name).font(JETBRAINS_MONO).size(16))
-            .spacing(10);
+        let mut part_contents_col = Column::new();
 
-        let part_contents_col = add_extra_part_info(part_contents_col, &self.part.info);
+        if localized_part_name(&self.part.name).is_none() {
+            part_contents_col =
+                part_contents_col.push(Text::new(&self.part.name).font(JETBRAINS_MONO).size(16));
+        }
+
+        let part_contents_col = part_contents_col.spacing(10);
+
+        let part_contents_col =
+            add_extra_part_info(part_contents_col, &self.part.name, &self.part.info);
 
         let part_contents = Container::new(part_contents_col).align_x(Horizontal::Left);
 

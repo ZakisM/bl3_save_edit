@@ -37,6 +37,9 @@ const LOOTLEMON_ITEMS_COMPRESSED: &[u8] = include_bytes!("../../resources/LOOTLE
 const ITEM_LOCALIZATION_ZH_COMPRESSED: &[u8] =
     include_bytes!("../../resources/ITEM_LOCALIZATION_ZH.ron.sz");
 
+const PART_LOCALIZATION_ZH_COMPRESSED: &[u8] =
+    include_bytes!("../../resources/PART_LOCALIZATION_ZH.ron.sz");
+
 pub static INVENTORY_SERIAL_DB: Lazy<InventorySerialDb> =
     Lazy::new(|| InventorySerialDb::load().expect("failed to load inventory serial db"));
 
@@ -94,6 +97,19 @@ static ITEM_LOCALIZATION_ZH_INDEX: Lazy<HashMap<String, Vec<usize>>> = Lazy::new
     index
 });
 
+pub static PART_LOCALIZATION_ZH: Lazy<Vec<LocalizedPart>> =
+    Lazy::new(|| load_compressed_data(PART_LOCALIZATION_ZH_COMPRESSED));
+
+static PART_LOCALIZATION_ZH_INDEX: Lazy<HashMap<String, usize>> = Lazy::new(|| {
+    let mut index: HashMap<String, usize> = HashMap::new();
+
+    for (idx, part) in PART_LOCALIZATION_ZH.iter().enumerate() {
+        index.entry(part.part.to_lowercase()).or_insert(idx);
+    }
+
+    index
+});
+
 static ZH_LOCALIZATION_ENABLED: AtomicBool = AtomicBool::new(true);
 
 /// Enables or disables Chinese item localization. Controlled by the UI language setting.
@@ -103,6 +119,159 @@ pub fn set_zh_localization_enabled(enabled: bool) {
 
 pub fn zh_localization_enabled() -> bool {
     ZH_LOCALIZATION_ENABLED.load(Ordering::Relaxed)
+}
+
+/// Returns the Chinese name/description for a part (matched by its short ident).
+pub fn localized_part(part_name: &str) -> Option<&'static LocalizedPart> {
+    if !zh_localization_enabled() {
+        return None;
+    }
+
+    let key = part_name.trim().to_lowercase();
+
+    PART_LOCALIZATION_ZH_INDEX
+        .get(&key)
+        .or_else(|| {
+            key.rsplit_once('.')
+                .and_then(|(_, last)| PART_LOCALIZATION_ZH_INDEX.get(last))
+        })
+        .map(|idx| &PART_LOCALIZATION_ZH[*idx])
+}
+
+fn zh_rarity_word(rarity: &str) -> Option<&'static str> {
+    match rarity {
+        "White" => Some("普通"),
+        "Green" => Some("罕见"),
+        "Blue" => Some("稀有"),
+        "Purple" => Some("史诗"),
+        "Legendary" => Some("传奇"),
+        _ => None,
+    }
+}
+
+fn zh_manufacturer_word(manufacturer: &str) -> Option<&'static str> {
+    match manufacturer {
+        "Anshin" => Some("安欣"),
+        "Atlas" => Some("阿特拉斯"),
+        "COV" | "CoV" => Some("秘藏之子"),
+        "Dahl" => Some("达尔"),
+        "Eridian" => Some("伊瑞德"),
+        "Hyperion" => Some("亥伯龙"),
+        "Jakobs" => Some("雅各布斯"),
+        "Maliwan" => Some("马里旺"),
+        "Pangolin" => Some("穿山甲"),
+        "Tediore" => Some("泰迪尔"),
+        "Torgue" => Some("托格"),
+        "Vladof" => Some("弗拉多夫"),
+        _ => None,
+    }
+}
+
+fn zh_class_word(class: &str) -> Option<&'static str> {
+    match class {
+        "Beastmaster" => Some("兽王"),
+        "Gunner" => Some("枪手"),
+        "Operative" => Some("特工"),
+        "Siren" => Some("魔女"),
+        _ => None,
+    }
+}
+
+fn zh_weapon_type_word(weapon_type: &str) -> Option<&'static str> {
+    match weapon_type {
+        "Pistol" => Some("手枪"),
+        "SMG" => Some("冲锋枪"),
+        "Shotgun" => Some("霰弹枪"),
+        "Sniper Rifle" => Some("狙击步枪"),
+        "AR" | "Assault Rifle" => Some("突击步枪"),
+        "Heavy Weapon" => Some("重型武器"),
+        _ => None,
+    }
+}
+
+/// Translates the generic balance names that are not tied to a single named item, for
+/// example "Legendary Artifact", "Operative Purple COM" or "Blue Dahl Pistol".
+pub fn translate_generic_balance_name(name: &str) -> Option<String> {
+    let name = name.trim();
+
+    // Artifacts: "Legendary Artifact"
+    if let Some(rarity) = name.strip_suffix(" Artifact") {
+        if let Some(r) = zh_rarity_word(rarity) {
+            return Some(format!("{}神器", r));
+        }
+    }
+
+    // Class mods: "Operative Legendary COM" / "Gunner (Designer's Cut) Purple COM"
+    if let Some(rest) = name.strip_suffix(" COM") {
+        if let Some((class_part, rarity)) = rest.rsplit_once(' ') {
+            if let Some(r) = zh_rarity_word(rarity) {
+                let (class_name, designer_cut) =
+                    if let Some(c) = class_part.strip_suffix(" (Designer's Cut)") {
+                        (c, true)
+                    } else {
+                        (class_part, false)
+                    };
+
+                if let Some(c) = zh_class_word(class_name) {
+                    return Some(if designer_cut {
+                        format!("{}（导演剪辑版）{}职业模组", c, r)
+                    } else {
+                        format!("{}{}职业模组", c, r)
+                    });
+                }
+            }
+        }
+    }
+
+    let tokens = name.split_whitespace().collect::<Vec<_>>();
+
+    // Generic shields and grenades: "Anshin Blue Shield" / "Atlas Purple Grenade"
+    if tokens.len() == 3 {
+        if let (Some(m), Some(r), Some(t)) = (
+            zh_manufacturer_word(tokens[0]),
+            zh_rarity_word(tokens[1]),
+            match tokens[2] {
+                "Shield" => Some("护盾"),
+                "Grenade" => Some("手雷"),
+                _ => None,
+            },
+        ) {
+            return Some(format!("{}{}{}", m, r, t));
+        }
+    }
+
+    // Generic weapons: "[Rarity] [E-Tech] Manufacturer Type"
+    if tokens.len() >= 3 {
+        if let Some(r) = zh_rarity_word(tokens[0]) {
+            let mut idx = 1;
+            let mut etech = "";
+
+            if tokens.get(idx) == Some(&"E-Tech") {
+                etech = "外星科技";
+                idx += 1;
+            }
+
+            if let (Some(m), Some(wt)) = (
+                tokens.get(idx).and_then(|m| zh_manufacturer_word(m)),
+                tokens
+                    .get(idx + 1..)
+                    .and_then(|rest| zh_weapon_type_word(&rest.join(" "))),
+            ) {
+                return Some(format!("{}{}{}{}", r, etech, m, wt));
+            }
+        }
+    }
+
+    None
+}
+
+/// Returns a Chinese name for generic (non-unique) balance names when localization is on.
+pub fn localized_generic_balance_name(name: &str) -> Option<String> {
+    if !zh_localization_enabled() {
+        return None;
+    }
+
+    translate_generic_balance_name(name)
 }
 
 /// Returns the localized entry for a balance short ident. When multiple items share the
@@ -257,6 +426,13 @@ pub struct LocalizedItem {
     pub link: String,
 }
 
+#[derive(Debug, Default, Clone, Deserialize)]
+pub struct LocalizedPart {
+    pub part: String,
+    pub zh_name: String,
+    pub zh_info: String,
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
@@ -303,5 +479,49 @@ mod tests {
         localized_names.dedup();
 
         assert_eq!(localized_names.len(), 10);
+    }
+
+    #[test]
+    fn test_part_localization_lookup() {
+        let shield_part = localized_part("Part_Shield_Aug_Turtle").unwrap();
+        assert_eq!(shield_part.zh_name, "龟盾");
+        assert!(shield_part.zh_info.contains("护盾容量"));
+
+        let stat_part = localized_part("ClassMod_Part_Stat_Primary_WeaponDamage").unwrap();
+        assert!(stat_part.zh_info.contains("武器伤害"));
+
+        let artifact_part = localized_part("Artifact_Part_Ability_AtomBalm").unwrap();
+        assert!(artifact_part.zh_info.contains("原子香膏"));
+
+        assert_eq!(PART_LOCALIZATION_ZH.len(), 2679);
+    }
+
+    #[test]
+    fn test_generic_balance_name_translation() {
+        assert_eq!(
+            translate_generic_balance_name("Legendary Artifact").as_deref(),
+            Some("传奇神器")
+        );
+        assert_eq!(
+            translate_generic_balance_name("Operative Legendary COM").as_deref(),
+            Some("特工传奇职业模组")
+        );
+        assert_eq!(
+            translate_generic_balance_name("Beastmaster (Designer's Cut) Purple COM").as_deref(),
+            Some("兽王（导演剪辑版）史诗职业模组")
+        );
+        assert_eq!(
+            translate_generic_balance_name("Anshin Blue Shield").as_deref(),
+            Some("安欣稀有护盾")
+        );
+        assert_eq!(
+            translate_generic_balance_name("Blue Dahl Pistol").as_deref(),
+            Some("稀有达尔手枪")
+        );
+        assert_eq!(
+            translate_generic_balance_name("Purple E-Tech Maliwan Shotgun").as_deref(),
+            Some("史诗外星科技马里旺霰弹枪")
+        );
+        assert_eq!(translate_generic_balance_name("Pearl of Ineffable Knowledge"), None);
     }
 }

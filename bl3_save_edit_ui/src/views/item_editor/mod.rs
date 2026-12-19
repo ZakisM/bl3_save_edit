@@ -21,7 +21,7 @@ use bl3_save_edit_core::bl3_profile::Bl3Profile;
 use bl3_save_edit_core::bl3_save::character_data::MAX_CHARACTER_LEVEL;
 use bl3_save_edit_core::bl3_save::Bl3Save;
 use bl3_save_edit_core::resources::{
-    localized_item_for, INVENTORY_SERIAL_DB, LOOTLEMON_ITEMS,
+    localized_generic_balance_name, localized_item_for, INVENTORY_SERIAL_DB, LOOTLEMON_ITEMS,
 };
 use parts::available_parts;
 use parts::available_parts::AvailablePartTypeIndex;
@@ -1482,6 +1482,11 @@ pub fn get_filtered_items(
 
         balance_part_to_search
             .map(|n| n.contains(&search_items_query))
+            .unwrap_or(false)
+            || localized_generic_balance_name(
+                item.balance_part().name.as_deref().unwrap_or_default(),
+            )
+            .map(|n| n.to_lowercase().contains(&search_items_query))
             .unwrap_or(false)
             || localized_item_for(item)
                 .map(|localized| {

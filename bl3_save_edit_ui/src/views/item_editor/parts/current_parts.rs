@@ -17,7 +17,7 @@ use crate::bl3_ui::{Bl3Message, InteractionMessage};
 use crate::bl3_ui_style::{Bl3UiStyle, Bl3UiStyleNoBorder, Bl3UiTooltipStyle};
 use crate::i18n::{is_chinese, tr, tr_label};
 use crate::resources::fonts::{font_for_text, JETBRAINS_MONO, JETBRAINS_MONO_BOLD};
-use crate::views::item_editor::extra_part_info::add_extra_part_info;
+use crate::views::item_editor::extra_part_info::{add_extra_part_info, localized_part_name};
 use crate::views::item_editor::item_button_style::ItemEditorButtonStyle;
 use crate::views::item_editor::parts::filter_parts;
 use crate::views::item_editor::parts_tab_bar::CurrentPartType;
@@ -91,21 +91,23 @@ impl CurrentItemEditorPart {
     {
         let is_active = if reorder_parts { is_active } else { false };
 
-        let part_contents_col = Column::new()
-            .push(
-                Text::new(
-                    self.part
-                        .part
-                        .short_ident
-                        .as_ref()
-                        .unwrap_or(&self.part.part.ident),
-                )
-                .font(JETBRAINS_MONO)
-                .size(16),
-            )
-            .spacing(10);
+        let part_name = self
+            .part
+            .part
+            .short_ident
+            .as_deref()
+            .unwrap_or(&self.part.part.ident);
 
-        let part_contents_col = add_extra_part_info(part_contents_col, &self.part.info);
+        let mut part_contents_col = Column::new();
+
+        if localized_part_name(part_name).is_none() {
+            part_contents_col =
+                part_contents_col.push(Text::new(part_name).font(JETBRAINS_MONO).size(16));
+        }
+
+        let part_contents_col = part_contents_col.spacing(10);
+
+        let part_contents_col = add_extra_part_info(part_contents_col, part_name, &self.part.info);
 
         let part_contents = Container::new(part_contents_col).align_x(Horizontal::Left);
 

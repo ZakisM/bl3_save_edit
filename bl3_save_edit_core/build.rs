@@ -55,6 +55,7 @@ fn main() {
 
     let lootlemon_items = "resources/LOOTLEMON_BL3_ITEMS.csv";
     let localization_items = "resources/ITEM_LOCALIZATION_ZH.csv";
+    let part_localization_items = "resources/PART_LOCALIZATION_ZH.csv";
 
     for input in proto_inputs {
         println!("cargo:rerun-if-changed={}", input);
@@ -70,6 +71,7 @@ fn main() {
 
     println!("cargo:rerun-if-changed={}", lootlemon_items);
     println!("cargo:rerun-if-changed={}", localization_items);
+    println!("cargo:rerun-if-changed={}", part_localization_items);
 
     let mut all_game_data_inputs = Vec::new();
 
@@ -175,6 +177,11 @@ fn main() {
 
     let all_localization_items_ron = ron::to_string(&all_localization_items).unwrap();
 
+    // Localization (Chinese part names/descriptions)
+    let all_localization_parts = gen_localization_parts(part_localization_items);
+
+    let all_localization_parts_ron = ron::to_string(&all_localization_parts).unwrap();
+
     // Compress everything we need
     for (filename, output_data) in [
         (
@@ -201,6 +208,10 @@ fn main() {
         (
             "resources/ITEM_LOCALIZATION_ZH",
             all_localization_items_ron,
+        ),
+        (
+            "resources/PART_LOCALIZATION_ZH",
+            all_localization_parts_ron,
         ),
     ] {
         let output_file = std::fs::OpenOptions::new()
@@ -862,5 +873,40 @@ pub fn gen_localization_items(input_name: &str) -> Vec<LocalizedItem> {
 
     rdr.records()
         .map(|r| LocalizedItem::from_record(r.unwrap()))
+        .collect()
+}
+
+#[derive(Debug, Serialize)]
+pub struct LocalizedPart {
+    pub part: String,
+    pub zh_name: String,
+    pub zh_info: String,
+}
+
+impl LocalizedPart {
+    pub fn from_record(record: StringRecord) -> Self {
+        let get = |idx: usize| {
+            record
+                .get(idx)
+                .map(|s| s.trim().to_owned())
+                .unwrap_or_default()
+        };
+
+        Self {
+            part: get(0),
+            zh_name: get(1),
+            zh_info: get(2),
+        }
+    }
+}
+
+pub fn gen_localization_parts(input_name: &str) -> Vec<LocalizedPart> {
+    let mut rdr = csv::ReaderBuilder::new()
+        .has_headers(true)
+        .from_path(input_name)
+        .unwrap();
+
+    rdr.records()
+        .map(|r| LocalizedPart::from_record(r.unwrap()))
         .collect()
 }
